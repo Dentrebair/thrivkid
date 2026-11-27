@@ -74,6 +74,16 @@ describe("content", () => {
     }
   });
 
+  it("gives every demonstration photo a short phrase", () => {
+    for (const item of items) {
+      if ((item.kind === "instruction" || item.kind === "sequence") && Array.isArray(item.demonstration)) {
+        for (const frame of item.demonstration) {
+          expect(frame.label ? resolveText(frame.label, 1).trim() : "", frame.src).not.toBe("");
+        }
+      }
+    }
+  });
+
   it("gives sequences one frame per step when they use frames", () => {
     for (const item of items) {
       if (item.kind === "sequence" && Array.isArray(item.demonstration)) {

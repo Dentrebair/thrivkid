@@ -60,7 +60,7 @@ Each item has a `kind`, and that alone picks the engine. There is no component p
 
 - **recognition**: picture, then any number of `learningSteps` (question → Show → answer → Next). A step can swap the picture with `media`.
 - **spatial**: picture, one question, one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
-- **instruction**: command plus optional `promptMedia` (the object and destination). **Show Me** reveals `demonstration`: 2–3 still photos that appear one after another with arrows ("child holding bottle" → "child keeping bottle on table"), or a single GIF/video. **Again** replays it.
+- **instruction**: command plus optional `promptMedia` (the object and destination). **Show Me** reveals `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take bottle" → "Go to bedroom" → "Keep bottle on table"), or a single GIF/video. **Again** replays it.
 - **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
 
 The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
@@ -89,13 +89,14 @@ All content lives in [`src/content/`](src/content/), typed by [`src/engine/types
 
 ```ts
 instr("keep-bottle-bedroom", "keep", "Keep bottle in bedroom", [M.bottle, M.bedroom], "/media/instructions/bedroom/bottle-bedroom", [
-  "Child picking up bottle",                 // → bottle-bedroom-1.webp
-  "Child walking into bedroom with bottle",  // → bottle-bedroom-2.webp
-  "Child keeping bottle on bedside table",   // → bottle-bedroom-3.webp
+  // [phrase shown under the photo, description used to generate the photo]
+  ["Take bottle", "Child picking up bottle"],                          // → bottle-bedroom-1.webp
+  ["Go to bedroom", "Child walking into bedroom with bottle"],         // → bottle-bedroom-2.webp
+  ["Keep bottle on table", "Child keeping bottle on bedside table"],   // → bottle-bedroom-3.webp
 ])
 ```
 
-Each caption is one demonstration photo. `npm run images` turns the caption into the prompt and uses the lesson's own pictures (bottle, bedroom) plus the child as reference images.
+Each entry is one demonstration photo. The short phrase appears under the photo after **Show Me** (exactly as written, like all teaching text). `npm run images` turns the description into the prompt and uses the lesson's own pictures (bottle, bedroom) plus the child as reference images.
 
 **New category:** add one line to [`categories.ts`](src/content/categories.ts) with a `modeId`, then add items with that `categoryId`.
 

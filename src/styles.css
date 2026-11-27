@@ -546,11 +546,11 @@ button:focus-visible,
   justify-content: center;
 }
 
-/* Demonstration frames: [1] → [2] → [3] */
+/* Demonstration frames: [photo] → [photo] → [photo], each with a short phrase */
 
 .frames {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   gap: 12px;
   width: 100%;
@@ -558,14 +558,15 @@ button:focus-visible,
 }
 
 .frame {
-  position: relative;
   flex: 1 1 0;
   min-width: 0;
-  height: 100%;
+  min-height: 0;
   margin: 0;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 10px;
   opacity: 0;
   transform: scale(0.96);
   transition: opacity 500ms ease, transform 500ms ease;
@@ -576,27 +577,51 @@ button:focus-visible,
   transform: none;
 }
 
+.frame-media {
+  flex: 0 1 auto;
+  min-height: 0;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.frame-media .media {
+  max-height: 100%;
+}
+
 .frame .media-placeholder {
-  height: 100%;
+  min-height: 140px;
+}
+
+.frame-label {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(1.1rem, 2.6vw, 1.75rem);
+  line-height: 1.15;
+  color: var(--ink);
+  text-wrap: balance;
 }
 
 .frame-num {
-  position: absolute;
-  top: 8px;
-  left: 8px;
-  width: 32px;
-  height: 32px;
+  flex: none;
+  width: 1.5em;
+  height: 1.5em;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: rgb(255 255 255 / 0.9);
-  color: var(--ink);
-  font-weight: 800;
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.15);
+  background: var(--primary);
+  color: var(--primary-ink);
+  font-size: 0.7em;
 }
 
 .frame-arrow {
   flex: none;
+  align-self: center;
   font-size: clamp(1.75rem, 4vw, 3rem);
   font-weight: 800;
   color: var(--primary);
@@ -608,17 +633,34 @@ button:focus-visible,
   opacity: 1;
 }
 
+/* Portrait phones: frames stacked, phrase beside each photo. */
 @media (orientation: portrait) {
   .frames {
     flex-direction: column;
-    gap: 6px;
+    gap: 4px;
   }
   .frame {
-    width: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+  .frame-media {
+    flex: 0 1 58%;
+    height: 100%;
+    align-items: center;
+  }
+  .frame-label {
+    flex: 1;
+    justify-content: flex-start;
+    text-align: left;
+    font-size: clamp(1rem, 4.6vw, 1.4rem);
   }
   .frame-arrow {
     transform: rotate(90deg);
     line-height: 1;
+    font-size: 1.4rem;
+    align-self: flex-start;
+    margin-left: 26%;
   }
 }
 

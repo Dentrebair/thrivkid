@@ -10,6 +10,11 @@ export const step = (question: TeachingText, answer: TeachingText, extra?: Parti
   ...extra,
 });
 
-/** Still frames of an action: frames("/media/x/bottle-on-table", ["…", "…"]) → bottle-on-table-1.webp, -2.webp */
-export const frames = (base: string, captions: string[]): Media[] =>
-  captions.map((alt, i) => img(`${base}-${i + 1}.webp`, alt));
+/**
+ * Still frames of an action, each with a short phrase and a photo description:
+ * frames("/media/x/bottle-on-table", [["Take bottle", "Child holding bottle…"], …])
+ * → bottle-on-table-1.webp, -2.webp…
+ */
+export type Frame = [label: TeachingText, alt: string];
+export const frames = (base: string, list: Frame[]): Media[] =>
+  list.map(([label, alt], i) => ({ ...img(`${base}-${i + 1}.webp`, alt), label }));

@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useState } from "react";
 import type { Demonstration, Media } from "../engine/types";
+import { useTeachingText } from "../lessons/shared";
 
 interface Props {
   media: Media;
@@ -79,6 +80,7 @@ const FRAME_DELAY_MS = 1400;
  * Change `replayKey` to play the reveal again.
  */
 export function FrameSequence({ frames, replayKey = 0 }: { frames: Media[]; replayKey?: number }) {
+  const t = useTeachingText();
   const [shown, setShown] = useState(1);
 
   useEffect(() => {
@@ -102,10 +104,15 @@ export function FrameSequence({ frames, replayKey = 0 }: { frames: Media[]; repl
             </span>
           )}
           <figure className={`frame${i < shown ? " in" : ""}`}>
-            <MediaView media={frame} compact showAlt />
-            <span className="frame-num" aria-hidden="true">
-              {i + 1}
-            </span>
+            <div className="frame-media">
+              <MediaView media={frame} compact showAlt />
+            </div>
+            <figcaption className="frame-label">
+              <span className="frame-num" aria-hidden="true">
+                {i + 1}
+              </span>
+              {frame.label && t(frame.label)}
+            </figcaption>
           </figure>
         </Fragment>
       ))}

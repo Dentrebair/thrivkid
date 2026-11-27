@@ -16,6 +16,11 @@ export interface Media {
   src: string;
   /** Plain description. Also shown on the placeholder until the file exists. */
   alt: string;
+  /**
+   * Short teaching phrase shown under a demonstration photo, e.g. "Take bottle".
+   * Rendered exactly as written, like every other teaching sentence.
+   */
+  label?: TeachingText;
 }
 
 /* ---------- Teaching text ---------- */
