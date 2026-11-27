@@ -1,0 +1,164 @@
+# Visual Learning
+
+A parent-controlled web app for teaching children with realistic pictures, very short sentences, positions, and instruction-following demonstrations.
+
+The child answers out loud. The parent taps **Show** to reveal the answer, or **Show Me** to play the demonstration. Nothing advances by itself, and there is no speech recognition.
+
+```bash
+npm install
+npm run dev          # http://localhost:5173
+npm test             # content checks + text rules
+npm run media:check  # which photos are still missing
+npm run images       # generate the missing AI photos (needs an API key, see "Media")
+npm run build        # production build in dist/
+```
+
+Parent shortcuts on a keyboard: **Space**, **Enter** or **→** press the main button.
+
+---
+
+## Teaching text is rendered exactly as written
+
+`This is potato` · `Potato is brown color` · `Potato is vegetable`
+
+These sentences are minimal on purpose. The app never adds articles, capitals or full stops, and never corrects grammar. Whatever string is in the data is what appears on screen. A test enforces this (`src/engine/text.test.ts`).
+
+### Language levels
+
+Any question, answer, command or step can be a plain string or a set of levels:
+
+```ts
+step("What color?", {
+  level1: "Potato is brown color",   // Minimal (default)
+  level2: "Potato is brown",         // Simple
+  level3: "The potato is brown",     // Natural
+  level4: "The potato is brown in color",
+})
+```
+
+The parent picks the level in **Parent settings**. If an item has no sentence at the chosen level, the app uses the nearest lower level and finally `level1`. The child never sees this choice.
+
+---
+
+## Home screen → modes → categories → lessons
+
+| Home card | Engine | Example |
+|---|---|---|
+| Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable* |
+| Where Is It? | `SpatialLesson` | *Where is bottle?* → *Bottle under table* (position word highlighted) |
+| Put It | `InstructionLesson` | *Keep bottle on table* → Show Me → GIF |
+| Do This | `InstructionLesson`, `SequenceLesson` | *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
+| People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Doctor helps people* |
+| Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
+| Random Practice | any | a shuffled mix from the modes you pick |
+
+A mode with one category opens that lesson directly.
+
+## The four engines
+
+Each item has a `kind`, and that alone picks the engine. There is no component per topic.
+
+- **recognition**: picture, then any number of `learningSteps` (question → Show → answer → Next). A step can swap the picture with `media`.
+- **spatial**: picture, one question, one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
+- **instruction**: command plus optional `promptMedia` (the object and destination). **Show Me** reveals `demonstration`: 2–3 still photos that appear one after another with arrows ("child holding bottle" → "child keeping bottle on table"), or a single GIF/video. **Again** replays it.
+- **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
+
+The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
+
+---
+
+## Adding content
+
+All content lives in [`src/content/`](src/content/), typed by [`src/engine/types.ts`](src/engine/types.ts).
+
+**New item in an existing category:** add an object to the right file in `src/content/items/`.
+
+```ts
+{
+  kind: "recognition",
+  id: "brinjal",
+  categoryId: "vegetables",
+  image: { type: "image", src: "/media/vegetables/brinjal.jpg", alt: "Brinjal" },
+  learningSteps: [
+    { question: "What is this?", answer: "This is brinjal" },
+    { question: "What color?", answer: "Brinjal is purple color" },
+    { question: "What is brinjal?", answer: "Brinjal is vegetable" },
+  ],
+}
+```
+
+```ts
+instr("keep-bottle-bedroom", "keep", "Keep bottle in bedroom", [M.bottle, M.bedroom], "/media/instructions/bedroom/bottle-bedroom", [
+  "Child picking up bottle",                 // → bottle-bedroom-1.webp
+  "Child walking into bedroom with bottle",  // → bottle-bedroom-2.webp
+  "Child keeping bottle on bedside table",   // → bottle-bedroom-3.webp
+])
+```
+
+Each caption is one demonstration photo. `npm run images` turns the caption into the prompt and uses the lesson's own pictures (bottle, bedroom) plus the child as reference images.
+
+**New category:** add one line to [`categories.ts`](src/content/categories.ts) with a `modeId`, then add items with that `categoryId`.
+
+**New content file:** export an array and spread it into `items` in [`src/content/index.ts`](src/content/index.ts).
+
+**Shared object photos:** [`src/content/media.ts`](src/content/media.ts) holds one photo per real object (`M.bottle`, `M.table`, and so on). This way the child sees the same bottle in Learn Things, Put It and Do This.
+
+`npm test` checks for unique ids, categories that exist, empty categories, missing alt text, demonstrations with fewer than two photos, and sequences whose photo count does not match their steps.
+
+
+---
+
+## Media
+
+Files go in `public/media/…` at the exact path the content names, as **WebP, 1200 px long side at most, about 110 KB or less**. Until a file exists, the lesson shows a quiet **Photo missing** placeholder. Before Show, it never shows the answer.
+
+There are two sources:
+
+1. **Real photos from Wikimedia Commons** for everyday objects with good open-licensed photos (vegetables, fruits, animals, vehicles, some food, buildings). Each one was checked by eye, including that its colour matches the sentence. Authors and licenses are in [`public/media/credits.json`](public/media/credits.json) and on the in-app **Parent settings → Photo credits** page. Keep that file when you ship the app, since CC BY and CC BY-SA require attribution.
+2. **AI-generated photos** for everything that must look the same across lessons: the child, family members, the blue bottle, the table, the box, the rooms, the position scenes and every demonstration photo. The prompts are in [`scripts/image-specs.mjs`](scripts/image-specs.mjs). Anchor images (the child, the bottle, the table…) are made first, then passed as reference images into every scene that uses them, so the child sees the *same* bottle in every lesson. Each generated file's prompt is recorded in `public/media/generated.json`.
+
+```bash
+# .env.local (git-ignored). Either key works; Gemini is used if both are set.
+GEMINI_API_KEY=...
+# OPENAI_API_KEY=...
+
+npm run images -- --dry-run          # list what will be made
+npm run images -- --limit 5          # try a few first and look at them
+npm run images                       # make everything still missing
+npm run images -- --force --only bottle-on-table   # redo one you don't like
+```
+
+The script needs `cwebp` (`brew install webp`). Raw PNGs are kept in `.media-raw/` (git-ignored) so you can re-compress without paying again.
+
+### Realism rules
+
+Use real or photorealistic images only. Do not use cartoons, anime, 3D characters or illustrations. The goal is *screen object → real-world recognition*. Use one subject and one action per picture, with a plain background and the whole body in frame when movement matters. The object and the destination must both be clearly visible.
+
+`video` (autoplay, muted, looped) and `audio` media types already render, so a filmed clip can replace a set of photos later without engine changes.
+
+---
+
+## Future: speech recognition
+
+Not in the MVP. The seams are already in place:
+
+- `LearningStep.expected?: string[]` can hold accepted spoken words (e.g. `["potato"]`). The `potato` and `brinjal` items already have it.
+- Engines reveal answers through a single `primary()` action. A recogniser could call the same action when it hears an `expected` word, and the parent's tap would still work as an override.
+
+## Project layout
+
+```text
+src/
+  engine/      types, text resolution, shuffle, keyboard + fullscreen hooks
+  content/     modes, categories, shared media, items/*.ts
+  lessons/     RecognitionLesson, SpatialLesson, InstructionLesson, SequenceLesson
+  components/  MediaView (all media types + placeholder), LessonStage (the one layout)
+  screens/     Home, ModeScreen, LessonPlayer, Practice, SettingsScreen
+scripts/
+  check-media.mjs      which media files are missing
+  media-manifest.mjs   every media file the content uses (loaded through Vite)
+  image-specs.mjs      prompts for AI photos
+  generate-images.mjs  generate + compress missing AI photos
+```
+
+Settings are saved in `localStorage` on the device.

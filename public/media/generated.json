@@ -1,0 +1,1478 @@
+{
+ "/media/people/boy.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of a 6-year-old Indian boy with short black hair, wearing a plain green t-shirt and navy-blue shorts, barefoot, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/bottle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a blue stainless-steel water bottle with a white screw cap, standing upright, about 25 cm tall, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple brown wooden table with four straight legs and nothing on it, seen from the front at a child's eye level, standing against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/positions/under/bottle-under-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing on the floor directly underneath the wooden table from the reference, clearly between its legs. Camera at a child's eye level, straight-on, whole table visible, plain light wall, light tiled floor, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-under-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-under-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child bending down, keeping bottle on floor under table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-on-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/clothes/clothes.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a small neat stack of folded children's clothes: t-shirts and shorts in plain colours, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/clothes/shirt.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain blue collared shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/clothes/shoes.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a pair of black children's school shoes, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/food/egg.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of two plain white chicken eggs, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/food/milk.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a clear glass full of white milk, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/bed.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A single bed with a plain blue bedsheet and no pillow, seen from the side inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/bookshelf.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A low white bookshelf with three shelves, partly empty with a few books on the top shelf, against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/chair.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple brown wooden chair with four legs and a straight back, nothing on it, against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/cupboard.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A tall brown wooden two-door clothes cupboard, doors closed, against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/furniture/sofa.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A grey three-seater fabric sofa with nothing on it, against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a shiny red rubber play ball about 20 cm across, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an open, empty brown cardboard box with its flaps folded out, about 40 cm wide, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/clothes-basket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an empty tall plastic laundry basket for clothes, light grey, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/door.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A closed brown wooden front door of a flat seen from inside, with an empty floor area in front of it, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/fridge.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A white single-door refrigerator, closed, standing in a kitchen inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/fruit-basket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an empty round woven fruit basket, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/pillow.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain white rectangular bed pillow, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/plate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain round white ceramic dinner plate, seen from slightly above, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/toy-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an open blue plastic toy storage box, empty, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/toys.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A few children's toys on a light tiled floor: a toy car, wooden blocks and a small teddy bear, nothing else in frame.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/household/vegetable-basket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an empty woven cane vegetable basket, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/cook.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "An Indian cook in a white chef's coat and cap stirring a pot on a stove in a clean commercial kitchen.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/doctor-helping.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "An Indian woman doctor in a white coat gently listening to a 6-year-old boy's chest with a stethoscope in a bright clinic room; the boy sits on the examination bed.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/doctor.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian woman doctor in a white coat with a stethoscope around her neck, standing in a bright clean clinic corridor, facing the camera.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/driver.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "An Indian bus driver in a plain khaki shirt sitting in the driver's seat of a bus, hands on the large steering wheel, seen through the open door.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/police.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian police officer in a plain khaki uniform and cap, standing on a quiet street, facing the camera. No badges with readable text.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/occupations/teacher.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "An Indian woman teacher in a simple cotton saree standing beside a green chalkboard in a primary classroom, holding a book, facing the camera. The chalkboard is blank.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/baby.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A 10-month-old Indian baby in a plain white onesie sitting on a soft cream blanket, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/father.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian man in his mid-thirties with short black hair and a trimmed beard, wearing a light-blue shirt and dark trousers, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/girl.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of a 6-year-old Indian girl with black hair in two plaits, wearing a plain yellow cotton dress, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/grandfather.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian grandfather around 68 years old with white hair and glasses, wearing a white kurta, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/grandmother.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian grandmother around 65 years old with grey hair in a bun, wearing a simple green cotton saree, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/people/mother.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of an Indian woman in her early thirties wearing a simple maroon salwar kameez, hair tied back, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/rooms/bathroom.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple clean bathroom inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor: white tiles, a washbasin with a mirror, a bucket and mug. Wide shot from the doorway.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/rooms/bedroom.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple child-friendly bedroom inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor: a single bed with a plain blue bedsheet, a small wooden bedside table with nothing on it, a window with daylight. Wide shot showing the whole room.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/rooms/kitchen.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple clean Indian kitchen inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor: a grey granite counter with nothing on it, a steel sink and white cabinets. Wide shot.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/rooms/living-room.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A simple living room inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor: a grey fabric sofa, a small coffee table and a rug. Wide shot.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/school/bag.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a red children's school backpack, zipped closed, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/school/book.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a closed children's picture book with a plain orange cover and no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/actions/boy-eating.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same boy as the reference sitting at a table eating rice from a steel plate with his right hand inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [
+   "/media/people/boy.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/boy-running.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same boy as the reference running across a green park lawn, mid-stride, whole body visible, side view.",
+  "refs": [
+   "/media/people/boy.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/boy-sitting.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/chair.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/boy-sleeping.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same boy as the reference sleeping peacefully on his side on the same bed as the reference, under a light sheet, eyes closed.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/bed.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/father-driving.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same man as the reference driving a car, both hands on the steering wheel, seen from the passenger seat, looking at the road.",
+  "refs": [
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/girl-walking.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same girl as the reference walking along a quiet park path, mid-step, whole body visible, side view.",
+  "refs": [
+   "/media/people/girl.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/actions/grandmother-cooking.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same grandmother as the reference stirring a pot on a gas stove in a simple Indian kitchen, whole upper body visible.",
+  "refs": [
+   "/media/people/grandmother.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/big-and-small-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Two red balls of the same style as the reference side by side on a light tiled floor: a big one (50 cm) on the left and a small one (8 cm) on the right. Plain wall behind.",
+  "refs": [
+   "/media/household/ball.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/big-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A large red ball, the same style as the reference, about 50 cm across, filling most of the frame, on a light tiled floor against a plain wall.",
+  "refs": [
+   "/media/household/ball.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/blue-bottle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of the same blue bottle as the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [
+   "/media/household/bottle.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/circle-plate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same round white plate as the reference, photographed from directly above on a plain light-grey background so it reads as a perfect circle.",
+  "refs": [
+   "/media/household/plate.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/five-apples.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Exactly 5 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 5, no more, no fewer, nothing else in frame.",
+  "refs": [
+   "/media/fruits/apple.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/four-apples.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Exactly 4 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 4, no more, no fewer, nothing else in frame.",
+  "refs": [
+   "/media/fruits/apple.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/one-apple.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Exactly 1 red apple like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 1, no more, no fewer, nothing else in frame.",
+  "refs": [
+   "/media/fruits/apple.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/red-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of the same red ball as the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [
+   "/media/household/ball.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/small-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A small red ball, the same style as the reference, about 6 cm across, small in the middle of the frame, on a light tiled floor against a plain wall.",
+  "refs": [
+   "/media/household/ball.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/square-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A closed square brown gift box with no ribbon, photographed from directly above on a plain light-grey background so it reads as a square.",
+  "refs": [],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/three-apples.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Exactly 3 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 3, no more, no fewer, nothing else in frame.",
+  "refs": [
+   "/media/fruits/apple.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/concepts/two-apples.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Exactly 2 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 2, no more, no fewer, nothing else in frame.",
+  "refs": [
+   "/media/fruits/apple.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/behind/bottle-behind-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The cardboard box from the reference with its flaps closed, and the blue bottle from the reference standing directly behind the box, its top half visible above the box. Camera at a child's eye level, slightly above, the whole box visible on a light tiled floor against a plain wall, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/far/bottle-far-from-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Wide shot of a long empty room: the wooden table from the reference on the far left and the blue bottle from the reference standing on the floor far away on the far right side, with a big empty gap between them.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/front/bottle-front-of-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The cardboard box from the reference with its flaps closed, and the blue bottle from the reference standing on the floor directly in front of the box, closer to the camera. Camera at a child's eye level, slightly above, the whole box visible on a light tiled floor against a plain wall, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/inside/bottle-inside-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing inside the open cardboard box from the reference, clearly visible inside it. Camera at a child's eye level, slightly above, the whole box visible on a light tiled floor against a plain wall, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/left/bottle-left-of-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing on the floor beside the LEFT side of the wooden table from the reference (left as the viewer sees it). The table top is empty. Camera at a child's eye level, straight-on, whole table visible, plain light wall, light tiled floor, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/near/bottle-near-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Same wide shot of the same long empty room as the third reference (the \"far\" photo), with the wooden table on the far left, but now the blue bottle stands on the floor right beside the table, almost touching its leg, and the rest of the room is empty.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp",
+   "/media/positions/far/bottle-far-from-table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/on/bottle-on-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing in the middle of the top of the wooden table from the reference. Camera at a child's eye level, straight-on, whole table visible, plain light wall, light tiled floor, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/outside/bottle-outside-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing on the floor next to, and outside of, the open empty cardboard box from the reference. Camera at a child's eye level, slightly above, the whole box visible on a light tiled floor against a plain wall, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/positions/right/bottle-right-of-table.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The blue bottle from the reference standing on the floor OUTSIDE the table, about 30 cm to the RIGHT of the table's right legs (right as the viewer sees it), clearly not under the table top. The table top is empty. Camera at a child's eye level, straight-on, whole table visible, plain light wall, light tiled floor, nothing else in the scene.",
+  "refs": [
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bed/pillow-on-bed-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding pillow, standing near bed. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/pillow.webp",
+   "/media/furniture/bed.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bed/pillow-on-bed-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping pillow on bed. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/pillow.webp",
+   "/media/furniture/bed.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bedroom/bottle-bedroom-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/bedroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bedroom/bottle-bedroom-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking into bedroom with bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/bedroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bedroom/bottle-bedroom-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on bedside table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/bedroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bookshelf/books-on-bookshelf-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding books, standing at bookshelf. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/furniture/bookshelf.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bookshelf/books-on-bookshelf-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping books on bookshelf. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/furniture/bookshelf.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/ball-inside-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding ball, standing near open box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/ball-inside-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting ball inside box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/ball-outside-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child taking ball out of box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/ball-outside-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping ball on floor next to box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/bottle-inside-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near open box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/bottle-inside-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting bottle inside box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/bottle-outside-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child taking bottle out of box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/box/bottle-outside-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on floor next to box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bring/bring-book-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up book. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bring/bring-book-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child giving book to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bring/bring-bottle-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/bring/bring-bottle-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child giving bottle to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/chair/bottle-on-chair-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near chair. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/chair.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/chair/bottle-on-chair-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on chair seat. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/chair.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/chair/sit-on-chair-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child standing next to chair. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/chair.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/chair/sit-on-chair-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child sitting on chair. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/chair.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/clothes-basket/clothes-in-basket-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up clothes. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/household/clothes-basket.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/clothes-basket/clothes-in-basket-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting clothes inside clothes basket. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/household/clothes-basket.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/cupboard/clothes-in-cupboard-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding folded clothes, standing at cupboard. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/cupboard/clothes-in-cupboard-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child opening cupboard door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/cupboard/clothes-in-cupboard-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping clothes inside cupboard. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/door/shoes-near-door-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding pair of shoes. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/shoes.webp",
+   "/media/household/door.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/door/shoes-near-door-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping shoes on floor near door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/shoes.webp",
+   "/media/household/door.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/fridge/bottle-in-fridge-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, fridge door open. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/fridge.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/fridge/bottle-in-fridge-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting bottle inside fridge. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/household/fridge.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/fruit-basket/fruits-in-basket-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up fruits. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/fruits/fruits.webp",
+   "/media/household/fruit-basket.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/fruit-basket/fruits-in-basket-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting fruits inside fruit basket. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/fruits/fruits.webp",
+   "/media/household/fruit-basket.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/give/ball-to-father-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding ball, walking to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/give/ball-to-father-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child giving ball to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/ball.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/give/bottle-to-grandmother-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, walking to grandmother. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/people/grandmother.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/give/bottle-to-grandmother-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child giving bottle to grandmother. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/people/grandmother.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/come-to-father-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking toward father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/come-to-father-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child standing in front of father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/people/father.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/go-bathroom-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking to bathroom door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/rooms/bathroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/go-bathroom-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child standing inside bathroom. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/rooms/bathroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/go-bedroom-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking to bedroom door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/rooms/bedroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/go-bedroom-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child standing inside bedroom with empty hands. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/rooms/bedroom.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/walk-with-grandmother-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding grandmother's hand. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/people/grandmother.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/go/walk-with-grandmother-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child and grandmother walking together. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/people/grandmother.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/bottle-kitchen-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/bottle-kitchen-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking into kitchen with bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/bottle-kitchen-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/plate-kitchen-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding plate with both hands. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/plate.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/plate-kitchen-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping plate on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/plate.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/take-plate-kitchen-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding plate with both hands. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/plate.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/take-plate-kitchen-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking into kitchen with plate. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/plate.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/kitchen/take-plate-kitchen-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping plate on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/plate.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/book-to-bag-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up book. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/book-to-bag-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child finding school bag. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/book-to-bag-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child opening school bag. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/book-to-bag-4.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting book inside school bag. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/bottle-to-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/bottle-to-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking to table with bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/bottle-to-table-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/clothes-to-cupboard-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up folded clothes. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/clothes-to-cupboard-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking to cupboard with clothes. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/clothes-to-cupboard-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child opening cupboard door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/clothes-to-cupboard-4.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping clothes inside cupboard. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/multi-step/clothes-to-cupboard-5.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child closing cupboard door. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/clothes/clothes.webp",
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/school-bag/book-in-bag-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding book, school bag open. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/school-bag/book-in-bag-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting book inside school bag. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/book-on-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding book, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/book-on-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping book on table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/school/book.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-left-of-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-left-of-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on floor, left of table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-on-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-right-of-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding bottle, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/bottle-right-of-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping bottle on floor, right of table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/bottle.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/stand-near-table-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking to table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/table/stand-near-table-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child standing still next to table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/furniture/table.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/toy-box/toys-in-toy-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up toys from floor. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/toys.webp",
+   "/media/household/toy-box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/toy-box/toys-in-toy-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting toys inside toy box. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/toys.webp",
+   "/media/household/toy-box.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/vegetable-basket/vegetables-in-basket-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child picking up vegetables. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/vegetables/vegetables.webp",
+   "/media/household/vegetable-basket.webp"
+  ],
+  "date": "2026-11-27"
+ },
+ "/media/instructions/vegetable-basket/vegetables-in-basket-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting vegetables inside vegetable basket. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/vegetables/vegetables.webp",
+   "/media/household/vegetable-basket.webp"
+  ],
+  "date": "2026-11-27"
+ }
+}

@@ -1,0 +1,98 @@
+import { describe, expect, it } from "vitest";
+import { resolveText } from "../engine/text";
+import type { LessonItem, Media, TeachingText } from "../engine/types";
+import { categories, items, modes } from "./index";
+
+function allMedia(item: LessonItem): Media[] {
+  switch (item.kind) {
+    case "recognition":
+      return [item.image, ...item.learningSteps.flatMap((s) => (s.media ? [s.media] : []))];
+    case "spatial":
+      return [item.image];
+    case "instruction":
+    case "sequence":
+      return [...(item.promptMedia ?? []), ...[item.demonstration].flat()];
+  }
+}
+
+function allText(item: LessonItem): TeachingText[] {
+  switch (item.kind) {
+    case "recognition":
+      return item.learningSteps.flatMap((s) => [s.question, s.answer]);
+    case "spatial":
+      return [item.question, item.answer];
+    case "instruction":
+      return [item.command];
+    case "sequence":
+      return [item.command, ...item.steps];
+  }
+}
+
+describe("content", () => {
+  it("has unique ids", () => {
+    const dupes = (ids: string[]) => ids.filter((id, i) => ids.indexOf(id) !== i);
+    expect(dupes(items.map((i) => i.id))).toEqual([]);
+    expect(dupes(categories.map((c) => c.id))).toEqual([]);
+    expect(dupes(modes.map((m) => m.id))).toEqual([]);
+  });
+
+  it("puts every category in a real mode and every item in a real category", () => {
+    const modeIds = new Set(modes.map((m) => m.id));
+    const categoryIds = new Set(categories.map((c) => c.id));
+    expect(categories.filter((c) => !modeIds.has(c.modeId)).map((c) => c.id)).toEqual([]);
+    expect(items.filter((i) => !categoryIds.has(i.categoryId)).map((i) => i.id)).toEqual([]);
+  });
+
+  it("gives every category at least one item", () => {
+    const used = new Set(items.map((i) => i.categoryId));
+    expect(categories.filter((c) => !used.has(c.id)).map((c) => c.id)).toEqual([]);
+  });
+
+  it("gives recognition items at least one step and sequences at least two", () => {
+    for (const item of items) {
+      if (item.kind === "recognition") expect(item.learningSteps.length, item.id).toBeGreaterThan(0);
+      if (item.kind === "sequence") expect(item.steps.length, item.id).toBeGreaterThan(1);
+    }
+  });
+
+  it("keeps media under /media with alt text", () => {
+    for (const item of items) {
+      for (const m of allMedia(item)) {
+        expect(m.src, item.id).toMatch(/^\/media\//);
+        expect(m.alt.trim(), item.id).not.toBe("");
+      }
+    }
+  });
+
+  it("demonstrations are a GIF/video or at least two still frames", () => {
+    for (const item of items) {
+      if (item.kind === "instruction" || item.kind === "sequence") {
+        const demo = item.demonstration;
+        if (Array.isArray(demo)) expect(demo.length, item.id).toBeGreaterThan(1);
+        else expect(["gif", "video"], item.id).toContain(demo.type);
+      }
+    }
+  });
+
+  it("gives sequences one frame per step when they use frames", () => {
+    for (const item of items) {
+      if (item.kind === "sequence" && Array.isArray(item.demonstration)) {
+        expect(item.demonstration.length, item.id).toBe(item.steps.length);
+      }
+    }
+  });
+
+  it("has non-empty level1 text everywhere", () => {
+    for (const item of items) {
+      for (const text of allText(item)) expect(resolveText(text, 1).trim(), item.id).not.toBe("");
+    }
+  });
+
+  it("highlights a position word that appears in the answer", () => {
+    for (const item of items) {
+      if (item.kind === "spatial") {
+        expect(resolveText(item.answer, 1).toLowerCase(), item.id).toMatch(new RegExp(`\\b${item.concept}\\b`));
+      }
+    }
+  });
+});
