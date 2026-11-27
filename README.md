@@ -48,11 +48,15 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 | Where Is It? | `SpatialLesson` | *Where is bottle?* → *Bottle under table* (position word highlighted) |
 | Put It | `InstructionLesson` | *Keep bottle on table* → Show Me → GIF |
 | Do This | `InstructionLesson`, `SequenceLesson` | *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
-| People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Doctor helps people* |
+| People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is helping people?* → *Doctor is helping people* |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
 | Random Practice | any | a shuffled mix from the modes you pick |
 
 A mode with one category opens that lesson directly.
+
+On every screen the sentence sits **above** the picture, and each demonstration phrase sits above its photo (beside it on a phone held upright).
+
+Occupations always follow the same pattern: name the profession (*This is chef*), then ask who is doing the job in the picture (*Who is cooking food?* → *Chef is cooking food*). People in commands are *man* and *woman* (*Give ball to man*), not family names.
 
 ## The four engines
 
@@ -115,8 +119,8 @@ Files go in `public/media/…` at the exact path the content names, as **WebP, 1
 
 There are two sources:
 
-1. **Real photos from Wikimedia Commons** for everyday objects with good open-licensed photos (vegetables, fruits, animals, vehicles, some food, buildings). Each one was checked by eye, including that its colour matches the sentence. Authors and licenses are in [`public/media/credits.json`](public/media/credits.json) and on the in-app **Parent settings → Photo credits** page. Keep that file when you ship the app, since CC BY and CC BY-SA require attribution.
-2. **AI-generated photos** for everything that must look the same across lessons: the child, family members, the blue bottle, the table, the box, the rooms, the position scenes and every demonstration photo. The prompts are in [`scripts/image-specs.mjs`](scripts/image-specs.mjs). Anchor images (the child, the bottle, the table…) are made first, then passed as reference images into every scene that uses them, so the child sees the *same* bottle in every lesson. Each generated file's prompt is recorded in `public/media/generated.json`.
+1. **Real photos from Wikimedia Commons** for everyday objects with good open-licensed photos (the first vegetables and fruits, animals, vehicles, some food, buildings). Each one was checked by eye, including that its colour matches the sentence. Authors and licenses are in [`public/media/credits.json`](public/media/credits.json) and on the in-app **Parent settings → Photo credits** page. Keep that file when you ship the app, since CC BY and CC BY-SA require attribution.
+2. **AI-generated photos** for the later vegetables and fruits, and for everything that must look the same across lessons: the child, the man and woman, the blue bottle, the table, the box, the rooms, the position scenes and every demonstration photo. The prompts are in [`scripts/image-specs.mjs`](scripts/image-specs.mjs). Anchor images (the child, the bottle, the table…) are made first, then passed as reference images into every scene that uses them, so the child sees the *same* bottle in every lesson. Each generated file's prompt is recorded in `public/media/generated.json`.
 
 ```bash
 # .env.local (git-ignored). Either key works; Gemini is used if both are set.

@@ -65,6 +65,46 @@ export const thingItems: RecognitionItem[] = [
     step("What color?", "Cabbage is green color"),
     step("What is cabbage?", "Cabbage is vegetable"),
   ]),
+  thing("cauliflower", "vegetables", "/media/vegetables/cauliflower.webp", "Cauliflower", [
+    step("What is this?", "This is cauliflower"),
+    step("What color?", "Cauliflower is white color"),
+    step("What is cauliflower?", "Cauliflower is vegetable"),
+  ]),
+  thing("cucumber", "vegetables", "/media/vegetables/cucumber.webp", "Cucumber", [
+    step("What is this?", "This is cucumber"),
+    step("What color?", "Cucumber is green color"),
+    step("What is cucumber?", "Cucumber is vegetable"),
+  ]),
+  thing("pumpkin", "vegetables", "/media/vegetables/pumpkin.webp", "Pumpkin", [
+    step("What is this?", "This is pumpkin"),
+    step("What color?", "Pumpkin is orange color"),
+    step("What is pumpkin?", "Pumpkin is vegetable"),
+  ]),
+  thing("capsicum", "vegetables", "/media/vegetables/capsicum.webp", "Capsicum", [
+    step("What is this?", "This is capsicum"),
+    step("What color?", "Capsicum is green color"),
+    step("What is capsicum?", "Capsicum is vegetable"),
+  ]),
+  thing("radish", "vegetables", "/media/vegetables/radish.webp", "Radish", [
+    step("What is this?", "This is radish"),
+    step("What color?", "Radish is white color"),
+    step("What is radish?", "Radish is vegetable"),
+  ]),
+  thing("corn", "vegetables", "/media/vegetables/corn.webp", "Corn", [
+    step("What is this?", "This is corn"),
+    step("What color?", "Corn is yellow color"),
+    step("What is corn?", "Corn is vegetable"),
+  ]),
+  thing("beans", "vegetables", "/media/vegetables/beans.webp", "Beans", [
+    step("What is this?", "This is beans"),
+    step("What color?", "Beans is green color"),
+    step("What is beans?", "Beans is vegetable"),
+  ]),
+  thing("ladies-finger", "vegetables", "/media/vegetables/ladies-finger.webp", "Ladies finger", [
+    step("What is this?", "This is ladies finger"),
+    step("What color?", "Ladies finger is green color"),
+    step("What is ladies finger?", "Ladies finger is vegetable"),
+  ]),
 
   /* ---------- Fruits ---------- */
   thing("apple", "fruits", "/media/fruits/apple.webp", "Apple", [
@@ -91,6 +131,46 @@ export const thingItems: RecognitionItem[] = [
     step("What is this?", "This is grapes"),
     step("What color?", "Grapes is green color"),
     step("What is grapes?", "Grapes is fruit"),
+  ]),
+  thing("watermelon", "fruits", "/media/fruits/watermelon.webp", "Watermelon", [
+    step("What is this?", "This is watermelon"),
+    step("What color?", "Watermelon is green color"),
+    step("What is watermelon?", "Watermelon is fruit"),
+  ]),
+  thing("pineapple", "fruits", "/media/fruits/pineapple.webp", "Pineapple", [
+    step("What is this?", "This is pineapple"),
+    step("What color?", "Pineapple is yellow color"),
+    step("What is pineapple?", "Pineapple is fruit"),
+  ]),
+  thing("strawberry", "fruits", "/media/fruits/strawberry.webp", "Strawberry", [
+    step("What is this?", "This is strawberry"),
+    step("What color?", "Strawberry is red color"),
+    step("What is strawberry?", "Strawberry is fruit"),
+  ]),
+  thing("pomegranate", "fruits", "/media/fruits/pomegranate.webp", "Pomegranate", [
+    step("What is this?", "This is pomegranate"),
+    step("What color?", "Pomegranate is red color"),
+    step("What is pomegranate?", "Pomegranate is fruit"),
+  ]),
+  thing("guava", "fruits", "/media/fruits/guava.webp", "Guava", [
+    step("What is this?", "This is guava"),
+    step("What color?", "Guava is green color"),
+    step("What is guava?", "Guava is fruit"),
+  ]),
+  thing("papaya", "fruits", "/media/fruits/papaya.webp", "Papaya", [
+    step("What is this?", "This is papaya"),
+    step("What color?", "Papaya is yellow color"),
+    step("What is papaya?", "Papaya is fruit"),
+  ]),
+  thing("lemon", "fruits", "/media/fruits/lemon.webp", "Lemon", [
+    step("What is this?", "This is lemon"),
+    step("What color?", "Lemon is yellow color"),
+    step("What is lemon?", "Lemon is fruit"),
+  ]),
+  thing("coconut", "fruits", "/media/fruits/coconut.webp", "Coconut", [
+    step("What is this?", "This is coconut"),
+    step("What color?", "Coconut is brown color"),
+    step("What is coconut?", "Coconut is fruit"),
   ]),
 
   /* ---------- Animals ---------- */
@@ -132,10 +212,10 @@ export const thingItems: RecognitionItem[] = [
     step("What color?", "Bus is yellow color"),
     step("What is bus?", "Bus is vehicle"),
   ]),
-  thing("bicycle", "vehicles", "/media/vehicles/bicycle.webp", "Bicycle", [
-    step("What is this?", "This is bicycle"),
-    step("What color?", "Bicycle is white color"),
-    step("What is bicycle?", "Bicycle is vehicle"),
+  thing("cycle", "vehicles", "/media/vehicles/cycle.webp", "Cycle", [
+    step("What is this?", "This is cycle"),
+    step("What color?", "Cycle is white color"),
+    step("What is cycle?", "Cycle is vehicle"),
   ]),
   thing("auto-rickshaw", "vehicles", "/media/vehicles/auto-rickshaw.webp", "Auto rickshaw", [
     step("What is this?", "This is auto"),

@@ -11,36 +11,34 @@ const r = (id: string, categoryId: string, src: string, alt: string, steps: Reco
 
 export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- People ---------- */
-  r("father", "people", "/media/people/father.webp", "Father", [step("Who is this?", "This is father")]),
-  r("mother", "people", "/media/people/mother.webp", "Mother", [step("Who is this?", "This is mother")]),
-  r("grandmother", "people", "/media/people/grandmother.webp", "Grandmother", [step("Who is this?", "This is grandmother")]),
-  r("grandfather", "people", "/media/people/grandfather.webp", "Grandfather", [step("Who is this?", "This is grandfather")]),
+  r("man", "people", "/media/people/man.webp", "Man", [step("Who is this?", "This is man")]),
+  r("woman", "people", "/media/people/woman.webp", "Woman", [step("Who is this?", "This is woman")]),
   r("boy", "people", "/media/people/boy.webp", "Boy", [step("Who is this?", "This is boy")]),
   r("girl", "people", "/media/people/girl.webp", "Girl", [step("Who is this?", "This is girl")]),
   r("baby", "people", "/media/people/baby.webp", "Baby", [step("Who is this?", "This is baby")]),
 
-  /* ---------- Occupations ---------- */
+  /* ---------- Occupations: name the profession, then "Who is <doing>?" → "<Profession> is <doing>" ---------- */
   r("doctor", "occupations", "/media/occupations/doctor.webp", "Doctor", [
     step("Who is this?", "This is doctor"),
     step("Where work?", "Doctor works hospital", { media: img("/media/places/hospital.webp", "Hospital") }),
-    step("What doing?", "Doctor helps people", { media: img("/media/occupations/doctor-helping.webp", "Doctor checking a child") }),
+    step("Who is helping people?", "Doctor is helping people", { media: img("/media/occupations/doctor-helping.webp", "Doctor checking a child") }),
   ]),
   r("teacher", "occupations", "/media/occupations/teacher.webp", "Teacher", [
     step("Who is this?", "This is teacher"),
     step("Where work?", "Teacher works school", { media: img("/media/places/school.webp", "School") }),
-    step("What doing?", "Teacher teaches children"),
+    step("Who is teaching children?", "Teacher is teaching children", { media: img("/media/occupations/teacher-teaching.webp", "Teacher teaching children in a classroom") }),
   ]),
   r("police", "occupations", "/media/occupations/police.webp", "Police", [
     step("Who is this?", "This is police"),
-    step("What doing?", "Police helps people"),
+    step("Who is stopping cars?", "Police is stopping cars", { media: img("/media/occupations/police-stopping-cars.webp", "Police officer stopping cars at a crossing") }),
   ]),
   r("driver", "occupations", "/media/occupations/driver.webp", "Driver", [
     step("Who is this?", "This is driver"),
-    step("What doing?", "Driver drives bus"),
+    step("Who is driving bus?", "Driver is driving bus"),
   ]),
-  r("cook", "occupations", "/media/occupations/cook.webp", "Cook", [
-    step("Who is this?", "This is cook"),
-    step("What doing?", "Cook makes food"),
+  r("chef", "occupations", "/media/occupations/chef.webp", "Chef", [
+    step("Who is this?", "This is chef"),
+    step("Who is cooking food?", "Chef is cooking food"),
   ]),
 
   /* ---------- Places ---------- */
@@ -96,6 +94,6 @@ export const actionItems: RecognitionItem[] = [
   action("boy-sitting", img("/media/actions/boy-sitting.webp", "Boy sitting"), "Boy sitting"),
   action("boy-sleeping", img("/media/actions/boy-sleeping.webp", "Boy sleeping"), "Boy sleeping"),
   action("girl-walking", img("/media/actions/girl-walking.webp", "Girl walking"), "Girl walking"),
-  action("father-driving", img("/media/actions/father-driving.webp", "Father driving"), "Father driving"),
-  action("grandmother-cooking", img("/media/actions/grandmother-cooking.webp", "Grandmother cooking"), "Grandmother cooking"),
+  action("man-driving", img("/media/actions/man-driving.webp", "Man driving"), "Man driving"),
+  action("woman-cooking", img("/media/actions/woman-cooking.webp", "Woman cooking"), "Woman cooking"),
 ];

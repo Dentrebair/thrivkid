@@ -33,8 +33,8 @@ export const M = {
   vegetables: img("/media/vegetables/vegetables.webp", "Vegetables"),
   fruits: img("/media/fruits/fruits.webp", "Fruits"),
 
-  father: img("/media/people/father.webp", "Father"),
-  grandmother: img("/media/people/grandmother.webp", "Grandmother"),
+  man: img("/media/people/man.webp", "Man"),
+  woman: img("/media/people/woman.webp", "Woman"),
 
   bedroom: img("/media/rooms/bedroom.webp", "Bedroom"),
   kitchen: img("/media/rooms/kitchen.webp", "Kitchen"),

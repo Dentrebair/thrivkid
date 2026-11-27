@@ -18,16 +18,14 @@ const OBJ = (what) => `Product-style photo of ${what}, centred, whole object in 
 // Anchors -------------------------------------------------------------------
 export const CHILD = "/media/people/boy.webp";
 export const GIRL = "/media/people/girl.webp";
-export const FATHER = "/media/people/father.webp";
-export const GRANDMOTHER = "/media/people/grandmother.webp";
+export const MAN = "/media/people/man.webp";
+export const WOMAN = "/media/people/woman.webp";
 
 const P = {
   boy: "a 6-year-old Indian boy with short black hair, wearing a plain green t-shirt and navy-blue shorts, barefoot",
   girl: "a 6-year-old Indian girl with black hair in two plaits, wearing a plain yellow cotton dress",
-  father: "an Indian man in his mid-thirties with short black hair and a trimmed beard, wearing a light-blue shirt and dark trousers",
-  mother: "an Indian woman in her early thirties wearing a simple maroon salwar kameez, hair tied back",
-  grandmother: "an Indian grandmother around 65 years old with grey hair in a bun, wearing a simple green cotton saree",
-  grandfather: "an Indian grandfather around 68 years old with white hair and glasses, wearing a white kurta",
+  man: "an Indian man in his mid-thirties with short black hair and a trimmed beard, wearing a light-blue shirt and dark trousers",
+  woman: "an Indian woman in her early thirties wearing a simple maroon salwar kameez, hair tied back",
 };
 
 const person = (who) => `Full-body photo of ${who}, standing naturally and facing the camera with a gentle smile, ${HOME}.`;
@@ -36,10 +34,8 @@ export const SPECS = [
   // People (anchors)
   { src: CHILD, tier: 0, aspect: "3:4", prompt: person(P.boy) },
   { src: GIRL, tier: 0, aspect: "3:4", prompt: person(P.girl) },
-  { src: FATHER, tier: 0, aspect: "3:4", prompt: person(P.father) },
-  { src: "/media/people/mother.webp", tier: 0, aspect: "3:4", prompt: person(P.mother) },
-  { src: GRANDMOTHER, tier: 0, aspect: "3:4", prompt: person(P.grandmother) },
-  { src: "/media/people/grandfather.webp", tier: 0, aspect: "3:4", prompt: person(P.grandfather) },
+  { src: MAN, tier: 0, aspect: "3:4", prompt: person(P.man) },
+  { src: WOMAN, tier: 0, aspect: "3:4", prompt: person(P.woman) },
   { src: "/media/people/baby.webp", tier: 0, prompt: `A 10-month-old Indian baby in a plain white onesie sitting on a soft cream blanket, ${HOME}.` },
 
   // Objects reused across lessons (anchors)
@@ -66,6 +62,26 @@ export const SPECS = [
   { src: "/media/food/egg.webp", tier: 0, prompt: OBJ("two plain white chicken eggs") },
   { src: "/media/vegetables/cabbage.webp", tier: 0, prompt: OBJ("one whole fresh green cabbage head") },
 
+  // More vegetables and fruits: one whole item, colour matching its sentence ("Cauliflower is white color").
+  ...Object.entries({
+    "vegetables/cauliflower": "one whole fresh white cauliflower head with a few green leaves around it",
+    "vegetables/cucumber": "two whole fresh green cucumbers",
+    "vegetables/pumpkin": "one whole round orange pumpkin",
+    "vegetables/capsicum": "one whole fresh green capsicum (bell pepper)",
+    "vegetables/radish": "two whole long white radishes (mooli) with short green tops",
+    "vegetables/corn": "one fresh yellow corn cob with the husk peeled back",
+    "vegetables/beans": "a small heap of fresh green beans",
+    "vegetables/ladies-finger": "a small heap of fresh green ladies finger (okra) pods",
+    "fruits/watermelon": "one whole round green striped watermelon",
+    "fruits/pineapple": "one whole ripe golden-yellow pineapple with its green crown",
+    "fruits/strawberry": "three fresh red strawberries with green tops",
+    "fruits/pomegranate": "one whole red pomegranate",
+    "fruits/guava": "two whole fresh green guavas",
+    "fruits/papaya": "one whole ripe yellow papaya",
+    "fruits/lemon": "two whole yellow lemons",
+    "fruits/coconut": "one whole brown dry coconut with its hairy husk",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: OBJ(what) })),
+
   // Rooms & furniture (anchors)
   { src: "/media/rooms/bedroom.webp", tier: 0, prompt: `A simple child-friendly bedroom ${HOME}: a single bed with a plain blue bedsheet, a small wooden bedside table with nothing on it, a window with daylight. Wide shot showing the whole room.` },
   { src: "/media/rooms/kitchen.webp", tier: 0, prompt: `A simple clean Indian kitchen ${HOME}: a grey granite counter with nothing on it, a steel sink and white cabinets. Wide shot.` },
@@ -82,7 +98,10 @@ export const SPECS = [
   { src: "/media/occupations/teacher.webp", tier: 0, aspect: "3:4", prompt: "An Indian woman teacher in a simple cotton saree standing beside a green chalkboard in a primary classroom, holding a book, facing the camera. The chalkboard is blank." },
   { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: "Full-body photo of an Indian police officer in a plain khaki uniform and cap, standing on a quiet street, facing the camera. No badges with readable text." },
   { src: "/media/occupations/driver.webp", tier: 0, prompt: "An Indian bus driver in a plain khaki shirt sitting in the driver's seat of a bus, hands on the large steering wheel, seen through the open door." },
-  { src: "/media/occupations/cook.webp", tier: 0, aspect: "3:4", prompt: "An Indian cook in a white chef's coat and cap stirring a pot on a stove in a clean commercial kitchen." },
+  { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: "An Indian chef in a white chef's coat and cap stirring a pot on a stove in a clean commercial kitchen." },
+  // "Who is <doing>?" pictures: the same person as the profession photo, doing the job.
+  { src: "/media/occupations/teacher-teaching.webp", tier: 1, refs: ["/media/occupations/teacher.webp"], prompt: "The same teacher as the reference standing at the blank green chalkboard and teaching a small class of Indian primary-school children who sit at desks facing her, seen from the back of the classroom. The children's faces are not the focus." },
+  { src: "/media/occupations/police-stopping-cars.webp", tier: 1, refs: ["/media/occupations/police.webp"], prompt: "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime." },
 
   // Concepts (reuse anchors)
   { src: "/media/concepts/red-ball.webp", tier: 1, refs: ["/media/household/ball.webp"], prompt: OBJ("the same red ball as the reference") },
@@ -105,8 +124,8 @@ export const SPECS = [
   { src: "/media/actions/boy-sitting.webp", tier: 1, refs: [CHILD, "/media/furniture/chair.webp"], prompt: `The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible ${HOME}.` },
   { src: "/media/actions/boy-sleeping.webp", tier: 1, refs: [CHILD, "/media/furniture/bed.webp"], prompt: "The same boy as the reference sleeping peacefully on his side on the same bed as the reference, under a light sheet, eyes closed." },
   { src: "/media/actions/girl-walking.webp", tier: 1, refs: [GIRL], prompt: "The same girl as the reference walking along a quiet park path, mid-step, whole body visible, side view." },
-  { src: "/media/actions/father-driving.webp", tier: 1, refs: [FATHER], prompt: "The same man as the reference driving a car, both hands on the steering wheel, seen from the passenger seat, looking at the road." },
-  { src: "/media/actions/grandmother-cooking.webp", tier: 1, refs: [GRANDMOTHER], prompt: "The same grandmother as the reference stirring a pot on a gas stove in a simple Indian kitchen, whole upper body visible." },
+  { src: "/media/actions/man-driving.webp", tier: 1, refs: [MAN], prompt: "The same man as the reference driving a car, both hands on the steering wheel, seen from the passenger seat, looking at the road." },
+  { src: "/media/actions/woman-cooking.webp", tier: 1, refs: [WOMAN], prompt: "The same woman as the reference stirring a pot on a gas stove in a simple Indian kitchen, whole upper body visible." },
 ];
 
 // Positions: same bottle + same table/box, only the position changes.
@@ -132,8 +151,8 @@ SPECS.push(
 export function frameSpec(frame, promptMedia) {
   const refs = [CHILD, ...promptMedia.map((m) => m.src)];
   const text = frame.alt.toLowerCase();
-  if (text.includes("father") && !refs.includes(FATHER)) refs.push(FATHER);
-  if (text.includes("grandmother") && !refs.includes(GRANDMOTHER)) refs.push(GRANDMOTHER);
+  if (/\bman\b/.test(text) && !refs.includes(MAN)) refs.push(MAN);
+  if (/\bwoman\b/.test(text) && !refs.includes(WOMAN)) refs.push(WOMAN);
   return {
     src: frame.src,
     tier: 2,

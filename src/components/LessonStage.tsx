@@ -13,12 +13,11 @@ interface Props {
 
 /**
  * The one layout every lesson uses:
- * LARGE MEDIA → ONE SHORT LINE → ONE BUTTON.
+ * ONE SHORT LINE (above the picture) → LARGE MEDIA → ONE BUTTON.
  */
 export function LessonStage({ media, text, variant, progress, actions }: Props) {
   return (
     <div className={`stage stage-${variant}${media ? "" : " stage-no-media"}`}>
-      {media && <div className="stage-media">{media}</div>}
       <div className="stage-text" aria-live="polite">
         <p className={`teach teach-${variant}`}>{text}</p>
         {progress && progress.count > 1 && (
@@ -29,6 +28,7 @@ export function LessonStage({ media, text, variant, progress, actions }: Props) 
           </div>
         )}
       </div>
+      {media && <div className="stage-media">{media}</div>}
       <div className="stage-actions">{actions}</div>
     </div>
   );

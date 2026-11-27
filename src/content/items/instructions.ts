@@ -140,20 +140,20 @@ export const sortingItems: InstructionItem[] = [
 export const actionCommandItems: InstructionItem[] = [
   instr("bring-bottle", "bring", "Bring bottle", [M.bottle], `${I}/bring/bring-bottle`, [
     ["Take bottle", "Child picking up bottle"],
-    ["Give bottle to father", "Child giving bottle to father"],
+    ["Give bottle to man", "Child giving bottle to man"],
   ]),
   instr("bring-book", "bring", "Bring book", [M.book], `${I}/bring/bring-book`, [
     ["Take book", "Child picking up book"],
-    ["Give book to father", "Child giving book to father"],
+    ["Give book to man", "Child giving book to man"],
   ]),
 
-  instr("give-ball-father", "give", "Give ball to father", [M.ball, M.father], `${I}/give/ball-to-father`, [
-    ["Go to father", "Child holding ball, walking to father"],
-    ["Give ball to father", "Child giving ball to father"],
+  instr("give-ball-man", "give", "Give ball to man", [M.ball, M.man], `${I}/give/ball-to-man`, [
+    ["Go to man", "Child holding ball, walking to man"],
+    ["Give ball to man", "Child giving ball to man"],
   ]),
-  instr("give-bottle-grandmother", "give", "Give bottle to grandmother", [M.bottle, M.grandmother], `${I}/give/bottle-to-grandmother`, [
-    ["Go to grandmother", "Child holding bottle, walking to grandmother"],
-    ["Give bottle to grandmother", "Child giving bottle to grandmother"],
+  instr("give-bottle-woman", "give", "Give bottle to woman", [M.bottle, M.woman], `${I}/give/bottle-to-woman`, [
+    ["Go to woman", "Child walking mid-stride across the room toward woman, holding bottle against his chest; woman stands far away on the other side of the room, big empty gap between them, not touching"],
+    ["Give bottle to woman", "Child giving bottle to woman"],
   ]),
 
   instr("take-plate-kitchen", "take", "Take plate to kitchen", [M.plate, M.kitchen], `${I}/kitchen/take-plate-kitchen`, [
@@ -178,13 +178,13 @@ export const actionCommandItems: InstructionItem[] = [
     ["Go to table", "Child walking to table"],
     ["Stand near table", "Child standing still next to table"],
   ]),
-  instr("come-to-father", "go", "Come to father", [M.father], `${I}/go/come-to-father`, [
-    ["Walk to father", "Child walking toward father"],
-    ["Stand near father", "Child standing in front of father"],
+  instr("come-to-man", "go", "Come to man", [M.man], `${I}/go/come-to-man`, [
+    ["Walk to man", "Child walking toward man"],
+    ["Stand near man", "Child standing in front of man"],
   ]),
-  instr("walk-with-grandmother", "go", "Walk with grandmother", [M.grandmother], `${I}/go/walk-with-grandmother`, [
-    ["Hold grandmother hand", "Child holding grandmother's hand"],
-    ["Walk with grandmother", "Child and grandmother walking together"],
+  instr("walk-with-woman", "go", "Walk with woman", [M.woman], `${I}/go/walk-with-woman`, [
+    ["Hold woman hand", "Child holding woman's hand"],
+    ["Walk with woman", "Child and woman walking together"],
   ]),
 ];
 
