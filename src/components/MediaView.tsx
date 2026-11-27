@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useState } from "react";
 import type { Demonstration, Media } from "../engine/types";
 import { useTeachingText } from "../lessons/shared";
+import { assetUrl } from "../engine/url";
 
 interface Props {
   media: Media;
@@ -44,7 +45,7 @@ export function MediaView({ media, replayKey = 0, fallbackSteps, compact, showAl
         <video
           key={`${media.src}#${replayKey}`}
           className="media"
-          src={media.src}
+          src={assetUrl(media.src)}
           aria-label={media.alt}
           autoPlay
           muted
@@ -54,12 +55,12 @@ export function MediaView({ media, replayKey = 0, fallbackSteps, compact, showAl
         />
       );
     case "audio":
-      return <audio className="media-audio" src={media.src} aria-label={media.alt} controls onError={onError} />;
+      return <audio className="media-audio" src={assetUrl(media.src)} aria-label={media.alt} controls onError={onError} />;
     case "gif":
     case "image":
     default: {
       // A query string forces the browser to restart the GIF animation.
-      const src = media.type === "gif" && replayKey > 0 ? `${media.src}?replay=${replayKey}` : media.src;
+      const src = assetUrl(media.type === "gif" && replayKey > 0 ? `${media.src}?replay=${replayKey}` : media.src);
       return <img key={src} className="media" src={src} alt={media.alt} draggable={false} onError={onError} />;
     }
   }
@@ -69,7 +70,7 @@ export function MediaView({ media, replayKey = 0, fallbackSteps, compact, showAl
 export function CoverImage({ media }: { media?: Media }) {
   const [failed, setFailed] = useState(false);
   if (!media || failed || media.type === "audio") return null;
-  return <img className="tile-cover" src={media.src} alt="" draggable={false} onError={() => setFailed(true)} />;
+  return <img className="tile-cover" src={assetUrl(media.src)} alt="" draggable={false} onError={() => setFailed(true)} />;
 }
 
 const FRAME_DELAY_MS = 1400;

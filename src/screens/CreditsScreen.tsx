@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { assetUrl } from "../engine/url";
 import { navigate } from "../router";
 
 interface Credit {
@@ -15,7 +16,7 @@ export function CreditsScreen() {
   const [credits, setCredits] = useState<Credit[] | null>(null);
 
   useEffect(() => {
-    fetch("/media/credits.json")
+    fetch(assetUrl("/media/credits.json"))
       .then((r) => (r.ok ? r.json() : []))
       .then(setCredits)
       .catch(() => setCredits([]));
