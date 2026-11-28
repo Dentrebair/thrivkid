@@ -6,20 +6,29 @@ interface Props {
   media?: ReactNode;
   text: ReactNode;
   variant: TextVariant;
+  /**
+   * Keep the sentence's space but don't show it. Before Show the child sees only the
+   * picture; reserving the space stops the picture jumping when the text appears.
+   */
+  hideText?: boolean;
   /** Number of steps and current index, drawn as small dots for the parent. */
   progress?: { count: number; index: number };
+  /** Optional panel shown between the picture and the buttons (the Skip to gallery). */
+  panel?: ReactNode;
   actions: ReactNode;
 }
 
 /**
  * The one layout every lesson uses:
- * ONE SHORT LINE (above the picture) → LARGE MEDIA → ONE BUTTON.
+ * ONE SHORT LINE (above the picture, hidden until Show) → LARGE MEDIA → ONE BUTTON.
  */
-export function LessonStage({ media, text, variant, progress, actions }: Props) {
+export function LessonStage({ media, text, variant, hideText, progress, panel, actions }: Props) {
   return (
     <div className={`stage stage-${variant}${media ? "" : " stage-no-media"}`}>
       <div className="stage-text" aria-live="polite">
-        <p className={`teach teach-${variant}`}>{text}</p>
+        <p className={`teach teach-${variant}${hideText ? " teach-hidden" : ""}`} aria-hidden={hideText || undefined}>
+          {text}
+        </p>
         {progress && progress.count > 1 && (
           <div className="dots" aria-hidden="true">
             {Array.from({ length: progress.count }, (_, i) => (
@@ -29,6 +38,7 @@ export function LessonStage({ media, text, variant, progress, actions }: Props) 
         )}
       </div>
       {media && <div className="stage-media">{media}</div>}
+      {panel}
       <div className="stage-actions">{actions}</div>
     </div>
   );
@@ -42,9 +52,32 @@ export function PrimaryButton({ children, onClick }: { children: ReactNode; onCl
   );
 }
 
-export function SecondaryButton({ children, onClick, disabled }: { children: ReactNode; onClick: () => void; disabled?: boolean }) {
+export function SecondaryButton({
+  children,
+  onClick,
+  disabled,
+  expanded,
+  controls,
+  id,
+}: {
+  children: ReactNode;
+  onClick: () => void;
+  disabled?: boolean;
+  /** For a button that opens a panel (Skip to). */
+  expanded?: boolean;
+  controls?: string;
+  id?: string;
+}) {
   return (
-    <button type="button" className="btn btn-secondary" onClick={onClick} disabled={disabled}>
+    <button
+      type="button"
+      id={id}
+      className="btn btn-secondary"
+      onClick={onClick}
+      disabled={disabled}
+      aria-expanded={expanded}
+      aria-controls={controls}
+    >
       {children}
     </button>
   );

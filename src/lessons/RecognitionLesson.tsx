@@ -6,10 +6,11 @@ import type { RecognitionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
- * Picture → question → parent taps Show → answer → Next … for every learning step.
+ * Picture only → parent asks the step's question aloud → Show → answer → Next … for every
+ * learning step. Questions are never shown; the parent guide lists them.
  * Used for things, concepts, people, places, rooms and actions.
  */
-export function RecognitionLesson({ item, onFinish, onBack, finishLabel }: EngineProps<RecognitionItem>) {
+export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<RecognitionItem>) {
   const t = useTeachingText();
   const [stepIndex, setStepIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -38,15 +39,18 @@ export function RecognitionLesson({ item, onFinish, onBack, finishLabel }: Engin
 
   return (
     <LessonStage
+      panel={skipTo?.panel}
       media={<MediaView media={step.media ?? item.image} />}
-      variant={revealed ? "answer" : "question"}
-      text={revealed ? t(step.answer) : t(step.question)}
+      variant="answer"
+      text={t(step.answer)}
+      hideText={!revealed}
       progress={{ count: steps.length, index: stepIndex }}
       actions={
         <>
           <SecondaryButton onClick={back} disabled={!revealed && stepIndex === 0 && !onBack}>
             Back
           </SecondaryButton>
+          {skipTo?.button}
           <PrimaryButton onClick={primary}>{!revealed ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
         </>
       }

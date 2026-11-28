@@ -70,13 +70,6 @@
   "refs": [],
   "date": "2026-11-27"
  },
- "/media/clothes/shirt.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain blue collared shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
-  "refs": [],
-  "date": "2026-11-27"
- },
  "/media/clothes/shoes.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -94,16 +87,18 @@
  "/media/food/milk.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a clear glass full of white milk, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Product-style photo of a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/furniture/bed.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A single bed with a plain blue bedsheet and no pillow, seen from the side inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
-  "refs": [],
-  "date": "2026-11-27"
+  "prompt": "Edit the reference photo: remove the side table and anything on the walls, leaving bare wall and floor there. Keep the bed, bedsheet, walls, floor, light and camera angle exactly the same.",
+  "refs": [
+   "/media/furniture/bed.webp"
+  ],
+  "date": "2026-11-28"
  },
  "/media/furniture/bookshelf.webp": {
   "provider": "gemini",
@@ -122,9 +117,11 @@
  "/media/furniture/cupboard.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A tall brown wooden two-door clothes cupboard, doors closed, against a plain wall inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
-  "refs": [],
-  "date": "2026-11-27"
+  "prompt": "Edit the reference photo: remove the small side table, the lamp, the plant and the picture on the wall, leaving bare wall and floor there. Keep the cupboard, walls, floor, light and camera angle exactly the same.",
+  "refs": [
+   "/media/furniture/cupboard.webp"
+  ],
+  "date": "2026-11-28"
  },
  "/media/furniture/sofa.webp": {
   "provider": "gemini",
@@ -213,9 +210,9 @@
  "/media/occupations/chef.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "An Indian cook in a white chef's coat and cap stirring a pot on a stove in a clean commercial kitchen.",
+  "prompt": "An Indian chef in a white chef's coat and cap stirring one pot on a stove, against a plain tiled kitchen wall. It is the only thing in the picture: no other objects besides the stove and pot, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/occupations/doctor-helping.webp": {
   "provider": "gemini",
@@ -241,9 +238,9 @@
  "/media/occupations/police.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of an Indian police officer in a plain khaki uniform and cap, standing on a quiet street, facing the camera. No badges with readable text.",
+  "prompt": "Photo of an Indian police officer in a plain khaki uniform and cap, standing and facing the camera, no badges with readable text, whole subject in frame, in front of a plain, empty, light-coloured painted wall on clean ground. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/occupations/teacher.webp": {
   "provider": "gemini",
@@ -255,9 +252,9 @@
  "/media/people/baby.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A 10-month-old Indian baby in a plain white onesie sitting on a soft cream blanket, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "prompt": "A 10-month-old South Indian baby in a plain white onesie sitting on a plain cream blanket on the floor, against a plain light-cream wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/people/man.webp": {
   "provider": "gemini",
@@ -276,9 +273,9 @@
  "/media/people/woman.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of an Indian woman in her early thirties wearing a simple maroon salwar kameez, hair tied back, standing naturally and facing the camera with a gentle smile, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "prompt": "Full-body photo of a South Indian woman in her early thirties wearing a simple maroon cotton saree, long black hair in a plait with a few jasmine flowers, standing naturally and facing the camera with a gentle smile, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/rooms/bathroom.webp": {
   "provider": "gemini",
@@ -343,12 +340,12 @@
  "/media/actions/boy-sitting.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor.",
+  "prompt": "The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible, against a plain light-cream wall on a light tiled floor. Only the boy and the chair in the picture, nothing else.",
   "refs": [
    "/media/people/boy.webp",
    "/media/furniture/chair.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/actions/boy-sleeping.webp": {
   "provider": "gemini",
@@ -1511,9 +1508,9 @@
  "/media/vegetables/pumpkin.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole round orange pumpkin, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Product-style photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/radish.webp": {
   "provider": "gemini",
@@ -1525,11 +1522,11 @@
  "/media/actions/woman-cooking.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "The same woman as the reference stirring a pot on a gas stove in a simple Indian kitchen, whole upper body visible.",
+  "prompt": "The same woman as the reference stirring a pot on a gas stove in a simple South Indian kitchen, whole upper body visible.",
   "refs": [
    "/media/people/woman.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/occupations/police-stopping-cars.webp": {
   "provider": "gemini",
@@ -1538,7 +1535,7 @@
   "refs": [
    "/media/occupations/police.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/occupations/teacher-teaching.webp": {
   "provider": "gemini",
@@ -1552,43 +1549,543 @@
  "/media/instructions/give/bottle-to-woman-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Child walking mid-stride across the room toward woman, holding bottle against his chest; woman stands far away on the other side of the room, big empty gap between them, not touching. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "prompt": "Child walking mid-stride across the room toward woman, holding bottle against his chest; woman stands far away on the other side of the room, big empty gap between them, not touching. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
   "refs": [
    "/media/people/boy.webp",
    "/media/household/bottle.webp",
    "/media/people/woman.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/instructions/give/bottle-to-woman-2.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Child giving bottle to woman. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "prompt": "Child giving bottle to woman. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
   "refs": [
    "/media/people/boy.webp",
    "/media/household/bottle.webp",
    "/media/people/woman.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/instructions/go/walk-with-woman-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Child holding woman's hand. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "prompt": "Child holding woman's hand. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
   "refs": [
    "/media/people/boy.webp",
    "/media/people/woman.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/instructions/go/walk-with-woman-2.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Child and woman walking together. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "prompt": "Child and woman walking side by side across an open room, holding hands, both clearly mid-stride, seen from the side, no furniture in front of them. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
   "refs": [
    "/media/people/boy.webp",
    "/media/people/woman.webp"
   ],
+  "date": "2026-11-28"
+ },
+ "/media/animals/dog.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a healthy, calm brown Indian street dog (Indie breed) standing, side view, whole subject in frame, on an empty sandy patch of ground in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/animals/hen.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a brown country hen (nattu kozhi) standing, side view, whole subject in frame, on bare sandy ground in front of a plain mud-plastered wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/cap.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain blue cotton cap for a child with a front peak, no logo, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/concepts/triangle-sandwich.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "One triangle-cut white-bread sandwich lying flat on a round stainless-steel plate, photographed from directly above so the triangle shape is clear, on a plain light-grey surface. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/food/bread.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a small stack of soft white sandwich-bread slices, the kind sold in packets at South Indian bakeries, no packet, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/food/rice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a heap of plain cooked white rice served on a fresh green banana leaf, seen from slightly above, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/banana.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/fruits.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a few fruits together: a yellow banana, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/mango.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one whole ripe yellow Banganapalli mango, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/household/cup.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain white ceramic tea cup with a handle, no saucer, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/household/spoon.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one plain stainless-steel table spoon, as used in South Indian homes, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/places/hospital.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a hospital building: a clean three-storey white building with a red plus sign above the entrance, no readable writing, whole subject in frame, with an empty forecourt in front, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/places/park.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of an empty children's park: one swing set and one slide on sandy ground with a few coconut trees behind, whole subject in frame, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/places/school.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a South Indian government primary school: a single-storey building painted cream and maroon with a long verandah and pillars, no signboard or readable writing, whole subject in frame, with an empty sandy playground in front, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/places/shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the front of a small South Indian provision shop (petti kadai): glass jars of sweets on the counter, packets on shelves, banana bunches hanging at the front, a plain tiled roof with NO signboard and no writing anywhere, whole subject in frame, on an empty street, daytime, nobody around, no shopkeeper. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/school/eraser.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one plain white rectangular school eraser of the kind Indian children use, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/school/pencil.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/brinjal.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of three small round purple brinjals with green stalks, the kind sold in South Indian markets, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/vegetables.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a small heap of vegetables from a South Indian market: small purple brinjals, green ladies finger, red tomatoes, green chillies, two drumsticks and a carrot, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/aeroplane.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a white passenger aeroplane flying, side view, no airline name, logo or flag, whole subject in frame, against a clear blue sky with nothing below it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/car.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a small red hatchback car, the kind common in Indian cities, side-front view, no badges, no readable number plate, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/cycle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket, whole subject in frame, in front of a plain, empty, light-coloured painted wall on clean ground. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/train.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "An Indian Railways passenger train with blue coaches pulled by an electric locomotive, running through green South Indian countryside with paddy fields and coconut trees, no readable writing.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/concepts/yellow-banana.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one ripe yellow banana like the ones in the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [
+   "/media/fruits/banana.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/animals/cat.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a white cat sitting calmly and looking at the camera, whole subject in frame, on a plain light floor in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/animals/cow.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view, whole subject in frame, on an open empty grass field under a clear sky. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/cabbage.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one whole fresh green cabbage head, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/auto-rickshaw.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a yellow and black Indian auto rickshaw (three-wheeler), side-front view, no writing on it, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/people/portrait/boy.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/people/boy.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/people/portrait/girl.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/people/girl.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/people/portrait/man.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/people/man.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/people/portrait/woman.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/people/woman.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/t-shirt.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain blue collared shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "refs": [],
   "date": "2026-11-27"
+ },
+ "/media/clothes/dhoti.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a white cotton dhoti (veshti) with a thin gold border, neatly folded, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/frock.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain pink cotton frock (dress) for a little girl, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/pant.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a pair of plain navy-blue full-length trousers for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/saree.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a red silk saree with a gold border, neatly folded, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/shirt.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a plain white full-sleeve button-front shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/shorts.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a pair of plain green cotton shorts for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/slippers.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a pair of blue and white rubber slippers (hawai chappals), centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/appam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of two appams (lacy hoppers with a soft centre) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/boiled-peanuts.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a small heap of boiled peanuts in their shells in a steel bowl, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/chapati.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of two chapatis, one folded, on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/curd-rice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a serving of white curd rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/dosa.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one golden crispy dosa, folded, on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/grape-juice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a tall clear glass filled with dark purple grape juice, no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/idiyappam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a few white idiyappam (string hoppers) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/idli.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of three soft white idlis on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/lemon-rice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a serving of yellow lemon rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/mango-juice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a tall clear glass filled with thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange), no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/meals.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a full South Indian lunch on a banana leaf: rice in the middle with small portions of sambar, rasam, two vegetable side dishes, curd and a papad around it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/orange-juice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a tall clear glass filled with fresh orange juice of a strong, deep orange colour (clearly orange, not yellow), no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/pongal.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/poori.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of three puffed golden pooris on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/ragi-mudde.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of two round ragi balls (ragi mudde) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/roasted-corn.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one roasted corn cob with dark char marks, lying on a plain plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/sambar-rice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a serving of sambar rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/sprouts.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a small steel bowl of green moong sprouts, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/sundal.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a small steel bowl of chickpea sundal with grated coconut, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/upma.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a serving of rava upma on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/uthappam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one thick uthappam topped with onion and tomato on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/meals/watermelon-juice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a tall clear glass filled with fresh red watermelon juice, no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/bike.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a black motorcycle standing on its side stand, side view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/bus.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a Chennai city public bus of the kind run by the Metropolitan Transport Corporation (MTC), front-side view, no route board, number or writing on it, whole subject in frame, parked at the edge of an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/lorry.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of an Indian goods lorry with an orange cab and an orange open cargo body, side-front view, no writing or painted slogans, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/mini-truck.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed, side-front view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/scooter.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a red scooter standing on its stand, side view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/taxi.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a yellow Indian taxi car with a black lower body, side-front view, no writing, no roof sign text, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/tricycle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a green children's tricycle, side view, whole subject in frame, on a plain light floor in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vehicles/truck.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a blue container truck with a closed blue box body, side-front view, no writing or logos, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-28"
  }
 }

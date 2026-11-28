@@ -23,7 +23,7 @@ export function SettingsScreen() {
   const { settings, update, reset } = useSettings();
 
   return (
-    <div className="page page-narrow">
+    <main className="page page-narrow">
       <header className="page-header">
         <button type="button" className="link-btn" onClick={() => navigate("/")}>
           ‹ Home
@@ -42,8 +42,8 @@ export function SettingsScreen() {
               onChange={() => update({ languageLevel: level })}
             />
             <span className="option-name">
-              Level {level} — {name}
-              {level === 1 && <span className="option-badge">Default</span>}
+              Level {level}: {name}
+              {level === 1 && <span className="option-default"> (default)</span>}
             </span>
             <span className="option-example">{exampleFor(level)}</span>
           </label>
@@ -57,6 +57,15 @@ export function SettingsScreen() {
           <input type="checkbox" checked={settings.shuffle} onChange={(e) => update({ shuffle: e.target.checked })} />
           <span className="option-name">Shuffle items in a category</span>
         </label>
+      </fieldset>
+
+      <fieldset className="setting">
+        <legend>Parent guide</legend>
+        <label className={`option${settings.showGuide ? " on" : ""}`}>
+          <input type="checkbox" checked={settings.showGuide} onChange={(e) => update({ showGuide: e.target.checked })} />
+          <span className="option-name">Show the guide before each lesson</span>
+        </label>
+        <p className="hint">The child sees only the picture. The guide shows you what to ask. The ? button in a lesson always opens it.</p>
       </fieldset>
 
       <fieldset className="setting">
@@ -84,6 +93,6 @@ export function SettingsScreen() {
           Photo credits
         </button>
       </div>
-    </div>
+    </main>
   );
 }

@@ -11,10 +11,10 @@ const r = (id: string, categoryId: string, src: string, alt: string, steps: Reco
 
 export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- People ---------- */
-  r("man", "people", "/media/people/man.webp", "Man", [step("Who is this?", "This is man")]),
-  r("woman", "people", "/media/people/woman.webp", "Woman", [step("Who is this?", "This is woman")]),
-  r("boy", "people", "/media/people/boy.webp", "Boy", [step("Who is this?", "This is boy")]),
-  r("girl", "people", "/media/people/girl.webp", "Girl", [step("Who is this?", "This is girl")]),
+  r("man", "people", "/media/people/portrait/man.webp", "Man", [step("Who is this?", "This is man")]),
+  r("woman", "people", "/media/people/portrait/woman.webp", "Woman", [step("Who is this?", "This is woman")]),
+  r("boy", "people", "/media/people/portrait/boy.webp", "Boy", [step("Who is this?", "This is boy")]),
+  r("girl", "people", "/media/people/portrait/girl.webp", "Girl", [step("Who is this?", "This is girl")]),
   r("baby", "people", "/media/people/baby.webp", "Baby", [step("Who is this?", "This is baby")]),
 
   /* ---------- Occupations: name the profession, then "Who is <doing>?" → "<Profession> is <doing>" ---------- */

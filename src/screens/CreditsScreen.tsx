@@ -14,16 +14,20 @@ interface Credit {
 /** Attribution for openly licensed photos (public/media/credits.json). */
 export function CreditsScreen() {
   const [credits, setCredits] = useState<Credit[] | null>(null);
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     fetch(assetUrl("/media/credits.json"))
-      .then((r) => (r.ok ? r.json() : []))
+      .then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      })
       .then(setCredits)
-      .catch(() => setCredits([]));
+      .catch(() => setFailed(true));
   }, []);
 
   return (
-    <div className="page page-narrow">
+    <main className="page page-narrow">
       <header className="page-header">
         <button type="button" className="link-btn" onClick={() => navigate("/settings")}>
           ‹ Settings
@@ -31,8 +35,12 @@ export function CreditsScreen() {
         <h1 className="page-title">Photo credits</h1>
       </header>
       <p className="hint">Real photos from Wikimedia Commons, resized and compressed. Pictures not listed here were generated for this app.</p>
-      {credits === null ? null : credits.length === 0 ? (
-        <p className="hint">No credits file found.</p>
+      {failed ? (
+        <p className="hint" role="alert">Could not load the credits list. Check the connection and open this page again.</p>
+      ) : credits === null ? (
+        <p className="hint">Loading credits…</p>
+      ) : credits.length === 0 ? (
+        <p className="hint">No photos need credit.</p>
       ) : (
         <ul className="credits">
           {credits.map((c) => (
@@ -55,6 +63,6 @@ export function CreditsScreen() {
           ))}
         </ul>
       )}
-    </div>
+    </main>
   );
 }

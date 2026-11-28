@@ -209,12 +209,46 @@ export const thingItems: RecognitionItem[] = [
   ]),
   thing("bus", "vehicles", "/media/vehicles/bus.webp", "Bus", [
     step("What is this?", "This is bus"),
-    step("What color?", "Bus is yellow color"),
     step("What is bus?", "Bus is vehicle"),
+  ]),
+  thing("taxi", "vehicles", "/media/vehicles/taxi.webp", "Taxi", [
+    step("What is this?", "This is taxi"),
+    step("What color?", "Taxi is yellow color"),
+    step("What is taxi?", "Taxi is vehicle"),
+  ]),
+  thing("lorry", "vehicles", "/media/vehicles/lorry.webp", "Lorry", [
+    step("What is this?", "This is lorry"),
+    step("What color?", "Lorry is orange color"),
+    step("What is lorry?", "Lorry is vehicle"),
+  ]),
+  thing("truck", "vehicles", "/media/vehicles/truck.webp", "Truck", [
+    step("What is this?", "This is truck"),
+    step("What color?", "Truck is blue color"),
+    step("What is truck?", "Truck is vehicle"),
+  ]),
+  thing("mini-truck", "vehicles", "/media/vehicles/mini-truck.webp", "Mini truck", [
+    step("What is this?", "This is mini truck"),
+    step("What color?", "Mini truck is white color"),
+    step("What is mini truck?", "Mini truck is vehicle"),
+  ]),
+  thing("bike", "vehicles", "/media/vehicles/bike.webp", "Bike", [
+    step("What is this?", "This is bike"),
+    step("What color?", "Bike is black color"),
+    step("What is bike?", "Bike is vehicle"),
+  ]),
+  thing("scooter", "vehicles", "/media/vehicles/scooter.webp", "Scooter", [
+    step("What is this?", "This is scooter"),
+    step("What color?", "Scooter is red color"),
+    step("What is scooter?", "Scooter is vehicle"),
+  ]),
+  thing("tricycle", "vehicles", "/media/vehicles/tricycle.webp", "Tricycle", [
+    step("What is this?", "This is tricycle"),
+    step("What color?", "Tricycle is green color"),
+    step("What is tricycle?", "Tricycle is vehicle"),
   ]),
   thing("cycle", "vehicles", "/media/vehicles/cycle.webp", "Cycle", [
     step("What is this?", "This is cycle"),
-    step("What color?", "Cycle is white color"),
+    step("What color?", "Cycle is black color"),
     step("What is cycle?", "Cycle is vehicle"),
   ]),
   thing("auto-rickshaw", "vehicles", "/media/vehicles/auto-rickshaw.webp", "Auto rickshaw", [
@@ -296,9 +330,37 @@ export const thingItems: RecognitionItem[] = [
   ]),
 
   /* ---------- Clothes ---------- */
+  thing("t-shirt", "clothes", "/media/clothes/t-shirt.webp", "T-shirt", [
+    step("What is this?", "This is t-shirt"),
+    step("What color?", "T-shirt is blue color"),
+  ]),
   thing("shirt", "clothes", "/media/clothes/shirt.webp", "Shirt", [
     step("What is this?", "This is shirt"),
-    step("What color?", "Shirt is blue color"),
+    step("What color?", "Shirt is white color"),
+  ]),
+  thing("pant", "clothes", "/media/clothes/pant.webp", "Pant", [
+    step("What is this?", "This is pant"),
+    step("What color?", "Pant is blue color"),
+  ]),
+  thing("shorts", "clothes", "/media/clothes/shorts.webp", "Shorts", [
+    step("What is this?", "This is shorts"),
+    step("What color?", "Shorts is green color"),
+  ]),
+  thing("frock", "clothes", "/media/clothes/frock.webp", "Frock", [
+    step("What is this?", "This is frock"),
+    step("What color?", "Frock is pink color"),
+  ]),
+  thing("saree", "clothes", "/media/clothes/saree.webp", "Saree", [
+    step("What is this?", "This is saree"),
+    step("What color?", "Saree is red color"),
+  ]),
+  thing("dhoti", "clothes", "/media/clothes/dhoti.webp", "Dhoti", [
+    step("What is this?", "This is dhoti"),
+    step("What color?", "Dhoti is white color"),
+  ]),
+  thing("slippers", "clothes", "/media/clothes/slippers.webp", "Slippers", [
+    step("What is this?", "This is slippers"),
+    step("What color?", "Slippers is blue color"),
   ]),
   thing("shoes", "clothes", M.shoes.src, "Shoes", [
     step("What is this?", "This is shoes"),

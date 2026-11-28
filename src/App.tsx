@@ -51,6 +51,7 @@ function CategoryRun({ categoryId }: { categoryId: string }) {
       key={run.key}
       title={category.title}
       items={run.items}
+      guideFirst
       onClose={() => navigate(categoriesForMode(category.modeId).length > 1 ? `/mode/${category.modeId}` : "/")}
       onRestart={() => setRun((r) => ({ key: r.key + 1, items: build() }))}
     />

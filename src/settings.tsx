@@ -6,9 +6,11 @@ export interface Settings {
   languageLevel: LanguageLevel;
   shuffle: boolean;
   practiceLength: number;
+  /** Show the parent guide (one worked example) before each category's lesson. */
+  showGuide: boolean;
 }
 
-export const DEFAULT_SETTINGS: Settings = { languageLevel: 1, shuffle: false, practiceLength: 10 };
+export const DEFAULT_SETTINGS: Settings = { languageLevel: 1, shuffle: false, practiceLength: 10, showGuide: true };
 
 const STORAGE_KEY = "visual-learning.settings.v1";
 

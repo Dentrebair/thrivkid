@@ -1,51 +1,11 @@
 [
  {
-  "file": "/media/animals/cat.webp",
-  "title": "Боралдай, кот на Аэродромной (5).jpg",
-  "author": "Nikolai Bulykin",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%B0%D0%BB%D0%B4%D0%B0%D0%B9,_%D0%BA%D0%BE%D1%82_%D0%BD%D0%B0_%D0%90%D1%8D%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%BD%D0%BE%D0%B9_(5).jpg"
- },
- {
-  "file": "/media/animals/cow.webp",
-  "title": "Ongole 02.JPG",
-  "author": "Pavanaja",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Ongole_02.JPG"
- },
- {
-  "file": "/media/animals/dog.webp",
-  "title": "Portrait of a labrador retriever.jpg",
-  "author": "Dktue",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_labrador_retriever.jpg"
- },
- {
   "file": "/media/animals/elephant.webp",
   "title": "Elephas maximus (Bandipur).jpg",
   "author": "Yathin S Krishnappa",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg"
- },
- {
-  "file": "/media/animals/hen.webp",
-  "title": "Korean native hen from Guri Insectarium.jpg",
-  "author": "Drcbrothephotographer",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Korean_native_hen_from_Guri_Insectarium.jpg"
- },
- {
-  "file": "/media/clothes/cap.webp",
-  "title": "Blue baseball cap on wooden table.jpg",
-  "author": "Will Daan",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Blue_baseball_cap_on_wooden_table.jpg"
  },
  {
   "file": "/media/clothes/socks.webp",
@@ -64,60 +24,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:Lisc_lipy.jpg"
  },
  {
-  "file": "/media/concepts/triangle-sandwich.webp",
-  "title": "Sandwich 1.jpg",
-  "author": "Gaurav Dhwaj Khadka",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Sandwich_1.jpg"
- },
- {
-  "file": "/media/concepts/yellow-banana.webp",
-  "title": "Bananas on black background 02.jpg",
-  "author": "Krzysztof Golik",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg"
- },
- {
-  "file": "/media/food/bread.webp",
-  "title": "Fresh made bread 05.jpg",
-  "author": "FranHogan",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg"
- },
- {
-  "file": "/media/food/rice.webp",
-  "title": "Meshi 001.jpg",
-  "author": "Ocdp",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:Meshi_001.jpg"
- },
- {
   "file": "/media/fruits/apple.webp",
   "title": "Red Apple.jpg",
   "author": "Abhijit Tembhekar from Mumbai, India",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
- },
- {
-  "file": "/media/fruits/banana.webp",
-  "title": "Bananas on black background 02.jpg",
-  "author": "Krzysztof Golik",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Bananas_on_black_background_02.jpg"
- },
- {
-  "file": "/media/fruits/fruits.webp",
-  "title": "Fruits!.jpg",
-  "author": "peddhapati from Chicago, USA",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Fruits!.jpg"
  },
  {
   "file": "/media/fruits/grapes.webp",
@@ -128,100 +40,12 @@
   "source": "https://commons.wikimedia.org/wiki/File:Green_Grapes_October_5th.jpg"
  },
  {
-  "file": "/media/fruits/mango.webp",
-  "title": "Mango fruit Nam Dok Mai.jpg",
-  "author": "Ivar Leidus",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Mango_fruit_Nam_Dok_Mai.jpg"
- },
- {
   "file": "/media/fruits/orange.webp",
   "title": "Oranges - whole-halved-segment.jpg",
   "author": "Ivar Leidus",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
- },
- {
-  "file": "/media/household/cup.webp",
-  "title": "Drinking tea on a white cup at JCL.jpg",
-  "author": "Wandile Nene",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:Drinking_tea_on_a_white_cup_at_JCL.jpg"
- },
- {
-  "file": "/media/household/spoon.webp",
-  "title": "MacDonald Arms Hotel teaspoon reverse.jpg",
-  "author": "Smirkybec",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:MacDonald_Arms_Hotel_teaspoon_reverse.jpg"
- },
- {
-  "file": "/media/places/hospital.webp",
-  "title": "Dülmen, Kapelle des Franz-Hospitals -- 2012 -- 8117.jpg",
-  "author": "Dietmar Rabich",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kapelle_des_Franz-Hospitals_--_2012_--_8117.jpg"
- },
- {
-  "file": "/media/places/park.webp",
-  "title": "Children's playground in the sanatorium park in Shklo.jpg",
-  "author": "Rbrechko",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Children%27s_playground_in_the_sanatorium_park_in_Shklo.jpg"
- },
- {
-  "file": "/media/places/school.webp",
-  "title": "Rajshahi University School.jpg",
-  "author": "Rocky Masum",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Rajshahi_University_School.jpg"
- },
- {
-  "file": "/media/places/shop.webp",
-  "title": "A grocery store in Cheung Hong Estate.jpg",
-  "author": "Unknown",
-  "license": "CC BY-SA 2.5",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-  "source": "https://commons.wikimedia.org/wiki/File:A_grocery_store_in_Cheung_Hong_Estate.jpg"
- },
- {
-  "file": "/media/school/eraser.webp",
-  "title": "Pink Pearl eraser.jpg",
-  "author": "ZooFari",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Pink_Pearl_eraser.jpg"
- },
- {
-  "file": "/media/school/pencil.webp",
-  "title": "2014-01-16-Hittegods (12009261426).jpg",
-  "author": "Ole Palnatoke Andersen",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2014-01-16-Hittegods_(12009261426).jpg"
- },
- {
-  "file": "/media/vegetables/brinjal.webp",
-  "title": "Eggplant 01.jpg",
-  "author": "Krzysztof Golik",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Eggplant_01.jpg"
- },
- {
-  "file": "/media/vegetables/cabbage.webp",
-  "title": "Cabbage Vegetable.jpg",
-  "author": "Iwai-Dialax",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Cabbage_Vegetable.jpg"
  },
  {
   "file": "/media/vegetables/carrot.webp",
@@ -254,61 +78,5 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_%27Ikarus%27_(tomato),_fruit_(SaatPilot).jpg"
- },
- {
-  "file": "/media/vegetables/vegetables.webp",
-  "title": "02024 1711 Vegetables of Silesia.jpg",
-  "author": "Silar",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:02024_1711_Vegetables_of_Silesia.jpg"
- },
- {
-  "file": "/media/vehicles/aeroplane.webp",
-  "title": "Airbus A320 - TS-IMH from Tunisair landing at ORYU airport.jpg",
-  "author": "Hugo LUC",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Airbus_A320_-_TS-IMH_from_Tunisair_landing_at_ORYU_airport.jpg"
- },
- {
-  "file": "/media/vehicles/auto-rickshaw.webp",
-  "title": "Auto rickshaw in Ahmedabad.jpg",
-  "author": "Bernard Gagnon",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Auto_rickshaw_in_Ahmedabad.jpg"
- },
- {
-  "file": "/media/vehicles/cycle.webp",
-  "title": "White single-speed bicycle on yellow background.png",
-  "author": "Shisma &amp; Alorin",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:White_single-speed_bicycle_on_yellow_background.png"
- },
- {
-  "file": "/media/vehicles/bus.webp",
-  "title": "Yellow Bus Line A-87 - Flickr - Dan Benedict Banaag.jpg",
-  "author": "Dan Benedict Banaag",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Yellow_Bus_Line_A-87_-_Flickr_-_Dan_Benedict_Banaag.jpg"
- },
- {
-  "file": "/media/vehicles/car.webp",
-  "title": "2000 Nissan Almera 3-door hatchback red front.jpg",
-  "author": "Throwawayacc222",
-  "license": "CC0",
-  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:2000_Nissan_Almera_3-door_hatchback_red_front.jpg"
- },
- {
-  "file": "/media/vehicles/train.webp",
-  "title": "NSW XPT passenger train Galong, NSW.jpg",
-  "author": "Tomoyn",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:NSW_XPT_passenger_train_Galong,_NSW.jpg"
  }
 ]

@@ -7,10 +7,10 @@ import type { SpatialItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
- * "Where is bottle?" → Show → "Bottle under table", with the position word
- * coloured. Colour only — the sentence itself is rendered exactly as stored.
+ * Picture only (the parent asks "Where is bottle?" aloud) → Show → "Bottle under table",
+ * with the position word coloured. Colour only — the sentence itself is rendered exactly as stored.
  */
-export function SpatialLesson({ item, onFinish, onBack, finishLabel }: EngineProps<SpatialItem>) {
+export function SpatialLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<SpatialItem>) {
   const t = useTeachingText();
   const [revealed, setRevealed] = useState(false);
 
@@ -23,12 +23,12 @@ export function SpatialLesson({ item, onFinish, onBack, finishLabel }: EnginePro
 
   return (
     <LessonStage
+      panel={skipTo?.panel}
       media={<MediaView media={item.image} />}
-      variant={revealed ? "answer" : "question"}
+      variant="answer"
+      hideText={!revealed}
       text={
-        !revealed ? (
-          t(item.question)
-        ) : parts ? (
+        parts ? (
           <>
             {parts[0]}
             <mark className="concept">{parts[1]}</mark>
@@ -43,6 +43,7 @@ export function SpatialLesson({ item, onFinish, onBack, finishLabel }: EnginePro
           <SecondaryButton onClick={back} disabled={!revealed && !onBack}>
             Back
           </SecondaryButton>
+          {skipTo?.button}
           <PrimaryButton onClick={primary}>{revealed ? finishLabel : "Show"}</PrimaryButton>
         </>
       }

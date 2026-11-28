@@ -9,9 +9,11 @@
 export const STYLE =
   "Photorealistic photograph, as if taken with a full-frame camera and 35mm lens in soft natural daylight. " +
   "Realistic textures, proportions and skin. Simple, tidy, uncluttered background. " +
-  "No text, no logos, no watermark. Not a cartoon, not an illustration, not a 3D render.";
+  "No text, no logos, no watermark. Not a cartoon, not an illustration, not a 3D render. " +
+  "Set in South India (Tamil Nadu, Kerala, Karnataka): people, homes, food, streets, vehicles and shops look as they do there today.";
 
-const HOME = "inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor";
+const HOME = "inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor";
+const SOUTH = "in a South Indian town (Tamil Nadu, Kerala or Karnataka)";
 
 const OBJ = (what) => `Product-style photo of ${what}, centred, whole object in frame, on a plain light-grey background with a soft shadow.`;
 
@@ -25,7 +27,7 @@ const P = {
   boy: "a 6-year-old Indian boy with short black hair, wearing a plain green t-shirt and navy-blue shorts, barefoot",
   girl: "a 6-year-old Indian girl with black hair in two plaits, wearing a plain yellow cotton dress",
   man: "an Indian man in his mid-thirties with short black hair and a trimmed beard, wearing a light-blue shirt and dark trousers",
-  woman: "an Indian woman in her early thirties wearing a simple maroon salwar kameez, hair tied back",
+  woman: "a South Indian woman in her early thirties wearing a simple maroon cotton saree, long black hair in a plait with a few jasmine flowers",
 };
 
 const person = (who) => `Full-body photo of ${who}, standing naturally and facing the camera with a gentle smile, ${HOME}.`;
@@ -36,7 +38,6 @@ export const SPECS = [
   { src: GIRL, tier: 0, aspect: "3:4", prompt: person(P.girl) },
   { src: MAN, tier: 0, aspect: "3:4", prompt: person(P.man) },
   { src: WOMAN, tier: 0, aspect: "3:4", prompt: person(P.woman) },
-  { src: "/media/people/baby.webp", tier: 0, prompt: `A 10-month-old Indian baby in a plain white onesie sitting on a soft cream blanket, ${HOME}.` },
 
   // Objects reused across lessons (anchors)
   { src: "/media/household/bottle.webp", tier: 0, prompt: OBJ("a blue stainless-steel water bottle with a white screw cap, standing upright, about 25 cm tall") },
@@ -57,16 +58,32 @@ export const SPECS = [
   { src: "/media/school/bag.webp", tier: 0, prompt: OBJ("a red children's school backpack, zipped closed") },
   { src: "/media/clothes/clothes.webp", tier: 0, prompt: OBJ("a small neat stack of folded children's clothes: t-shirts and shorts in plain colours") },
   { src: "/media/clothes/shoes.webp", tier: 0, prompt: OBJ("a pair of black children's school shoes") },
-  { src: "/media/clothes/shirt.webp", tier: 0, prompt: OBJ("a plain blue collared shirt for a child, laid flat") },
-  { src: "/media/food/milk.webp", tier: 0, prompt: OBJ("a clear glass full of white milk") },
+  { src: "/media/clothes/t-shirt.webp", tier: 0, prompt: OBJ("a plain blue polo t-shirt for a child, laid flat") },
   { src: "/media/food/egg.webp", tier: 0, prompt: OBJ("two plain white chicken eggs") },
-  { src: "/media/vegetables/cabbage.webp", tier: 0, prompt: OBJ("one whole fresh green cabbage head") },
+
+  // South Indian versions of everyday things (these replaced foreign-looking stock photos).
+  ...Object.entries({
+    "food/rice": "a heap of plain cooked white rice served on a fresh green banana leaf, seen from slightly above",
+    "food/bread": "a small stack of soft white sandwich-bread slices, the kind sold in packets at South Indian bakeries, no packet",
+    "fruits/banana": "a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem",
+    "fruits/mango": "one whole ripe yellow Banganapalli mango",
+    "fruits/fruits": "a few fruits together: a yellow banana, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange",
+    "vegetables/vegetables": "a small heap of vegetables from a South Indian market: small purple brinjals, green ladies finger, red tomatoes, green chillies, two drumsticks and a carrot",
+    "vegetables/brinjal": "three small round purple brinjals with green stalks, the kind sold in South Indian markets",
+    "vegetables/pumpkin": "one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin",
+    "clothes/cap": "a plain blue cotton cap for a child with a front peak, no logo",
+    "school/eraser": "one plain white rectangular school eraser of the kind Indian children use, no writing",
+    "school/pencil": "one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing",
+    "household/cup": "a plain white ceramic tea cup with a handle, no saucer",
+    "household/spoon": "one plain stainless-steel table spoon, as used in South Indian homes",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: OBJ(what) })),
+  { src: "/media/concepts/yellow-banana.webp", tier: 1, refs: ["/media/fruits/banana.webp"], prompt: OBJ("one ripe yellow banana like the ones in the reference") },
+  { src: "/media/vehicles/train.webp", tier: 0, prompt: "An Indian Railways passenger train with blue coaches pulled by an electric locomotive, running through green South Indian countryside with paddy fields and coconut trees, no readable writing." },
 
   // More vegetables and fruits: one whole item, colour matching its sentence ("Cauliflower is white color").
   ...Object.entries({
     "vegetables/cauliflower": "one whole fresh white cauliflower head with a few green leaves around it",
     "vegetables/cucumber": "two whole fresh green cucumbers",
-    "vegetables/pumpkin": "one whole round orange pumpkin",
     "vegetables/capsicum": "one whole fresh green capsicum (bell pepper)",
     "vegetables/radish": "two whole long white radishes (mooli) with short green tops",
     "vegetables/corn": "one fresh yellow corn cob with the husk peeled back",
@@ -87,8 +104,8 @@ export const SPECS = [
   { src: "/media/rooms/kitchen.webp", tier: 0, prompt: `A simple clean Indian kitchen ${HOME}: a grey granite counter with nothing on it, a steel sink and white cabinets. Wide shot.` },
   { src: "/media/rooms/bathroom.webp", tier: 0, prompt: `A simple clean bathroom ${HOME}: white tiles, a washbasin with a mirror, a bucket and mug. Wide shot from the doorway.` },
   { src: "/media/rooms/living-room.webp", tier: 0, prompt: `A simple living room ${HOME}: a grey fabric sofa, a small coffee table and a rug. Wide shot.` },
-  { src: "/media/furniture/bed.webp", tier: 0, prompt: `A single bed with a plain blue bedsheet and no pillow, seen from the side ${HOME}.` },
-  { src: "/media/furniture/cupboard.webp", tier: 0, prompt: `A tall brown wooden two-door clothes cupboard, doors closed, against a plain wall ${HOME}.` },
+  { src: "/media/furniture/bed.webp", tier: 0, prompt: `A single bed with a plain blue bedsheet and no pillow, seen from the side ${HOME}. Nothing else in the room: no side table, nothing on the walls.` },
+  { src: "/media/furniture/cupboard.webp", tier: 0, prompt: `A tall brown wooden two-door clothes cupboard, doors closed, against a plain wall ${HOME}. Nothing else beside it: no side table, lamp, plant or pictures.` },
   { src: "/media/furniture/bookshelf.webp", tier: 0, prompt: `A low white bookshelf with three shelves, partly empty with a few books on the top shelf, against a plain wall ${HOME}.` },
   { src: "/media/furniture/sofa.webp", tier: 0, prompt: `A grey three-seater fabric sofa with nothing on it, against a plain wall ${HOME}.` },
 
@@ -96,12 +113,9 @@ export const SPECS = [
   { src: "/media/occupations/doctor.webp", tier: 0, aspect: "3:4", prompt: "Full-body photo of an Indian woman doctor in a white coat with a stethoscope around her neck, standing in a bright clean clinic corridor, facing the camera." },
   { src: "/media/occupations/doctor-helping.webp", tier: 0, prompt: "An Indian woman doctor in a white coat gently listening to a 6-year-old boy's chest with a stethoscope in a bright clinic room; the boy sits on the examination bed." },
   { src: "/media/occupations/teacher.webp", tier: 0, aspect: "3:4", prompt: "An Indian woman teacher in a simple cotton saree standing beside a green chalkboard in a primary classroom, holding a book, facing the camera. The chalkboard is blank." },
-  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: "Full-body photo of an Indian police officer in a plain khaki uniform and cap, standing on a quiet street, facing the camera. No badges with readable text." },
   { src: "/media/occupations/driver.webp", tier: 0, prompt: "An Indian bus driver in a plain khaki shirt sitting in the driver's seat of a bus, hands on the large steering wheel, seen through the open door." },
-  { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: "An Indian chef in a white chef's coat and cap stirring a pot on a stove in a clean commercial kitchen." },
   // "Who is <doing>?" pictures: the same person as the profession photo, doing the job.
   { src: "/media/occupations/teacher-teaching.webp", tier: 1, refs: ["/media/occupations/teacher.webp"], prompt: "The same teacher as the reference standing at the blank green chalkboard and teaching a small class of Indian primary-school children who sit at desks facing her, seen from the back of the classroom. The children's faces are not the focus." },
-  { src: "/media/occupations/police-stopping-cars.webp", tier: 1, refs: ["/media/occupations/police.webp"], prompt: "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime." },
 
   // Concepts (reuse anchors)
   { src: "/media/concepts/red-ball.webp", tier: 1, refs: ["/media/household/ball.webp"], prompt: OBJ("the same red ball as the reference") },
@@ -121,11 +135,10 @@ export const SPECS = [
   // Actions
   { src: "/media/actions/boy-running.webp", tier: 1, refs: [CHILD], prompt: "The same boy as the reference running across a green park lawn, mid-stride, whole body visible, side view." },
   { src: "/media/actions/boy-eating.webp", tier: 1, refs: [CHILD], prompt: `The same boy as the reference sitting at a table eating rice from a steel plate with his right hand ${HOME}.` },
-  { src: "/media/actions/boy-sitting.webp", tier: 1, refs: [CHILD, "/media/furniture/chair.webp"], prompt: `The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible ${HOME}.` },
   { src: "/media/actions/boy-sleeping.webp", tier: 1, refs: [CHILD, "/media/furniture/bed.webp"], prompt: "The same boy as the reference sleeping peacefully on his side on the same bed as the reference, under a light sheet, eyes closed." },
   { src: "/media/actions/girl-walking.webp", tier: 1, refs: [GIRL], prompt: "The same girl as the reference walking along a quiet park path, mid-step, whole body visible, side view." },
   { src: "/media/actions/man-driving.webp", tier: 1, refs: [MAN], prompt: "The same man as the reference driving a car, both hands on the steering wheel, seen from the passenger seat, looking at the road." },
-  { src: "/media/actions/woman-cooking.webp", tier: 1, refs: [WOMAN], prompt: "The same woman as the reference stirring a pot on a gas stove in a simple Indian kitchen, whole upper body visible." },
+  { src: "/media/actions/woman-cooking.webp", tier: 1, refs: [WOMAN], prompt: "The same woman as the reference stirring a pot on a gas stove in a simple South Indian kitchen, whole upper body visible." },
 ];
 
 // Positions: same bottle + same table/box, only the position changes.
@@ -164,3 +177,100 @@ export function frameSpec(frame, promptMedia) {
       `One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.`,
   };
 }
+
+// Single-subject photos: the child should see ONE thing to name, with nothing else in the
+// frame that could be named instead (no scooter behind the dog, no people at the shop).
+const ONLY = "It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.";
+const SOLO = (what, where) => `Photo of ${what}, whole subject in frame, ${where}. ${ONLY}`;
+const PLAIN_WALL = "in front of a plain, empty, light-coloured painted wall on clean ground";
+const PORTRAIT = (anchor) => ({
+  tier: 1,
+  aspect: "3:4",
+  refs: [anchor],
+  prompt: `Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. ${ONLY}`,
+});
+SPECS.push(
+  // Learn Things
+  { src: "/media/animals/dog.webp", tier: 0, prompt: SOLO("a healthy, calm brown Indian street dog (Indie breed) standing, side view", "on an empty sandy patch of ground in front of a plain wall") },
+  { src: "/media/animals/hen.webp", tier: 0, prompt: SOLO("a brown country hen (nattu kozhi) standing, side view", "on bare sandy ground in front of a plain mud-plastered wall") },
+  { src: "/media/animals/cat.webp", tier: 0, prompt: SOLO("a white cat sitting calmly and looking at the camera", "on a plain light floor in front of a plain wall") },
+  { src: "/media/animals/cow.webp", tier: 0, prompt: SOLO("a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view", "on an open empty grass field under a clear sky") },
+  { src: "/media/vehicles/bus.webp", tier: 0, prompt: SOLO("a Chennai city public bus of the kind run by the Metropolitan Transport Corporation (MTC), front-side view, no route board, number or writing on it", "parked at the edge of an empty road in front of a plain compound wall") },
+  { src: "/media/vehicles/car.webp", tier: 0, prompt: SOLO("a small red hatchback car, the kind common in Indian cities, side-front view, no badges, no readable number plate", "parked on an empty road in front of a plain compound wall") },
+  { src: "/media/vehicles/auto-rickshaw.webp", tier: 0, prompt: SOLO("a yellow and black Indian auto rickshaw (three-wheeler), side-front view, no writing on it", "parked on an empty road in front of a plain compound wall") },
+  { src: "/media/vehicles/cycle.webp", tier: 0, prompt: SOLO("a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket", PLAIN_WALL) },
+  { src: "/media/vehicles/aeroplane.webp", tier: 0, prompt: SOLO("a white passenger aeroplane flying, side view, no airline name, logo or flag", "against a clear blue sky with nothing below it") },
+  { src: "/media/vegetables/cabbage.webp", tier: 0, prompt: OBJ("one whole fresh green cabbage head") + " " + ONLY },
+  { src: "/media/food/milk.webp", tier: 0, prompt: OBJ("a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible") + " " + ONLY },
+  { src: "/media/concepts/triangle-sandwich.webp", tier: 0, prompt: "One triangle-cut white-bread sandwich lying flat on a round stainless-steel plate, photographed from directly above so the triangle shape is clear, on a plain light-grey surface. " + ONLY },
+
+  // Places: the building or place alone, empty, so the child names the place.
+  { src: "/media/places/school.webp", tier: 0, prompt: SOLO("a South Indian government primary school: a single-storey building painted cream and maroon with a long verandah and pillars, no signboard or readable writing", "with an empty sandy playground in front, daytime, nobody around") },
+  { src: "/media/places/hospital.webp", tier: 0, prompt: SOLO("a hospital building: a clean three-storey white building with a red plus sign above the entrance, no readable writing", "with an empty forecourt in front, daytime, nobody around") },
+  { src: "/media/places/park.webp", tier: 0, prompt: SOLO("an empty children's park: one swing set and one slide on sandy ground with a few coconut trees behind", "daytime, nobody around") },
+  { src: "/media/places/shop.webp", tier: 0, prompt: SOLO("the front of a small South Indian provision shop (petti kadai): glass jars of sweets on the counter, packets on shelves, banana bunches hanging at the front, a plain tiled roof with NO signboard and no writing anywhere", "on an empty street, daytime, nobody around, no shopkeeper") },
+
+  // People & Places
+  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: SOLO("an Indian police officer in a plain khaki uniform and cap, standing and facing the camera, no badges with readable text", PLAIN_WALL) },
+  { src: "/media/occupations/police-stopping-cars.webp", tier: 1, refs: ["/media/occupations/police.webp"], prompt: "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime." },
+  { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: "An Indian chef in a white chef's coat and cap stirring one pot on a stove, against a plain tiled kitchen wall. " + ONLY.replace("objects, ", "objects besides the stove and pot, ") },
+  { src: "/media/people/portrait/boy.webp", ...PORTRAIT(CHILD) },
+  { src: "/media/people/portrait/girl.webp", ...PORTRAIT(GIRL) },
+  { src: "/media/people/portrait/man.webp", ...PORTRAIT(MAN) },
+  { src: "/media/people/portrait/woman.webp", ...PORTRAIT(WOMAN) },
+  { src: "/media/people/baby.webp", tier: 0, prompt: `A 10-month-old South Indian baby in a plain white onesie sitting on a plain cream blanket on the floor, against a plain light-cream wall. ${ONLY}` },
+
+  // Actions
+  { src: "/media/actions/boy-sitting.webp", tier: 1, refs: [CHILD, "/media/furniture/chair.webp"], prompt: `The same boy as the reference sitting still on the same wooden chair as the reference, hands on his knees, whole body visible, against a plain light-cream wall on a light tiled floor. Only the boy and the chair in the picture, nothing else.` },
+
+);
+
+// More vehicles, clothes and South Indian meals. The colour in each prompt is the colour its sentence names.
+const ROAD = "parked on an empty road in front of a plain compound wall";
+const DISH = (what) => `Photo of ${what}, seen from slightly above, on a plain light-grey table. ${ONLY}`;
+SPECS.push(
+  ...Object.entries({
+    taxi: "a yellow Indian taxi car with a black lower body, side-front view, no writing, no roof sign text",
+    lorry: "an Indian goods lorry with an orange cab and an orange open cargo body, side-front view, no writing or painted slogans",
+    truck: "a blue container truck with a closed blue box body, side-front view, no writing or logos",
+    "mini-truck": "a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed, side-front view, no writing",
+    bike: "a black motorcycle standing on its side stand, side view, no writing",
+    scooter: "a red scooter standing on its stand, side view, no writing",
+  }).map(([id, what]) => ({ src: `/media/vehicles/${id}.webp`, tier: 0, prompt: SOLO(what, ROAD) })),
+  { src: "/media/vehicles/tricycle.webp", tier: 0, prompt: SOLO("a green children's tricycle, side view", "on a plain light floor in front of a plain wall") },
+  ...Object.entries({
+    shirt: "a plain white full-sleeve button-front shirt for a child, laid flat",
+    pant: "a pair of plain navy-blue full-length trousers for a child, laid flat",
+    shorts: "a pair of plain green cotton shorts for a child, laid flat",
+    frock: "a plain pink cotton frock (dress) for a little girl, laid flat",
+    saree: "a red silk saree with a gold border, neatly folded",
+    dhoti: "a white cotton dhoti (veshti) with a thin gold border, neatly folded",
+    slippers: "a pair of blue and white rubber slippers (hawai chappals)",
+  }).map(([id, what]) => ({ src: `/media/clothes/${id}.webp`, tier: 0, prompt: OBJ(what) + " " + ONLY })),
+  ...Object.entries({
+    idli: "three soft white idlis on a round stainless-steel plate",
+    dosa: "one golden crispy dosa, folded, on a round stainless-steel plate",
+    pongal: "a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate",
+    upma: "a serving of rava upma on a round stainless-steel plate",
+    poori: "three puffed golden pooris on a round stainless-steel plate",
+    appam: "two appams (lacy hoppers with a soft centre) on a round stainless-steel plate",
+    meals: "a full South Indian lunch on a banana leaf: rice in the middle with small portions of sambar, rasam, two vegetable side dishes, curd and a papad around it",
+    "sambar-rice": "a serving of sambar rice on a round stainless-steel plate",
+    "curd-rice": "a serving of white curd rice on a round stainless-steel plate",
+    "lemon-rice": "a serving of yellow lemon rice on a round stainless-steel plate",
+    chapati: "two chapatis, one folded, on a round stainless-steel plate",
+    idiyappam: "a few white idiyappam (string hoppers) on a round stainless-steel plate",
+    "ragi-mudde": "two round ragi balls (ragi mudde) on a round stainless-steel plate",
+    uthappam: "one thick uthappam topped with onion and tomato on a round stainless-steel plate",
+    sundal: "a small steel bowl of chickpea sundal with grated coconut",
+    "boiled-peanuts": "a small heap of boiled peanuts in their shells in a steel bowl",
+    "roasted-corn": "one roasted corn cob with dark char marks, lying on a plain plate",
+    sprouts: "a small steel bowl of green moong sprouts",
+  }).map(([id, what]) => ({ src: `/media/meals/${id}.webp`, tier: 0, prompt: DISH(what) })),
+  ...Object.entries({
+    "orange-juice": "fresh orange juice of a strong, deep orange colour (clearly orange, not yellow)",
+    "watermelon-juice": "fresh red watermelon juice",
+    "mango-juice": "thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange)",
+    "grape-juice": "dark purple grape juice",
+  }).map(([id, what]) => ({ src: `/media/meals/${id}.webp`, tier: 0, prompt: DISH(`a tall clear glass filled with ${what}, no straw, no fruit beside it`) })),
+);

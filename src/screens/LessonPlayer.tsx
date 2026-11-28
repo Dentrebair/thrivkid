@@ -1,36 +1,85 @@
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { getCategory } from "../content";
 import { useFullscreen } from "../engine/hooks";
 import type { LessonItem } from "../engine/types";
 import { LessonEngine } from "../lessons/LessonEngine";
 import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { ParentGuide } from "../components/ParentGuide";
+import { SkipGallery } from "../components/SkipGallery";
 import { usePrimaryKey } from "../engine/hooks";
+import { useSettings } from "../settings";
 
 interface Props {
   title: string;
   items: LessonItem[];
   onClose: () => void;
   onRestart: () => void;
+  /** A single-category lesson opens on that category's parent guide (if the setting is on). */
+  guideFirst?: boolean;
 }
 
+const SKIP_BUTTON_ID = "skip-to";
+const SKIP_PANEL_ID = "skip-to-panel";
+
 /** Runs a list of items of any kind, one after another. Parent controls every step. */
-export function LessonPlayer({ title, items, onClose, onRestart }: Props) {
+export function LessonPlayer({ title, items, onClose, onRestart, guideFirst }: Props) {
+  const { settings } = useSettings();
   const [index, setIndex] = useState(0);
   const [done, setDone] = useState(items.length === 0);
   const fullscreen = useFullscreen();
 
   const item = items[index];
+  // Guide is opened before the first item, or any time from the ? button (for the current item's category).
+  const [guide, setGuide] = useState<"start" | "help" | null>(guideFirst && settings.showGuide && item ? "start" : null);
   const isLast = index === items.length - 1;
   const finishLabel = isLast ? "Finish" : item && getCategory(item.categoryId)?.modeId === "learn" ? "Next Object" : "Next";
 
+  // "Skip to": hidden until asked for; closes whenever the lesson moves to another object.
+  const [skipOpen, setSkipOpen] = useState(false);
+  const goTo = (i: number) => {
+    setSkipOpen(false);
+    setIndex(i);
+  };
+  const closeSkip = useCallback(() => {
+    setSkipOpen(false);
+    document.getElementById(SKIP_BUTTON_ID)?.focus({ preventScroll: true });
+  }, []);
+  const skipTo =
+    items.length > 1
+      ? {
+          button: (
+            <SecondaryButton
+              id={SKIP_BUTTON_ID}
+              onClick={() => (skipOpen ? closeSkip() : setSkipOpen(true))}
+              expanded={skipOpen}
+              controls={SKIP_PANEL_ID}
+            >
+              Skip to
+            </SecondaryButton>
+          ),
+          panel: skipOpen ? <SkipGallery id={SKIP_PANEL_ID} items={items} current={index} onPick={goTo} onClose={closeSkip} /> : null,
+        }
+      : undefined;
+
   return (
-    <div className="lesson">
+    <main className="lesson">
       <header className="topbar">
         <button type="button" className="topbar-btn" onClick={onClose} aria-label="Close lesson">
           ✕
         </button>
-        <span className="topbar-title">{title}</span>
+        <h1 className="topbar-title">{title}</h1>
         <span className="topbar-count">{!done && items.length > 0 ? `${index + 1} / ${items.length}` : ""}</span>
+        {!done && item && (
+          <button
+            type="button"
+            className={`topbar-btn${guide ? " on" : ""}`}
+            onClick={() => setGuide(guide ? null : "help")}
+            aria-label="Parent guide"
+            aria-pressed={!!guide}
+          >
+            ?
+          </button>
+        )}
         {fullscreen.supported && (
           <button type="button" className="topbar-btn" onClick={fullscreen.toggle} aria-label={fullscreen.active ? "Exit full screen" : "Full screen"}>
             {fullscreen.active ? "⤡" : "⤢"}
@@ -41,15 +90,24 @@ export function LessonPlayer({ title, items, onClose, onRestart }: Props) {
       {done ? (
         <DoneScreen empty={items.length === 0} onAgain={onRestart} onClose={onClose} />
       ) : (
-        <LessonEngine
-          key={`${index}-${item.id}`}
-          item={item}
-          finishLabel={finishLabel}
-          onFinish={() => (isLast ? setDone(true) : setIndex(index + 1))}
-          onBack={index > 0 ? () => setIndex(index - 1) : undefined}
-        />
+        <>
+          {guide && (
+            <ParentGuide categoryId={item.categoryId} onClose={() => setGuide(null)} closeLabel={guide === "start" ? "Start" : "Back to lesson"} />
+          )}
+          {/* Stays mounted under the guide so the lesson keeps its step. */}
+          <div className="lesson-body" hidden={!!guide}>
+            <LessonEngine
+              key={`${index}-${item.id}`}
+              item={item}
+              finishLabel={finishLabel}
+              skipTo={skipTo}
+              onFinish={() => (isLast ? setDone(true) : goTo(index + 1))}
+              onBack={index > 0 ? () => goTo(index - 1) : undefined}
+            />
+          </div>
+        </>
       )}
-    </div>
+    </main>
   );
 }
 

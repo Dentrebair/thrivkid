@@ -1,4 +1,4 @@
-import { useCallback } from "react";
+import { useCallback, type ReactNode } from "react";
 import { resolveText } from "../engine/text";
 import type { TeachingText } from "../engine/types";
 import { useSettings } from "../settings";
@@ -12,6 +12,11 @@ export interface EngineProps<T> {
   onBack?: () => void;
   /** Label for the last button: "Next Object", "Next", "Finish". */
   finishLabel: string;
+  /**
+   * "Skip to": a button the engine places just before its main button, and the gallery panel
+   * it opens, shown above the buttons. Both come from the LessonPlayer (it owns the item list).
+   */
+  skipTo?: { button: ReactNode; panel: ReactNode };
 }
 
 /** Resolve teaching text at the parent's chosen language level. */

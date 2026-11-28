@@ -1,0 +1,16 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "restyle",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "dose",
+  "axes": "light/grotesk-sans/chromatic-green",
+  "signature": "the photo with its one sentence above it, revealed by Show",
+  "waived": [
+   "39b"
+  ],
+  "prompt": "calm picture-teaching app for autistic children, minimal, elegant, premium",
+  "date": "2026-11-28"
+ }
+]

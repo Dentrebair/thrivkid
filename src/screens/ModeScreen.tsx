@@ -1,13 +1,8 @@
 import { CoverImage } from "../components/MediaView";
 import { categoriesForMode, getMode, itemsForCategory } from "../content";
-import type { Category, LessonItem, Media } from "../engine/types";
+import { itemPicture } from "../engine/picture";
+import type { Category } from "../engine/types";
 import { navigate } from "../router";
-
-function firstMedia(item?: LessonItem): Media | undefined {
-  if (!item) return undefined;
-  if (item.kind === "recognition" || item.kind === "spatial") return item.image;
-  return item.promptMedia?.[0];
-}
 
 export function ModeScreen({ modeId }: { modeId: string }) {
   const mode = getMode(modeId);
@@ -22,7 +17,7 @@ export function ModeScreen({ modeId }: { modeId: string }) {
   const showHeadings = groups.size > 1;
 
   return (
-    <div className="page">
+    <main className="page">
       <header className="page-header">
         <button type="button" className="link-btn" onClick={() => navigate("/")}>
           ‹ Home
@@ -37,11 +32,13 @@ export function ModeScreen({ modeId }: { modeId: string }) {
             {list.map((c) => {
               const items = itemsForCategory(c.id);
               return (
-                <button key={c.id} type="button" className="tile" style={{ background: mode.color }} onClick={() => navigate(`/learn/${c.id}`)}>
-                  <CoverImage media={c.cover ?? firstMedia(items[0])} />
+                <button key={c.id} type="button" className="tile" onClick={() => navigate(`/learn/${c.id}`)}>
+                  <span className="tile-photo">
+                    <CoverImage media={c.cover ?? itemPicture(items[0])} />
+                  </span>
                   <span className="tile-body">
                     <span className="tile-title">{c.title}</span>
-                    <span className="tile-example">{items.length} lessons</span>
+                    <span className="tile-count">{items.length} lessons</span>
                   </span>
                 </button>
               );
@@ -49,17 +46,18 @@ export function ModeScreen({ modeId }: { modeId: string }) {
           </div>
         </section>
       ))}
-    </div>
+    </main>
   );
 }
 
 export function NotFound() {
   return (
-    <div className="page">
-      <p className="teach teach-question">Not found</p>
+    <main className="page">
+      <h1 className="app-title">Page not found</h1>
+      <p className="hint">This link does not match any lesson.</p>
       <button type="button" className="btn btn-primary" onClick={() => navigate("/")}>
         Home
       </button>
-    </div>
+    </main>
   );
 }

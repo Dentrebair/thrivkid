@@ -3,6 +3,7 @@ import { categories } from "./categories";
 import { modes } from "./modes";
 import { conceptItems, positionItems } from "./items/concepts";
 import { actionCommandItems, keepItems, putItItems, sequenceItems, sortingItems } from "./items/instructions";
+import { mealItems } from "./items/meals";
 import { actionItems, peoplePlacesItems } from "./items/people-places";
 import { thingItems } from "./items/things";
 
@@ -11,6 +12,7 @@ export { categories, modes };
 /** Every lesson item. Add a new content file's export here. */
 export const items: LessonItem[] = [
   ...thingItems,
+  ...mealItems,
   ...conceptItems,
   ...positionItems,
   ...putItItems,

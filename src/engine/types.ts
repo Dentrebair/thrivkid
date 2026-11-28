@@ -121,10 +121,8 @@ export type LessonKind = LessonItem["kind"];
 export interface Mode {
   id: string;
   title: string;
-  /** One short example line under the title, e.g. "Potato → This is potato" */
+  /** One real teaching sentence from the mode, shown under the title, e.g. "This is potato" */
   example: string;
-  /** Tile colour */
-  color: string;
   cover?: Media;
 }
 

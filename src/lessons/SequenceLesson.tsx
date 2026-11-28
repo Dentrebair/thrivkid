@@ -9,7 +9,7 @@ import { useTeachingText, type EngineProps } from "./shared";
  * Multi-step command. Like InstructionLesson, but after Show Me the parent
  * walks through the steps one at a time (first → next → last) under the GIF.
  */
-export function SequenceLesson({ item, onFinish, onBack, finishLabel }: EngineProps<SequenceItem>) {
+export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<SequenceItem>) {
   const t = useTeachingText();
   // -1 = command screen; 0..n-1 = demonstration, showing step n
   const [stepIndex, setStepIndex] = useState(-1);
@@ -45,9 +45,11 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel }: EnginePr
 
   return (
     <LessonStage
+      panel={skipTo?.panel}
       media={media}
       variant={showing ? "answer" : "command"}
       text={showing ? t(item.steps[stepIndex]) : t(item.command)}
+      hideText={!showing}
       progress={showing ? { count: item.steps.length, index: stepIndex } : undefined}
       actions={
         <>
@@ -55,6 +57,7 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel }: EnginePr
             Back
           </SecondaryButton>
           {showing && !frameForStep && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
+          {skipTo?.button}
           <PrimaryButton onClick={primary}>{!showing ? "Show Me" : isLastStep ? finishLabel : "Next Step"}</PrimaryButton>
         </>
       }

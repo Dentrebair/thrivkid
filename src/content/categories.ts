@@ -16,6 +16,13 @@ export const categories: Category[] = [
   { id: "clothes", title: "Clothes", modeId: "learn", group: "Things" },
   { id: "food", title: "Food", modeId: "learn", group: "Things" },
 
+  // Learn Things — Meals (South Indian)
+  { id: "breakfast", title: "Breakfast", modeId: "learn", group: "Meals" },
+  { id: "lunch", title: "Lunch", modeId: "learn", group: "Meals" },
+  { id: "dinner", title: "Dinner", modeId: "learn", group: "Meals" },
+  { id: "snacks", title: "Snacks", modeId: "learn", group: "Meals" },
+  { id: "juices", title: "Juices", modeId: "learn", group: "Meals" },
+
   // Learn Things — Concepts
   { id: "colors", title: "Colors", modeId: "learn", group: "Concepts" },
   { id: "shapes", title: "Shapes", modeId: "learn", group: "Concepts" },

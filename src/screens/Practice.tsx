@@ -12,7 +12,7 @@ export function PracticeSetup() {
   const available = itemsForModes(selected).length;
 
   return (
-    <div className="page">
+    <main className="page">
       <header className="page-header">
         <button type="button" className="link-btn" onClick={() => navigate("/")}>
           ‹ Home
@@ -48,7 +48,7 @@ export function PracticeSetup() {
       >
         Start
       </button>
-    </div>
+    </main>
   );
 }
 

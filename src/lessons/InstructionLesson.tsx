@@ -6,10 +6,10 @@ import type { InstructionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
- * A. command (+ object pictures)  B. child tries it for real
- * C. parent taps Show Me          D. demonstration GIF plays
+ * A. object pictures only; the parent says the command  B. child tries it for real
+ * C. parent taps Show Me → the command appears and the demonstration plays
  */
-export function InstructionLesson({ item, onFinish, onBack, finishLabel }: EngineProps<InstructionItem>) {
+export function InstructionLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<InstructionItem>) {
   const t = useTeachingText();
   const [showing, setShowing] = useState(false);
   const [replay, setReplay] = useState(0);
@@ -30,15 +30,18 @@ export function InstructionLesson({ item, onFinish, onBack, finishLabel }: Engin
 
   return (
     <LessonStage
+      panel={skipTo?.panel}
       media={media}
       variant="command"
       text={t(item.command)}
+      hideText={!showing}
       actions={
         <>
           <SecondaryButton onClick={back} disabled={!showing && !onBack}>
             Back
           </SecondaryButton>
           {showing && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
+          {skipTo?.button}
           <PrimaryButton onClick={primary}>{showing ? finishLabel : "Show Me"}</PrimaryButton>
         </>
       }

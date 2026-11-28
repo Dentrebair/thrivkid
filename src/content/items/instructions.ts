@@ -184,7 +184,7 @@ export const actionCommandItems: InstructionItem[] = [
   ]),
   instr("walk-with-woman", "go", "Walk with woman", [M.woman], `${I}/go/walk-with-woman`, [
     ["Hold woman hand", "Child holding woman's hand"],
-    ["Walk with woman", "Child and woman walking together"],
+    ["Walk with woman", "Child and woman walking side by side across an open room, holding hands, both clearly mid-stride, seen from the side, no furniture in front of them"],
   ]),
 ];
 

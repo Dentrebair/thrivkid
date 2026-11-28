@@ -4,7 +4,7 @@
 //
 //   npm run images -- --dry-run          list what would be generated
 //   npm run images                       generate every missing file
-//   npm run images -- --only positions   only files whose path contains "positions"
+//   npm run images -- --only positions   only files whose path contains "positions" (comma-separate several)
 //   npm run images -- --force --only bottle-on-table   regenerate even if present
 //   npm run images -- --limit 5          stop after 5 images (good for a first test)
 //
@@ -45,7 +45,7 @@ for (const item of content.items) {
 }
 const exists = (src) => existsSync(join(root, "public", src));
 let todo = [...jobs.values()]
-  .filter((j) => !opt("only") || j.src.includes(opt("only")))
+  .filter((j) => !opt("only") || opt("only").split(",").some((part) => j.src.includes(part)))
   .filter((j) => flag("force") || !exists(j.src))
   .sort((a, b) => a.tier - b.tier || a.src.localeCompare(b.src));
 if (opt("limit")) todo = todo.slice(0, Number(opt("limit")));

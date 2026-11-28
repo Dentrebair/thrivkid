@@ -2,7 +2,9 @@
 
 A parent-controlled web app for teaching children with realistic pictures, very short sentences, positions, and instruction-following demonstrations.
 
-The child answers out loud. The parent taps **Show** to reveal the answer, or **Show Me** to play the demonstration. Nothing advances by itself, and there is no speech recognition.
+The child sees **only the picture**. The parent asks the question out loud, the child answers, and the parent taps **Show** to reveal the sentence (or **Show Me** to play the demonstration). Questions are never shown on screen. Nothing advances by itself, and there is no speech recognition.
+
+Each category opens on a short **parent guide**: one worked example from that category (the questions to ask and the answers Show will reveal). The **?** button in a lesson reopens it, and *Parent settings → Parent guide* turns the automatic opening off.
 
 ```bash
 npm install
@@ -13,7 +15,11 @@ npm run images       # generate the missing AI photos (needs an API key, see "Me
 npm run build        # production build in dist/
 ```
 
+How the app looks, and why, is in [DESIGN.md](DESIGN.md). Read it before changing styles.
+
 Parent shortcuts on a keyboard: **Space**, **Enter** or **→** press the main button.
+
+**Skip to** (next to the main button in every lesson) opens a strip of all the objects in the lesson. Swipe it, use ‹ › or the arrow keys, and tap one to jump straight to it. It shows photos and numbers only, so no answer is given away. **Escape** closes it.
 
 ---
 
@@ -45,8 +51,8 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 | Home card | Engine | Example |
 |---|---|---|
 | Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable* |
-| Where Is It? | `SpatialLesson` | *Where is bottle?* → *Bottle under table* (position word highlighted) |
-| Put It | `InstructionLesson` | *Keep bottle on table* → Show Me → GIF |
+| Where Is It? | `SpatialLesson` | picture → Show → *Bottle under table* (position word highlighted) |
+| Put It | `InstructionLesson` | bottle + table pictures → Show Me → *Keep bottle on table* + photos |
 | Do This | `InstructionLesson`, `SequenceLesson` | *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
 | People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is helping people?* → *Doctor is helping people* |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
@@ -54,7 +60,7 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 
 A mode with one category opens that lesson directly.
 
-On every screen the sentence sits **above** the picture, and each demonstration phrase sits above its photo (beside it on a phone held upright).
+On every screen the sentence sits **above** the picture (its space is kept while hidden, so the picture doesn't jump), and each demonstration phrase sits above its photo (beside it on a phone held upright).
 
 Occupations always follow the same pattern: name the profession (*This is chef*), then ask who is doing the job in the picture (*Who is cooking food?* → *Chef is cooking food*). People in commands are *man* and *woman* (*Give ball to man*), not family names.
 
@@ -62,9 +68,9 @@ Occupations always follow the same pattern: name the profession (*This is chef*)
 
 Each item has a `kind`, and that alone picks the engine. There is no component per topic.
 
-- **recognition**: picture, then any number of `learningSteps` (question → Show → answer → Next). A step can swap the picture with `media`.
-- **spatial**: picture, one question, one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
-- **instruction**: command plus optional `promptMedia` (the object and destination). **Show Me** reveals `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take bottle" → "Go to bedroom" → "Keep bottle on table"), or a single GIF/video. **Again** replays it.
+- **recognition**: picture, then any number of `learningSteps` (parent asks the question → Show → answer → Next). A step can swap the picture with `media`.
+- **spatial**: picture, one question (asked aloud, listed in the guide), one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
+- **instruction**: optional `promptMedia` (the object and destination); the parent says the command. **Show Me** reveals the command and the `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take bottle" → "Go to bedroom" → "Keep bottle on table"), or a single GIF/video. **Again** replays it.
 - **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
 
 The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
@@ -119,7 +125,7 @@ Files go in `public/media/…` at the exact path the content names, as **WebP, 1
 
 There are two sources:
 
-1. **Real photos from Wikimedia Commons** for everyday objects with good open-licensed photos (the first vegetables and fruits, animals, vehicles, some food, buildings). Each one was checked by eye, including that its colour matches the sentence. Authors and licenses are in [`public/media/credits.json`](public/media/credits.json) and on the in-app **Parent settings → Photo credits** page. Keep that file when you ship the app, since CC BY and CC BY-SA require attribution.
+1. **Real photos from Wikimedia Commons** for a few everyday objects whose open-licensed photos already look right for South India (potato, tomato, carrot, onion, apple, orange, grapes, elephant, socks, a green leaf). Each one was checked by eye, including that its colour matches the sentence. Authors and licenses are in [`public/media/credits.json`](public/media/credits.json) and on the in-app **Parent settings → Photo credits** page. Keep that file when you ship the app, since CC BY and CC BY-SA require attribution.
 2. **AI-generated photos** for the later vegetables and fruits, and for everything that must look the same across lessons: the child, the man and woman, the blue bottle, the table, the box, the rooms, the position scenes and every demonstration photo. The prompts are in [`scripts/image-specs.mjs`](scripts/image-specs.mjs). Anchor images (the child, the bottle, the table…) are made first, then passed as reference images into every scene that uses them, so the child sees the *same* bottle in every lesson. Each generated file's prompt is recorded in `public/media/generated.json`.
 
 ```bash
@@ -137,7 +143,9 @@ The script needs `cwebp` (`brew install webp`). Raw PNGs are kept in `.media-raw
 
 ### Realism rules
 
-Use real or photorealistic images only. Do not use cartoons, anime, 3D characters or illustrations. The goal is *screen object → real-world recognition*. Use one subject and one action per picture, with a plain background and the whole body in frame when movement matters. The object and the destination must both be clearly visible.
+**Everything must look South Indian** (Tamil Nadu, Kerala, Karnataka): people and clothes, homes, food (rice on a banana leaf, milk in a steel tumbler), vehicles (Indian Railways coaches, a black roadster cycle), shops, schools and streets. The child should recognise what they see at home and outside. Stock photos of foreign scenes (chopsticks, Western loaves, foreign buses, signs in other scripts) do not belong. The shared `STYLE` in `scripts/image-specs.mjs` asks for this on every generated photo.
+
+Use real or photorealistic images only. Do not use cartoons, anime, 3D characters or illustrations. The goal is *screen object → real-world recognition*. Use one subject and one action per picture, with a plain background and the whole body in frame when movement matters. **Nothing else the child could name may be in the frame:** no scooter behind the dog, no people outside the shop, no lamp beside the cupboard. Places are shown empty. Demonstrations and position scenes are the exception: they show exactly the objects the sentence names (bottle and table), and nothing more. In `scripts/image-specs.mjs`, `SOLO()` and `ONLY` add this rule to a prompt. The object and the destination must both be clearly visible.
 
 `video` (autoplay, muted, looped) and `audio` media types already render, so a filmed clip can replace a set of photos later without engine changes.
 
