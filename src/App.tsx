@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { categoriesForMode, getCategory, itemsForCategory } from "./content";
+import { categoriesForMode, childCategories, getCategory, itemsForCategory } from "./content";
 import { shuffle } from "./engine/shuffle";
 import { navigate, useRoute } from "./router";
 import { Home } from "./screens/Home";
@@ -12,15 +12,19 @@ import { useSettings } from "./settings";
 
 export function App() {
   const { segments, query } = useRoute();
-  const [first, second] = segments;
+  const [first, second, third] = segments;
 
   switch (first) {
     case undefined:
       return <Home />;
     case "mode":
-      return <ModeScreen key={second} modeId={second ?? ""} />;
-    case "learn":
+      return <ModeScreen key={segments.join("/")} modeId={second ?? ""} parentId={third} />;
+    case "learn": {
+      // A folder category (Food) has no lessons of its own: show what is inside it.
+      const folder = getCategory(second ?? "");
+      if (folder && childCategories(folder.id).length) return <ModeScreen key={folder.id} modeId={folder.modeId} parentId={folder.id} />;
       return <CategoryRun key={second} categoryId={second ?? ""} />;
+    }
     case "practice":
       return second === "run" ? (
         <PracticeRun key={query.get("modes")} modeIds={(query.get("modes") ?? "").split(",").filter(Boolean)} />
@@ -52,7 +56,15 @@ function CategoryRun({ categoryId }: { categoryId: string }) {
       title={category.title}
       items={run.items}
       guideFirst
-      onClose={() => navigate(categoriesForMode(category.modeId).length > 1 ? `/mode/${category.modeId}` : "/")}
+      onClose={() =>
+        navigate(
+          category.parentId
+            ? `/mode/${category.modeId}/${category.parentId}`
+            : categoriesForMode(category.modeId).length > 1
+              ? `/mode/${category.modeId}`
+              : "/",
+        )
+      }
       onRestart={() => setRun((r) => ({ key: r.key + 1, items: build() }))}
     />
   );

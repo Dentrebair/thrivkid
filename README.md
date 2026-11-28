@@ -50,15 +50,13 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 
 | Home card | Engine | Example |
 |---|---|---|
-| Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable* |
-| Where Is It? | `SpatialLesson` | picture → Show → *Bottle under table* (position word highlighted) |
-| Put It | `InstructionLesson` | bottle + table pictures → Show Me → *Keep bottle on table* + photos |
-| Do This | `InstructionLesson`, `SequenceLesson` | *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
+| Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable*. **Food** opens like a folder: Everyday food, Breakfast, Lunch, Dinner, Snacks, Juices |
+| Positions | `SpatialLesson`, `InstructionLesson`, `SequenceLesson` | **Where is it?** picture → Show → *Bottle under table* (position word highlighted) · **Put it** *Keep bottle on table* · **Do this** *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
 | People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is helping people?* → *Doctor is helping people* |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
 | Random Practice | any | a shuffled mix from the modes you pick |
 
-A mode with one category opens that lesson directly.
+A mode with one category opens that lesson directly. A category with `parentId` sits inside another tile instead of on the mode screen (Food → Breakfast).
 
 On every screen the sentence sits **above** the picture (its space is kept while hidden, so the picture doesn't jump), and each demonstration phrase sits above its photo (beside it on a phone held upright).
 

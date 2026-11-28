@@ -40,12 +40,20 @@ describe("content", () => {
     const modeIds = new Set(modes.map((m) => m.id));
     const categoryIds = new Set(categories.map((c) => c.id));
     expect(categories.filter((c) => !modeIds.has(c.modeId)).map((c) => c.id)).toEqual([]);
+    // A category inside another one shares its parent's mode, and the parent is top level.
+    const byId = new Map(categories.map((c) => [c.id, c]));
+    for (const c of categories.filter((c) => c.parentId)) {
+      const parent = byId.get(c.parentId!);
+      expect(parent?.modeId, c.id).toBe(c.modeId);
+      expect(parent?.parentId, c.id).toBeUndefined();
+    }
     expect(items.filter((i) => !categoryIds.has(i.categoryId)).map((i) => i.id)).toEqual([]);
   });
 
-  it("gives every category at least one item", () => {
+  it("gives every category at least one item, or categories inside it", () => {
     const used = new Set(items.map((i) => i.categoryId));
-    expect(categories.filter((c) => !used.has(c.id)).map((c) => c.id)).toEqual([]);
+    const parents = new Set(categories.map((c) => c.parentId).filter(Boolean));
+    expect(categories.filter((c) => !used.has(c.id) && !parents.has(c.id)).map((c) => c.id)).toEqual([]);
   });
 
   it("gives recognition items at least one step and sequences at least two", () => {

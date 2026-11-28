@@ -132,5 +132,7 @@ export interface Category {
   modeId: string;
   /** Optional sub-heading on the mode screen, e.g. "Things", "Concepts". */
   group?: string;
+  /** Shown inside another category's tile instead of on the mode screen (Food → Breakfast). */
+  parentId?: string;
   cover?: Media;
 }

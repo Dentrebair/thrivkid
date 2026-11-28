@@ -1,14 +1,19 @@
 import { CoverImage } from "../components/MediaView";
-import { categoriesForMode, getMode, itemsForCategory } from "../content";
+import { categoriesForMode, childCategories, getCategory, getMode, itemsUnder } from "../content";
 import { itemPicture } from "../engine/picture";
 import type { Category } from "../engine/types";
 import { navigate } from "../router";
 
-export function ModeScreen({ modeId }: { modeId: string }) {
+/**
+ * The categories of a mode, grouped under headings. With `parentId` it shows the categories
+ * inside one tile instead (Learn Things → Food → Breakfast, Lunch…).
+ */
+export function ModeScreen({ modeId, parentId }: { modeId: string; parentId?: string }) {
   const mode = getMode(modeId);
-  if (!mode) return <NotFound />;
+  const parent = parentId ? getCategory(parentId) : undefined;
+  if (!mode || (parentId && parent?.modeId !== modeId)) return <NotFound />;
 
-  const cats = categoriesForMode(modeId);
+  const cats = parent ? childCategories(parent.id) : categoriesForMode(modeId);
   const groups = new Map<string, Category[]>();
   for (const c of cats) {
     const g = c.group ?? "";
@@ -19,10 +24,10 @@ export function ModeScreen({ modeId }: { modeId: string }) {
   return (
     <main className="page">
       <header className="page-header">
-        <button type="button" className="link-btn" onClick={() => navigate("/")}>
-          ‹ Home
+        <button type="button" className="link-btn" onClick={() => navigate(parent ? `/mode/${modeId}` : "/")}>
+          ‹ {parent ? mode.title : "Home"}
         </button>
-        <h1 className="page-title">{mode.title}</h1>
+        <h1 className="page-title">{parent ? parent.title : mode.title}</h1>
       </header>
 
       {[...groups].map(([group, list]) => (
@@ -30,15 +35,21 @@ export function ModeScreen({ modeId }: { modeId: string }) {
           {showHeadings && group && <h2 className="group-title">{group}</h2>}
           <div className="tiles">
             {list.map((c) => {
-              const items = itemsForCategory(c.id);
+              const items = itemsUnder(c.id);
+              const opensFolder = childCategories(c.id).length > 0;
               return (
-                <button key={c.id} type="button" className="tile" onClick={() => navigate(`/learn/${c.id}`)}>
+                <button
+                  key={c.id}
+                  type="button"
+                  className="tile"
+                  onClick={() => navigate(opensFolder ? `/mode/${modeId}/${c.id}` : `/learn/${c.id}`)}
+                >
                   <span className="tile-photo">
                     <CoverImage media={c.cover ?? itemPicture(items[0])} />
                   </span>
                   <span className="tile-body">
                     <span className="tile-title">{c.title}</span>
-                    <span className="tile-count">{items.length} lessons</span>
+                    <span className="tile-count">{items.length === 1 ? "1 lesson" : `${items.length} lessons`}</span>
                   </span>
                 </button>
               );

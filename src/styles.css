@@ -134,8 +134,9 @@ section:first-of-type .group-title {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
 }
 
+/* Four modes: one row of four on a wide screen, two by two below that. */
 .tiles-modes {
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: var(--space-lg);
 }
 

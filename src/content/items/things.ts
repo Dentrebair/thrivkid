@@ -376,20 +376,20 @@ export const thingItems: RecognitionItem[] = [
   ]),
 
   /* ---------- Food ---------- */
-  thing("rice", "food", "/media/food/rice.webp", "Rice", [
+  thing("rice", "everyday-food", "/media/food/rice.webp", "Rice", [
     step("What is this?", "This is rice"),
     step("What color?", "Rice is white color"),
     step("What is rice?", "Rice is food"),
   ]),
-  thing("bread", "food", "/media/food/bread.webp", "Bread", [
+  thing("bread", "everyday-food", "/media/food/bread.webp", "Bread", [
     step("What is this?", "This is bread"),
     step("What is bread?", "Bread is food"),
   ]),
-  thing("milk", "food", "/media/food/milk.webp", "Milk", [
+  thing("milk", "everyday-food", "/media/food/milk.webp", "Milk", [
     step("What is this?", "This is milk"),
     step("What color?", "Milk is white color"),
   ]),
-  thing("egg", "food", "/media/food/egg.webp", "Egg", [
+  thing("egg", "everyday-food", "/media/food/egg.webp", "Egg", [
     step("What is this?", "This is egg"),
     step("What color?", "Egg is white color"),
     step("What is egg?", "Egg is food"),
