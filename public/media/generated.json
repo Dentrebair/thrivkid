@@ -210,7 +210,7 @@
  "/media/occupations/chef.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "An Indian chef in a white chef's coat and cap stirring one pot on a stove, against a plain tiled kitchen wall. It is the only thing in the picture: no other objects besides the stove and pot, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. An Indian chef in a white chef's coat and cap stirring a large pot on a stove in a busy, clean South Indian restaurant kitchen. The chef is the clear subject, large and sharp; the kitchen behind (steel counters, vessels, another cook far behind) is softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -231,15 +231,17 @@
  "/media/occupations/driver.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "An Indian bus driver in a plain khaki shirt sitting in the driver's seat of a bus, hands on the large steering wheel, seen through the open door.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. An Indian bus driver in a khaki uniform shirt driving a modern Chennai city bus, photographed from inside the bus beside and slightly behind him: both hands on the large steering wheel, eyes on the road. Through the big windscreen a Chennai road with light traffic is visible ahead, softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/occupations/police.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of an Indian police officer in a plain khaki uniform and cap, standing and facing the camera, no badges with readable text, whole subject in frame, in front of a plain, empty, light-coloured painted wall on clean ground. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
-  "refs": [],
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text, at the side of a Chennai traffic junction. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/police-stopping-cars.webp"
+  ],
   "date": "2026-11-28"
  },
  "/media/occupations/teacher.webp": {
@@ -1591,14 +1593,14 @@
  "/media/animals/dog.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a healthy, calm brown Indian street dog (Indie breed) standing, side view, whole subject in frame, on an empty sandy patch of ground in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a healthy, calm brown Indian street dog (Indie breed) standing, side view, on a quiet residential street in Chennai, with house gates and a tree behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/animals/hen.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a brown country hen (nattu kozhi) standing, side view, whole subject in frame, on bare sandy ground in front of a plain mud-plastered wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a brown country hen (nattu kozhi) standing, side view, in the sandy courtyard of a village house in Tamil Nadu, the tiled-roof house behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1724,28 +1726,28 @@
  "/media/vehicles/aeroplane.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a white passenger aeroplane flying, side view, no airline name, logo or flag, whole subject in frame, against a clear blue sky with nothing below it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white passenger aeroplane low in the sky with its wheels down, coming in to land, side view, no airline name, logo or flag, over Chennai rooftops and coconut trees. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/car.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small red hatchback car, the kind common in Indian cities, side-front view, no badges, no readable number plate, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a red modern compact hatchback car (like a Maruti Swift), side-front view, parked at the kerb of a quiet residential street in Chennai, with houses, compound gates and a neem tree behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/cycle.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket, whole subject in frame, in front of a plain, empty, light-coloured painted wall on clean ground. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket, outside a small roadside tea shop on a Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/train.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "An Indian Railways passenger train with blue coaches pulled by an electric locomotive, running through green South Indian countryside with paddy fields and coconut trees, no readable writing.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of an Indian Railways electric suburban train arriving at a Chennai suburban railway station, front-side view along the platform, with a few passengers waiting far down the platform. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1761,14 +1763,14 @@
  "/media/animals/cat.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a white cat sitting calmly and looking at the camera, whole subject in frame, on a plain light floor in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white cat sitting calmly and looking at the camera, on the front doorstep of a South Indian house, a white kolam drawn on the floor in front. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/animals/cow.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view, whole subject in frame, on an open empty grass field under a clear sky. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view, at the side of a quiet street in a Tamil Nadu town. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1782,14 +1784,14 @@
  "/media/vehicles/auto-rickshaw.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a yellow and black Indian auto rickshaw (three-wheeler), side-front view, no writing on it, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a yellow and black Indian auto rickshaw, side-front view, the driver sitting in it, waiting at the roadside of a Chennai street, with small shops behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/people/portrait/boy.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile in the living room of their South Indian home. The person is the clear subject, large and sharp; the room behind is real and lived-in but softly out of focus. Nobody else in the picture. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/people/boy.webp"
   ],
@@ -1798,7 +1800,7 @@
  "/media/people/portrait/girl.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile in the living room of their South Indian home. The person is the clear subject, large and sharp; the room behind is real and lived-in but softly out of focus. Nobody else in the picture. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/people/girl.webp"
   ],
@@ -1807,7 +1809,7 @@
  "/media/people/portrait/man.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile in the living room of their South Indian home. The person is the clear subject, large and sharp; the room behind is real and lived-in but softly out of focus. Nobody else in the picture. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/people/man.webp"
   ],
@@ -1816,7 +1818,7 @@
  "/media/people/portrait/woman.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile in the living room of their South Indian home. The person is the clear subject, large and sharp; the room behind is real and lived-in but softly out of focus. Nobody else in the picture. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/people/woman.webp"
   ],
@@ -2035,56 +2037,56 @@
  "/media/vehicles/bike.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a black motorcycle standing on its side stand, side view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black motorcycle standing on its side stand, side view, parked outside the gate of a house on a quiet Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/bus.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a Chennai city public bus of the kind run by the Metropolitan Transport Corporation (MTC), front-side view, no route board, number or writing on it, whole subject in frame, parked at the edge of an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it, front-side view, driving along a tree-lined Chennai main road in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/lorry.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of an Indian goods lorry with an orange cab and an orange open cargo body, side-front view, no writing or painted slogans, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of an Indian goods lorry with an orange cab and an orange open cargo body loaded with a few sacks, side-front view, no painted slogans, parked under a big roadside tree on a road at the edge of Chennai, with a low compound wall, coconut trees and a few houses behind, no shops. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/mini-truck.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed, side-front view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed carrying a few sacks, side-front view, parked on a Chennai market street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/scooter.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a red scooter standing on its stand, side view, no writing, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a red modern scooter (like a Honda Activa or TVS Jupiter) standing on its stand, side view, parked outside the gate of a house on a quiet Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/taxi.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a yellow Indian taxi car with a black lower body, side-front view, no writing, no roof sign text, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), side-front view, a driver sitting at the wheel, waiting at the roadside of a Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/tricycle.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a green children's tricycle, side view, whole subject in frame, on a plain light floor in front of a plain wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a green children's tricycle, side view, on the paved compound of a Chennai apartment building, near the entrance steps. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vehicles/truck.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a blue container truck with a closed blue box body, side-front view, no writing or logos, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a blue container truck with a closed blue box body, side-front view, driving on a wide highway at the edge of Chennai. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -2136,6 +2138,16 @@
    "/media/people/man.webp",
    "/media/people/woman.webp",
    "/media/people/boy.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/occupations/driver-driving-bus.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same red-orange city bus as the second reference driving along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel, in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/driver.webp",
+   "/media/vehicles/bus.webp"
   ],
   "date": "2026-11-28"
  }

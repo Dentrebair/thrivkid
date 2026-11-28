@@ -209,11 +209,12 @@ export const thingItems: RecognitionItem[] = [
   ]),
   thing("bus", "vehicles", "/media/vehicles/bus.webp", "Bus", [
     step("What is this?", "This is bus"),
+    step("What color?", "Bus is red color"),
     step("What is bus?", "Bus is vehicle"),
   ]),
   thing("taxi", "vehicles", "/media/vehicles/taxi.webp", "Taxi", [
     step("What is this?", "This is taxi"),
-    step("What color?", "Taxi is yellow color"),
+    step("What color?", "Taxi is white color"),
     step("What is taxi?", "Taxi is vehicle"),
   ]),
   thing("lorry", "vehicles", "/media/vehicles/lorry.webp", "Lorry", [

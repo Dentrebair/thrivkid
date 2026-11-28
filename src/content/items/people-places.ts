@@ -34,7 +34,7 @@ export const peoplePlacesItems: RecognitionItem[] = [
   ]),
   r("driver", "occupations", "/media/occupations/driver.webp", "Driver", [
     step("Who is this?", "This is driver"),
-    step("Who is driving bus?", "Driver is driving bus"),
+    step("Who is driving bus?", "Driver is driving bus", { media: img("/media/occupations/driver-driving-bus.webp", "Driver driving a red bus on a Chennai road") }),
   ]),
   r("chef", "occupations", "/media/occupations/chef.webp", "Chef", [
     step("Who is this?", "This is chef"),

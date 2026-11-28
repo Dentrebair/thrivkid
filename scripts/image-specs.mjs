@@ -78,7 +78,6 @@ export const SPECS = [
     "household/spoon": "one plain stainless-steel table spoon, as used in South Indian homes",
   }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: OBJ(what) })),
   { src: "/media/concepts/yellow-banana.webp", tier: 1, refs: ["/media/fruits/banana.webp"], prompt: OBJ("one ripe yellow banana like the ones in the reference") },
-  { src: "/media/vehicles/train.webp", tier: 0, prompt: "An Indian Railways passenger train with blue coaches pulled by an electric locomotive, running through green South Indian countryside with paddy fields and coconut trees, no readable writing." },
 
   // More vegetables and fruits: one whole item, colour matching its sentence ("Cauliflower is white color").
   ...Object.entries({
@@ -113,7 +112,6 @@ export const SPECS = [
   { src: "/media/occupations/doctor.webp", tier: 0, aspect: "3:4", prompt: "Full-body photo of an Indian woman doctor in a white coat with a stethoscope around her neck, standing in a bright clean clinic corridor, facing the camera." },
   { src: "/media/occupations/doctor-helping.webp", tier: 0, prompt: "An Indian woman doctor in a white coat gently listening to a 6-year-old boy's chest with a stethoscope in a bright clinic room; the boy sits on the examination bed." },
   { src: "/media/occupations/teacher.webp", tier: 0, aspect: "3:4", prompt: "An Indian woman teacher in a simple cotton saree standing beside a green chalkboard in a primary classroom, holding a book, facing the camera. The chalkboard is blank." },
-  { src: "/media/occupations/driver.webp", tier: 0, prompt: "An Indian bus driver in a plain khaki shirt sitting in the driver's seat of a bus, hands on the large steering wheel, seen through the open door." },
   // "Who is <doing>?" pictures: the same person as the profession photo, doing the job.
   { src: "/media/occupations/teacher-teaching.webp", tier: 1, refs: ["/media/occupations/teacher.webp"], prompt: "The same teacher as the reference standing at the blank green chalkboard and teaching a small class of Indian primary-school children who sit at desks facing her, seen from the back of the classroom. The children's faces are not the focus." },
 
@@ -178,31 +176,25 @@ export function frameSpec(frame, promptMedia) {
   };
 }
 
-// Single-subject photos: the child should see ONE thing to name, with nothing else in the
-// frame that could be named instead (no scooter behind the dog, no people at the shop).
+// Single-subject photos (objects, meals): the child should see ONE thing to name, with
+// nothing else in the frame that could be named instead.
 const ONLY = "It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.";
-const SOLO = (what, where) => `Photo of ${what}, whole subject in frame, ${where}. ${ONLY}`;
+// In their real place: vehicles, animals and workers stand where you would see them in
+// Chennai, with the street around them. The subject stays the hero (large, sharp, near the
+// centre) and the setting is softly out of focus; nothing of the same kind sits close by.
+const HERO = "It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind.";
+const INPLACE = (what, where) => `${LIVED} Photo of ${what}, ${where}. ${HERO} Number plates blank. ${NO_SIGNS}`;
 // Lived-in scenes (places, workplaces, rooms in use): natural, but calm enough to read.
 const LIVED = "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded.";
 const NO_SIGNS = "No signboards, banners, posters or readable writing anywhere.";
-const PLAIN_WALL = "in front of a plain, empty, light-coloured painted wall on clean ground";
 const PORTRAIT = (anchor) => ({
   tier: 1,
   aspect: "3:4",
   refs: [anchor],
-  prompt: `Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, against a plain light-cream wall on a light floor. ${ONLY}`,
+  prompt: `${LIVED} Full-body photo of the same person as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile in the living room of their South Indian home. The person is the clear subject, large and sharp; the room behind is real and lived-in but softly out of focus. Nobody else in the picture. ${NO_SIGNS}`,
 });
 SPECS.push(
   // Learn Things
-  { src: "/media/animals/dog.webp", tier: 0, prompt: SOLO("a healthy, calm brown Indian street dog (Indie breed) standing, side view", "on an empty sandy patch of ground in front of a plain wall") },
-  { src: "/media/animals/hen.webp", tier: 0, prompt: SOLO("a brown country hen (nattu kozhi) standing, side view", "on bare sandy ground in front of a plain mud-plastered wall") },
-  { src: "/media/animals/cat.webp", tier: 0, prompt: SOLO("a white cat sitting calmly and looking at the camera", "on a plain light floor in front of a plain wall") },
-  { src: "/media/animals/cow.webp", tier: 0, prompt: SOLO("a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view", "on an open empty grass field under a clear sky") },
-  { src: "/media/vehicles/bus.webp", tier: 0, prompt: SOLO("a Chennai city public bus of the kind run by the Metropolitan Transport Corporation (MTC), front-side view, no route board, number or writing on it", "parked at the edge of an empty road in front of a plain compound wall") },
-  { src: "/media/vehicles/car.webp", tier: 0, prompt: SOLO("a small red hatchback car, the kind common in Indian cities, side-front view, no badges, no readable number plate", "parked on an empty road in front of a plain compound wall") },
-  { src: "/media/vehicles/auto-rickshaw.webp", tier: 0, prompt: SOLO("a yellow and black Indian auto rickshaw (three-wheeler), side-front view, no writing on it", "parked on an empty road in front of a plain compound wall") },
-  { src: "/media/vehicles/cycle.webp", tier: 0, prompt: SOLO("a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket", PLAIN_WALL) },
-  { src: "/media/vehicles/aeroplane.webp", tier: 0, prompt: SOLO("a white passenger aeroplane flying, side view, no airline name, logo or flag", "against a clear blue sky with nothing below it") },
   { src: "/media/vegetables/cabbage.webp", tier: 0, prompt: OBJ("one whole fresh green cabbage head") + " " + ONLY },
   { src: "/media/food/milk.webp", tier: 0, prompt: OBJ("a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible") + " " + ONLY },
   { src: "/media/concepts/triangle-sandwich.webp", tier: 0, prompt: "One triangle-cut white-bread sandwich lying flat on a round stainless-steel plate, photographed from directly above so the triangle shape is clear, on a plain light-grey surface. " + ONLY },
@@ -226,9 +218,7 @@ SPECS.push(
   { src: "/media/rooms/living-room-sitting.webp", tier: 1, refs: ["/media/rooms/living-room.webp", MAN, WOMAN, CHILD], prompt: `${LIVED} The same living room as the first reference (grey fabric sofa, small coffee table, rug). The man, the woman and the boy from the other references sit together on the sofa, relaxed and talking, cups of tea on the coffee table. Wide shot showing the whole room.` },
 
   // People & Places
-  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: SOLO("an Indian police officer in a plain khaki uniform and cap, standing and facing the camera, no badges with readable text", PLAIN_WALL) },
   { src: "/media/occupations/police-stopping-cars.webp", tier: 1, refs: ["/media/occupations/police.webp"], prompt: "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime." },
-  { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: "An Indian chef in a white chef's coat and cap stirring one pot on a stove, against a plain tiled kitchen wall. " + ONLY.replace("objects, ", "objects besides the stove and pot, ") },
   { src: "/media/people/portrait/boy.webp", ...PORTRAIT(CHILD) },
   { src: "/media/people/portrait/girl.webp", ...PORTRAIT(GIRL) },
   { src: "/media/people/portrait/man.webp", ...PORTRAIT(MAN) },
@@ -241,18 +231,8 @@ SPECS.push(
 );
 
 // More vehicles, clothes and South Indian meals. The colour in each prompt is the colour its sentence names.
-const ROAD = "parked on an empty road in front of a plain compound wall";
 const DISH = (what) => `Photo of ${what}, seen from slightly above, on a plain light-grey table. ${ONLY}`;
 SPECS.push(
-  ...Object.entries({
-    taxi: "a yellow Indian taxi car with a black lower body, side-front view, no writing, no roof sign text",
-    lorry: "an Indian goods lorry with an orange cab and an orange open cargo body, side-front view, no writing or painted slogans",
-    truck: "a blue container truck with a closed blue box body, side-front view, no writing or logos",
-    "mini-truck": "a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed, side-front view, no writing",
-    bike: "a black motorcycle standing on its side stand, side view, no writing",
-    scooter: "a red scooter standing on its stand, side view, no writing",
-  }).map(([id, what]) => ({ src: `/media/vehicles/${id}.webp`, tier: 0, prompt: SOLO(what, ROAD) })),
-  { src: "/media/vehicles/tricycle.webp", tier: 0, prompt: SOLO("a green children's tricycle, side view", "on a plain light floor in front of a plain wall") },
   ...Object.entries({
     shirt: "a plain white full-sleeve button-front shirt for a child, laid flat",
     pant: "a pair of plain navy-blue full-length trousers for a child, laid flat",
@@ -288,4 +268,34 @@ SPECS.push(
     "mango-juice": "thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange)",
     "grape-juice": "dark purple grape juice",
   }).map(([id, what]) => ({ src: `/media/meals/${id}.webp`, tier: 0, prompt: DISH(`a tall clear glass filled with ${what}, no straw, no fruit beside it`) })),
+);
+
+// Vehicles, animals and workers in their real Chennai surroundings (replaces the plain-wall
+// versions). The colour in each prompt is the colour its sentence names.
+const BUS = "a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it";
+SPECS.push(
+  { src: "/media/vehicles/bus.webp", tier: 0, prompt: INPLACE(`${BUS}, front-side view`, "driving along a tree-lined Chennai main road in the daytime") },
+  { src: "/media/occupations/driver.webp", tier: 0, prompt: `${LIVED} An Indian bus driver in a khaki uniform shirt driving a modern Chennai city bus, photographed from inside the bus beside and slightly behind him: both hands on the large steering wheel, eyes on the road. Through the big windscreen a Chennai road with light traffic is visible ahead, softly out of focus. ${NO_SIGNS}` },
+  { src: "/media/occupations/driver-driving-bus.webp", tier: 1, refs: ["/media/occupations/driver.webp", "/media/vehicles/bus.webp"], prompt: INPLACE("the same red-orange city bus as the second reference driving along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel", "in the daytime") },
+  { src: "/media/vehicles/car.webp", tier: 0, prompt: INPLACE("a red modern compact hatchback car (like a Maruti Swift), side-front view", "parked at the kerb of a quiet residential street in Chennai, with houses, compound gates and a neem tree behind") },
+  { src: "/media/vehicles/taxi.webp", tier: 0, prompt: INPLACE("a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), side-front view, a driver sitting at the wheel", "waiting at the roadside of a Chennai street") },
+  { src: "/media/vehicles/auto-rickshaw.webp", tier: 0, prompt: INPLACE("a yellow and black Indian auto rickshaw, side-front view, the driver sitting in it", "waiting at the roadside of a Chennai street, with small shops behind") },
+  { src: "/media/vehicles/lorry.webp", tier: 0, prompt: INPLACE("an Indian goods lorry with an orange cab and an orange open cargo body loaded with a few sacks, side-front view, no painted slogans", "parked under a big roadside tree on a road at the edge of Chennai, with a low compound wall, coconut trees and a few houses behind, no shops") },
+  { src: "/media/vehicles/truck.webp", tier: 0, prompt: INPLACE("a blue container truck with a closed blue box body, side-front view", "driving on a wide highway at the edge of Chennai") },
+  { src: "/media/vehicles/mini-truck.webp", tier: 0, prompt: INPLACE("a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed carrying a few sacks, side-front view", "parked on a Chennai market street") },
+  { src: "/media/vehicles/bike.webp", tier: 0, prompt: INPLACE("a black motorcycle standing on its side stand, side view", "parked outside the gate of a house on a quiet Chennai street") },
+  { src: "/media/vehicles/scooter.webp", tier: 0, prompt: INPLACE("a red modern scooter (like a Honda Activa or TVS Jupiter) standing on its stand, side view", "parked outside the gate of a house on a quiet Chennai street") },
+  { src: "/media/vehicles/cycle.webp", tier: 0, prompt: INPLACE("a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket", "outside a small roadside tea shop on a Chennai street") },
+  { src: "/media/vehicles/tricycle.webp", tier: 0, prompt: INPLACE("a green children's tricycle, side view", "on the paved compound of a Chennai apartment building, near the entrance steps") },
+  { src: "/media/vehicles/train.webp", tier: 0, prompt: INPLACE("an Indian Railways electric suburban train arriving at a Chennai suburban railway station, front-side view along the platform", "with a few passengers waiting far down the platform") },
+  { src: "/media/vehicles/aeroplane.webp", tier: 0, prompt: INPLACE("a white passenger aeroplane low in the sky with its wheels down, coming in to land, side view, no airline name, logo or flag", "over Chennai rooftops and coconut trees") },
+
+  { src: "/media/animals/dog.webp", tier: 0, prompt: INPLACE("a healthy, calm brown Indian street dog (Indie breed) standing, side view", "on a quiet residential street in Chennai, with house gates and a tree behind") },
+  { src: "/media/animals/cow.webp", tier: 0, prompt: INPLACE("a white South Indian cow with curved horns (Ongole / Kangayam type) standing, side view", "at the side of a quiet street in a Tamil Nadu town") },
+  { src: "/media/animals/hen.webp", tier: 0, prompt: INPLACE("a brown country hen (nattu kozhi) standing, side view", "in the sandy courtyard of a village house in Tamil Nadu, the tiled-roof house behind") },
+  { src: "/media/animals/cat.webp", tier: 0, prompt: INPLACE("a white cat sitting calmly and looking at the camera", "on the front doorstep of a South Indian house, a white kolam drawn on the floor in front") },
+
+  // police-stopping-cars.webp is the same officer: it is the reference here.
+  { src: "/media/occupations/police.webp", tier: 1, aspect: "3:4", refs: ["/media/occupations/police-stopping-cars.webp"], prompt: INPLACE("the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text", "at the side of a Chennai traffic junction") },
+  { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: `${LIVED} An Indian chef in a white chef's coat and cap stirring a large pot on a stove in a busy, clean South Indian restaurant kitchen. The chef is the clear subject, large and sharp; the kitchen behind (steel counters, vessels, another cook far behind) is softly out of focus. ${NO_SIGNS}` },
 );
