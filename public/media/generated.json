@@ -80,14 +80,14 @@
  "/media/food/egg.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of two plain white chicken eggs, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two plain white chicken eggs, on the grey granite kitchen counter of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/food/milk.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1412,114 +1412,114 @@
  "/media/fruits/coconut.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole brown dry coconut with its hairy husk, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole brown dry coconut with its hairy husk, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/guava.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of two whole fresh green guavas, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green guavas, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/lemon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of two whole yellow lemons, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole yellow lemons, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/papaya.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole ripe yellow papaya, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe yellow papaya, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/pineapple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole ripe golden-yellow pineapple with its green crown, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe golden-yellow pineapple with its green crown, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/pomegranate.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole red pomegranate, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole red pomegranate, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/strawberry.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of three fresh red strawberries with green tops, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three fresh red strawberries with green tops, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/fruits/watermelon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole round green striped watermelon, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole round green striped watermelon, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/beans.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a small heap of fresh green beans, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of fresh green beans, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/capsicum.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole fresh green capsicum (bell pepper), centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh green capsicum (bell pepper), on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/cauliflower.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole fresh white cauliflower head with a few green leaves around it, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh white cauliflower head with a few green leaves around it, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/corn.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one fresh yellow corn cob with the husk peeled back, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one fresh yellow corn cob with the husk peeled back, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/cucumber.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of two whole fresh green cucumbers, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green cucumbers, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/ladies-finger.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a small heap of fresh green ladies finger (okra) pods, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of fresh green ladies finger (okra) pods, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/vegetables/pumpkin.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vegetables/radish.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of two whole long white radishes (mooli) with short green tops, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole long white radishes (mooli) with short green tops, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/actions/woman-cooking.webp": {
   "provider": "gemini",
@@ -1607,7 +1607,7 @@
  "/media/clothes/cap.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain blue cotton cap for a child with a front peak, no logo, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain blue cotton cap for a child with a front peak, no logo, hanging on a wall hook beside the front door of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1621,21 +1621,21 @@
  "/media/food/bread.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a small stack of soft white sandwich-bread slices, the kind sold in packets at South Indian bakeries, no packet, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stack of soft white sandwich-bread slices, the kind sold in packets at South Indian bakeries, no packet, on the grey granite kitchen counter of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/food/rice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a heap of plain cooked white rice served on a fresh green banana leaf, seen from slightly above, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a heap of plain cooked white rice served on a fresh green banana leaf, seen from slightly above, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/fruits/banana.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1649,21 +1649,21 @@
  "/media/fruits/mango.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole ripe yellow Banganapalli mango, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe yellow Banganapalli mango, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/household/cup.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain white ceramic tea cup with a handle, no saucer, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain white ceramic tea cup with a handle, no saucer, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/household/spoon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one plain stainless-steel table spoon, as used in South Indian homes, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain stainless-steel table spoon, as used in South Indian homes, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1698,21 +1698,21 @@
  "/media/school/eraser.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one plain white rectangular school eraser of the kind Indian children use, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain white rectangular school eraser of the kind Indian children use, no writing, on a child's wooden study desk at home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/school/pencil.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing, on a child's wooden study desk at home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/vegetables/brinjal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of three small round purple brinjals with green stalks, the kind sold in South Indian markets, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three small round purple brinjals with green stalks, the kind sold in South Indian markets, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1777,7 +1777,7 @@
  "/media/vegetables/cabbage.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one whole fresh green cabbage head, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh green cabbage head, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -1827,210 +1827,210 @@
  "/media/clothes/t-shirt.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain blue collared shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain blue polo t-shirt for a child, laid flat, on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-11-28"
  },
  "/media/clothes/dhoti.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a white cotton dhoti (veshti) with a thin gold border, neatly folded, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white cotton dhoti (veshti) with a thin gold border, neatly folded, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/frock.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain pink cotton frock (dress) for a little girl, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain pink cotton frock (dress) for a little girl, laid flat, on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/pant.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a pair of plain navy-blue full-length trousers for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of plain navy-blue full-length trousers for a child, laid flat, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/saree.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a red silk saree with a gold border, neatly folded, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a red silk saree with a gold border, neatly folded, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/shirt.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a plain white full-sleeve button-front shirt for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain white full-sleeve button-front shirt for a child, laid flat, on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/shorts.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a pair of plain green cotton shorts for a child, laid flat, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of plain green cotton shorts for a child, laid flat, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/clothes/slippers.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a pair of blue and white rubber slippers (hawai chappals), centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of blue and white rubber slippers (hawai chappals), left on the front doorstep of a South Indian house, a white kolam on the floor nearby. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/appam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two appams (lacy hoppers with a soft centre) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two appams (lacy hoppers with a soft centre) on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/boiled-peanuts.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small heap of boiled peanuts in their shells in a steel bowl, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of boiled peanuts in their shells in a steel bowl, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/chapati.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two chapatis, one folded, on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two chapatis, one folded, on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/curd-rice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of white curd rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of white curd rice on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/dosa.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one golden crispy dosa, folded, on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one golden crispy dosa, folded, on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/grape-juice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a tall clear glass filled with dark purple grape juice, no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tall clear glass filled with dark purple grape juice, no straw, no fruit beside it, on the steel counter of a small Chennai juice shop. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/idiyappam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a few white idiyappam (string hoppers) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few white idiyappam (string hoppers) on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/idli.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three soft white idlis on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three soft white idlis on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/lemon-rice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of yellow lemon rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of yellow lemon rice on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/mango-juice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a tall clear glass filled with thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange), no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tall clear glass filled with thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange), no straw, no fruit beside it, on the steel counter of a small Chennai juice shop. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/meals.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a full South Indian lunch on a banana leaf: rice in the middle with small portions of sambar, rasam, two vegetable side dishes, curd and a papad around it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a full South Indian lunch on a banana leaf: rice in the middle with small portions of sambar, rasam, two vegetable side dishes, curd and a papad around it, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/orange-juice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a tall clear glass filled with fresh orange juice of a strong, deep orange colour (clearly orange, not yellow), no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tall clear glass filled with fresh orange juice of a strong, deep orange colour (clearly orange, not yellow), no straw, no fruit beside it, on the steel counter of a small Chennai juice shop. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/pongal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/poori.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three puffed golden pooris on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three puffed golden pooris on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/ragi-mudde.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two round ragi balls (ragi mudde) on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two round ragi balls (ragi mudde) on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/roasted-corn.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one roasted corn cob with dark char marks, lying on a plain plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one roasted corn cob with dark char marks, lying on a plain plate, held up at a roadside corn seller's cart on a Chennai street, coal fire glowing below. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/sambar-rice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of sambar rice on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of sambar rice on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/sprouts.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small steel bowl of green moong sprouts, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small steel bowl of green moong sprouts, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/sundal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small steel bowl of chickpea sundal with grated coconut, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small steel bowl of chickpea sundal with grated coconut, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/upma.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of rava upma on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of rava upma on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/uthappam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one thick uthappam topped with onion and tomato on a round stainless-steel plate, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one thick uthappam topped with onion and tomato on a round stainless-steel plate, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/meals/watermelon-juice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a tall clear glass filled with fresh red watermelon juice, no straw, no fruit beside it, seen from slightly above, on a plain light-grey table. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tall clear glass filled with fresh red watermelon juice, no straw, no fruit beside it, on the steel counter of a small Chennai juice shop. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -2149,6 +2149,62 @@
    "/media/occupations/driver.webp",
    "/media/vehicles/bus.webp"
   ],
+  "date": "2026-11-28"
+ },
+ "/media/clothes/socks.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one pair of plain black children's socks laid side by side, photographed close up so the socks fill most of the frame, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/apple.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two shiny red apples, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/grapes.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one bunch of fresh green grapes, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/fruits/orange.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole ripe orange-coloured oranges, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/carrot.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few fresh orange carrots, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/onion.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few whole pink-skinned Indian onions, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/potato.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few whole brown potatoes, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/vegetables/tomato.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few ripe red tomatoes, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
   "date": "2026-11-28"
  }
 }

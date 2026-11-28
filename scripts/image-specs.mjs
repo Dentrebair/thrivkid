@@ -1,5 +1,5 @@
-// Prompts for AI-generated photos. Real-world objects with good open-licensed photos
-// come from Wikimedia Commons instead (see public/media/credits.json).
+// Prompts for AI-generated photos. The elephant and the green leaf are Wikimedia Commons
+// photos instead (see public/media/credits.json).
 //
 // tier 0 = "anchors": the one child, one bottle, one table… every later scene reuses.
 // tier 1 = scenes that pass anchors in as reference images so they stay identical.
@@ -298,4 +298,65 @@ SPECS.push(
   // police-stopping-cars.webp is the same officer: it is the reference here.
   { src: "/media/occupations/police.webp", tier: 1, aspect: "3:4", refs: ["/media/occupations/police-stopping-cars.webp"], prompt: INPLACE("the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text", "at the side of a Chennai traffic junction") },
   { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: `${LIVED} An Indian chef in a white chef's coat and cap stirring a large pot on a stove in a busy, clean South Indian restaurant kitchen. The chef is the clear subject, large and sharp; the kitchen behind (steel counters, vessels, another cook far behind) is softly out of focus. ${NO_SIGNS}` },
+);
+
+// Things in the place you would find them (replaces the grey product backdrop). The object's
+// own description (and so its colour) is unchanged; only the setting changes. Photos that
+// instruction lessons reuse as prompt pictures keep their backdrop so the demonstration
+// frames still match: see KEEP_BACKDROP.
+const ON = (what, where) =>
+  `${LIVED} Photo of ${what}, ${where}. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. ${NO_SIGNS}`;
+const MARKET_FRUIT = "on the wooden board of a fruit seller's push cart at a Chennai street market";
+const MARKET_VEG = "on a jute sack on a vegetable vendor's stall at a Chennai market";
+const DINING = "on the dining table of a South Indian home, seen from slightly above";
+const KITCHEN = "on the grey granite kitchen counter of a South Indian home";
+const BED = "laid neatly on the bed in a South Indian home bedroom";
+const HANGER = "on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom";
+const DESK = "on a child's wooden study desk at home, seen from slightly above";
+const PLACE = {
+  fruits: MARKET_FRUIT,
+  vegetables: MARKET_VEG,
+  "food/egg": KITCHEN,
+  "food/bread": KITCHEN,
+  food: DINING,
+  meals: DINING,
+  "meals/roasted-corn": "held up at a roadside corn seller's cart on a Chennai street, coal fire glowing below",
+  juice: "on the steel counter of a small Chennai juice shop",
+  "clothes/t-shirt": HANGER,
+  "clothes/shirt": HANGER,
+  "clothes/frock": HANGER,
+  "clothes/cap": "hanging on a wall hook beside the front door of a South Indian home",
+  "clothes/slippers": "left on the front doorstep of a South Indian house, a white kolam on the floor nearby",
+  clothes: BED,
+  household: DINING,
+  school: DESK,
+};
+const KEEP_BACKDROP = new Set(
+  ["household/bottle", "household/box", "household/ball", "household/plate", "household/pillow", "household/toy-box", "household/vegetable-basket", "household/fruit-basket", "household/clothes-basket", "school/book", "school/bag", "clothes/clothes", "clothes/shoes", "fruits/fruits", "vegetables/vegetables"].map((k) => `/media/${k}.webp`),
+);
+const placeFor = (src) => {
+  const key = src.replace("/media/", "").replace(".webp", "");
+  if (key.endsWith("-juice")) return PLACE.juice;
+  return PLACE[key] ?? PLACE[key.split("/")[0]];
+};
+// The object as each prompt already describes it, without its old backdrop.
+const subject = (prompt) =>
+  (prompt.match(/^Product-style photo of (.+?), centred, whole object in frame/) ?? prompt.match(/^Photo of (.+?), seen from slightly above/) ?? [])[1];
+for (const spec of SPECS) {
+  if (KEEP_BACKDROP.has(spec.src) || !/^\/media\/(fruits|vegetables|food|meals|clothes|household|school)\//.test(spec.src)) continue;
+  const what = subject(spec.prompt);
+  const where = placeFor(spec.src);
+  if (what && where) spec.prompt = ON(what, where);
+}
+
+// These were Wikimedia Commons photos on white backgrounds; now generated in place like the rest.
+SPECS.push(
+  { src: "/media/fruits/apple.webp", tier: 0, prompt: ON("two shiny red apples", MARKET_FRUIT) },
+  { src: "/media/fruits/grapes.webp", tier: 0, prompt: ON("one bunch of fresh green grapes", MARKET_FRUIT) },
+  { src: "/media/fruits/orange.webp", tier: 0, prompt: ON("two whole ripe orange-coloured oranges", MARKET_FRUIT) },
+  { src: "/media/vegetables/carrot.webp", tier: 0, prompt: ON("a few fresh orange carrots", MARKET_VEG) },
+  { src: "/media/vegetables/onion.webp", tier: 0, prompt: ON("a few whole pink-skinned Indian onions", MARKET_VEG) },
+  { src: "/media/vegetables/potato.webp", tier: 0, prompt: ON("a few whole brown potatoes", MARKET_VEG) },
+  { src: "/media/vegetables/tomato.webp", tier: 0, prompt: ON("a few ripe red tomatoes", MARKET_VEG) },
+  { src: "/media/clothes/socks.webp", tier: 0, prompt: ON("one pair of plain black children's socks laid side by side, photographed close up so the socks fill most of the frame", BED) },
 );
