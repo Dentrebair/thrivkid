@@ -182,6 +182,9 @@ export function frameSpec(frame, promptMedia) {
 // frame that could be named instead (no scooter behind the dog, no people at the shop).
 const ONLY = "It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.";
 const SOLO = (what, where) => `Photo of ${what}, whole subject in frame, ${where}. ${ONLY}`;
+// Lived-in scenes (places, workplaces, rooms in use): natural, but calm enough to read.
+const LIVED = "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded.";
+const NO_SIGNS = "No signboards, banners, posters or readable writing anywhere.";
 const PLAIN_WALL = "in front of a plain, empty, light-coloured painted wall on clean ground";
 const PORTRAIT = (anchor) => ({
   tier: 1,
@@ -204,11 +207,23 @@ SPECS.push(
   { src: "/media/food/milk.webp", tier: 0, prompt: OBJ("a stainless-steel tumbler filled to the top with white milk, as used in South Indian homes, the milk clearly visible") + " " + ONLY },
   { src: "/media/concepts/triangle-sandwich.webp", tier: 0, prompt: "One triangle-cut white-bread sandwich lying flat on a round stainless-steel plate, photographed from directly above so the triangle shape is clear, on a plain light-grey surface. " + ONLY },
 
-  // Places: the building or place alone, empty, so the child names the place.
-  { src: "/media/places/school.webp", tier: 0, prompt: SOLO("a South Indian government primary school: a single-storey building painted cream and maroon with a long verandah and pillars, no signboard or readable writing", "with an empty sandy playground in front, daytime, nobody around") },
-  { src: "/media/places/hospital.webp", tier: 0, prompt: SOLO("a hospital building: a clean three-storey white building with a red plus sign above the entrance, no readable writing", "with an empty forecourt in front, daytime, nobody around") },
-  { src: "/media/places/park.webp", tier: 0, prompt: SOLO("an empty children's park: one swing set and one slide on sandy ground with a few coconut trees behind", "daytime, nobody around") },
-  { src: "/media/places/shop.webp", tier: 0, prompt: SOLO("the front of a small South Indian provision shop (petti kadai): glass jars of sweets on the counter, packets on shelves, banana bunches hanging at the front, a plain tiled roof with NO signboard and no writing anywhere", "on an empty street, daytime, nobody around, no shopkeeper") },
+  // Places look the way they do on a normal day, with people in them doing what the place
+  // is for (students in the school yard, traffic on the hospital road). A few people, calm,
+  // never a crowd. Still no signboards or writing: generated text comes out garbled.
+  { src: "/media/places/school.webp", tier: 0, prompt: `${LIVED} A South Indian government primary school campus in the morning: a single-storey building painted cream and maroon with a long verandah and pillars, a sandy school yard with a neem tree in front. About ten primary-school children in school uniform (white shirt, navy-blue shorts or pinafore) walk with their school bags and play in the yard, and a few stand on the verandah. ${NO_SIGNS}` },
+  { src: "/media/places/hospital.webp", tier: 0, prompt: `${LIVED} A mid-size hospital on an ordinary Chennai main road, seen from across the road: a clean four-storey white building with a large red plus sign above the entrance and a white ambulance parked at the gate. In front, everyday Chennai traffic moves calmly on the road: a yellow and black auto rickshaw, two scooters and a car. A few people walk in through the gate. Roadside trees and the footpath are visible. ${NO_SIGNS}` },
+  { src: "/media/places/park.webp", tier: 0, prompt: `${LIVED} A neighbourhood children's park in Chennai in the evening: green grass, a walking path, coconut and neem trees. Children play on a swing set and a slide; two parents sit on a stone bench watching. Whole park scene in frame, with the swings and slide in the middle. ${NO_SIGNS}` },
+  { src: "/media/places/shop.webp", tier: 0, prompt: `${LIVED} A small South Indian provision shop (petti kadai) on a quiet Chennai street, daytime: glass jars of sweets on the counter, packets on the shelves and banana bunches hanging at the front, under a tiled roof. The shopkeeper, a man in a white shirt and veshti, stands behind the counter handing a packet to a woman in a cotton saree who is buying it. ${NO_SIGNS}` },
+
+  // "Where work?" — the worker inside their workplace, at work, not the building from outside.
+  { src: "/media/occupations/doctor-at-hospital.webp", tier: 1, refs: ["/media/occupations/doctor.webp"], prompt: `${LIVED} The same doctor as the reference (same face, white coat, stethoscope) at work inside a South Indian hospital ward: she stands beside a hospital bed checking an elderly patient, holding a medical file. Behind her: a row of hospital beds with white sheets and green curtains, a saline drip stand, and a nurse in a white uniform. Bright, clean ward, daylight from windows. ${NO_SIGNS}` },
+  { src: "/media/occupations/teacher-at-school.webp", tier: 1, refs: ["/media/occupations/teacher.webp", "/media/places/school.webp"], prompt: `${LIVED} The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. ${NO_SIGNS}` },
+
+  // Rooms: the room photo stays empty (it is also the destination in "Go to bedroom"); the
+  // "for sleeping / cooking / sitting" step shows the room in use. The bathroom stays empty.
+  { src: "/media/rooms/bedroom-sleeping.webp", tier: 1, refs: ["/media/rooms/bedroom.webp", CHILD], prompt: `${LIVED} The same bedroom as the first reference (same bed, blue bedsheet, window). The boy from the second reference lies asleep in the bed under a light blanket, head on the pillow, eyes closed. Soft early-morning light. Wide shot showing the whole room.` },
+  { src: "/media/rooms/kitchen-cooking.webp", tier: 1, refs: ["/media/rooms/kitchen.webp", WOMAN], prompt: `${LIVED} The same kitchen as the first reference (grey granite counter, steel sink, white cabinets). The woman from the second reference stands at a two-burner gas stove on the counter, stirring a pot of sambar with a ladle; a few steel vessels and a small spice box (anjarai petti) sit beside it. Wide shot showing the kitchen.` },
+  { src: "/media/rooms/living-room-sitting.webp", tier: 1, refs: ["/media/rooms/living-room.webp", MAN, WOMAN, CHILD], prompt: `${LIVED} The same living room as the first reference (grey fabric sofa, small coffee table, rug). The man, the woman and the boy from the other references sit together on the sofa, relaxed and talking, cups of tea on the coffee table. Wide shot showing the whole room.` },
 
   // People & Places
   { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: SOLO("an Indian police officer in a plain khaki uniform and cap, standing and facing the camera, no badges with readable text", PLAIN_WALL) },

@@ -20,12 +20,12 @@ export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- Occupations: name the profession, then "Who is <doing>?" → "<Profession> is <doing>" ---------- */
   r("doctor", "occupations", "/media/occupations/doctor.webp", "Doctor", [
     step("Who is this?", "This is doctor"),
-    step("Where work?", "Doctor works hospital", { media: img("/media/places/hospital.webp", "Hospital") }),
+    step("Where work?", "Doctor works hospital", { media: img("/media/occupations/doctor-at-hospital.webp", "Doctor working in a hospital ward") }),
     step("Who is helping people?", "Doctor is helping people", { media: img("/media/occupations/doctor-helping.webp", "Doctor checking a child") }),
   ]),
   r("teacher", "occupations", "/media/occupations/teacher.webp", "Teacher", [
     step("Who is this?", "This is teacher"),
-    step("Where work?", "Teacher works school", { media: img("/media/places/school.webp", "School") }),
+    step("Where work?", "Teacher works school", { media: img("/media/occupations/teacher-at-school.webp", "Teacher with children at school") }),
     step("Who is teaching children?", "Teacher is teaching children", { media: img("/media/occupations/teacher-teaching.webp", "Teacher teaching children in a classroom") }),
   ]),
   r("police", "occupations", "/media/occupations/police.webp", "Police", [
@@ -41,14 +41,14 @@ export const peoplePlacesItems: RecognitionItem[] = [
     step("Who is cooking food?", "Chef is cooking food"),
   ]),
 
-  /* ---------- Places ---------- */
+  /* ---------- Places: lived-in scenes; "Who works?" shows the worker inside ---------- */
   r("hospital", "places", "/media/places/hospital.webp", "Hospital", [
     step("What is this?", "This is hospital"),
-    step("Who works?", "Doctor works hospital"),
+    step("Who works?", "Doctor works hospital", { media: img("/media/occupations/doctor-at-hospital.webp", "Doctor working in a hospital ward") }),
   ]),
   r("school-place", "places", "/media/places/school.webp", "School", [
     step("What is this?", "This is school"),
-    step("Who works?", "Teacher works school"),
+    step("Who works?", "Teacher works school", { media: img("/media/occupations/teacher-at-school.webp", "Teacher with children at school") }),
   ]),
   r("park", "places", "/media/places/park.webp", "Park", [
     step("What is this?", "This is park"),
@@ -62,11 +62,11 @@ export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- Rooms ---------- */
   r("room-bedroom", "rooms", "/media/rooms/bedroom.webp", "Bedroom", [
     step("What is this?", "This is bedroom"),
-    step("What use?", "Bedroom for sleeping"),
+    step("What use?", "Bedroom for sleeping", { media: img("/media/rooms/bedroom-sleeping.webp", "Boy sleeping in the bedroom") }),
   ]),
   r("room-kitchen", "rooms", "/media/rooms/kitchen.webp", "Kitchen", [
     step("What is this?", "This is kitchen"),
-    step("What use?", "Kitchen for cooking"),
+    step("What use?", "Kitchen for cooking", { media: img("/media/rooms/kitchen-cooking.webp", "Woman cooking in the kitchen") }),
   ]),
   r("room-bathroom", "rooms", "/media/rooms/bathroom.webp", "Bathroom", [
     step("What is this?", "This is bathroom"),
@@ -74,7 +74,7 @@ export const peoplePlacesItems: RecognitionItem[] = [
   ]),
   r("room-living", "rooms", "/media/rooms/living-room.webp", "Living room", [
     step("What is this?", "This is living room"),
-    step("What use?", "Living room for sitting"),
+    step("What use?", "Living room for sitting", { media: img("/media/rooms/living-room-sitting.webp", "Family sitting in the living room") }),
   ]),
 ];
 

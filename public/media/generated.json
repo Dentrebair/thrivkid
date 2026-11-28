@@ -1668,28 +1668,28 @@
  "/media/places/hospital.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a hospital building: a clean three-storey white building with a red plus sign above the entrance, no readable writing, whole subject in frame, with an empty forecourt in front, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A mid-size hospital on an ordinary Chennai main road, seen from across the road: a clean four-storey white building with a large red plus sign above the entrance and a white ambulance parked at the gate. In front, everyday Chennai traffic moves calmly on the road: a yellow and black auto rickshaw, two scooters and a car. A few people walk in through the gate. Roadside trees and the footpath are visible. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/places/park.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of an empty children's park: one swing set and one slide on sandy ground with a few coconut trees behind, whole subject in frame, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A neighbourhood children's park in Chennai in the evening: green grass, a walking path, coconut and neem trees. Children play on a swing set and a slide; two parents sit on a stone bench watching. Whole park scene in frame, with the swings and slide in the middle. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/places/school.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a South Indian government primary school: a single-storey building painted cream and maroon with a long verandah and pillars, no signboard or readable writing, whole subject in frame, with an empty sandy playground in front, daytime, nobody around. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A South Indian government primary school campus in the morning: a single-storey building painted cream and maroon with a long verandah and pillars, a sandy school yard with a neem tree in front. About ten primary-school children in school uniform (white shirt, navy-blue shorts or pinafore) walk with their school bags and play in the yard, and a few stand on the verandah. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
  "/media/places/shop.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the front of a small South Indian provision shop (petti kadai): glass jars of sweets on the counter, packets on shelves, banana bunches hanging at the front, a plain tiled roof with NO signboard and no writing anywhere, whole subject in frame, on an empty street, daytime, nobody around, no shopkeeper. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A small South Indian provision shop (petti kadai) on a quiet Chennai street, daytime: glass jars of sweets on the counter, packets on the shelves and banana bunches hanging at the front, under a tiled roof. The shopkeeper, a man in a white shirt and veshti, stands behind the counter handing a packet to a woman in a cotton saree who is buying it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-28"
  },
@@ -2086,6 +2086,57 @@
   "model": "gemini-3.1-flash-image",
   "prompt": "Photo of a blue container truck with a closed blue box body, side-front view, no writing or logos, whole subject in frame, parked on an empty road in front of a plain compound wall. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
+  "date": "2026-11-28"
+ },
+ "/media/occupations/doctor-at-hospital.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same doctor as the reference (same face, white coat, stethoscope) at work inside a South Indian hospital ward: she stands beside a hospital bed checking an elderly patient, holding a medical file. Behind her: a row of hospital beds with white sheets and green curtains, a saline drip stand, and a nurse in a white uniform. Bright, clean ward, daylight from windows. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/doctor.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/occupations/teacher-at-school.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/teacher.webp",
+   "/media/places/school.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/rooms/bedroom-sleeping.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same bedroom as the first reference (same bed, blue bedsheet, window). The boy from the second reference lies asleep in the bed under a light blanket, head on the pillow, eyes closed. Soft early-morning light. Wide shot showing the whole room.",
+  "refs": [
+   "/media/rooms/bedroom.webp",
+   "/media/people/boy.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/rooms/kitchen-cooking.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same kitchen as the first reference (grey granite counter, steel sink, white cabinets). The woman from the second reference stands at a two-burner gas stove on the counter, stirring a pot of sambar with a ladle; a few steel vessels and a small spice box (anjarai petti) sit beside it. Wide shot showing the kitchen.",
+  "refs": [
+   "/media/rooms/kitchen.webp",
+   "/media/people/woman.webp"
+  ],
+  "date": "2026-11-28"
+ },
+ "/media/rooms/living-room-sitting.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same living room as the first reference (grey fabric sofa, small coffee table, rug). The man, the woman and the boy from the other references sit together on the sofa, relaxed and talking, cups of tea on the coffee table. Wide shot showing the whole room.",
+  "refs": [
+   "/media/rooms/living-room.webp",
+   "/media/people/man.webp",
+   "/media/people/woman.webp",
+   "/media/people/boy.webp"
+  ],
   "date": "2026-11-28"
  }
 }
