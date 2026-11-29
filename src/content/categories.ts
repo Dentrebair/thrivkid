@@ -34,11 +34,7 @@ export const categories: Category[] = [
   // Positions: where things are, putting them there, and following instructions
   { id: "positions", title: "Where is it?", modeId: "positions" },
   { id: "put-it", title: "Put it", modeId: "positions" },
-  { id: "keep", title: "Keep at Home", modeId: "positions", group: "Do this" },
   { id: "sorting", title: "Sorting", modeId: "positions", group: "Do this" },
-  { id: "bring", title: "Bring", modeId: "positions", group: "Do this" },
-  { id: "give", title: "Give", modeId: "positions", group: "Do this" },
-  { id: "take", title: "Take", modeId: "positions", group: "Do this" },
   { id: "go", title: "Go & Come", modeId: "positions", group: "Do this" },
   { id: "multi-step", title: "Two Steps", modeId: "positions", group: "Do this" },
 

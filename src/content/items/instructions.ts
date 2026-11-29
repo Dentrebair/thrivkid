@@ -61,54 +61,6 @@ export const putItItems: InstructionItem[] = [
   ]),
 ];
 
-/* ---------- Do This: keep things at home ---------- */
-
-export const keepItems: InstructionItem[] = [
-  instr("keep-bottle-bedroom", "keep", "Keep bottle in bedroom", [M.bottle, M.bedroom], `${I}/bedroom/bottle-bedroom`, [
-    ["Take bottle", "Child picking up bottle"],
-    ["Go to bedroom", "Child walking into bedroom with bottle"],
-    ["Keep bottle on table", "Child keeping bottle on bedside table"],
-  ]),
-  instr("keep-bottle-kitchen", "keep", "Keep bottle in kitchen", [M.bottle, M.kitchen], `${I}/kitchen/bottle-kitchen`, [
-    ["Take bottle", "Child picking up bottle"],
-    ["Go to kitchen", "Child walking into kitchen with bottle"],
-    ["Keep bottle on counter", "Child keeping bottle on kitchen counter"],
-  ]),
-  instr("keep-book-in-bag", "keep", "Keep book in bag", [M.book, M.bag], `${I}/school-bag/book-in-bag`, [
-    ["Take book", "Child holding book, school bag open"],
-    ["Keep book in bag", "Child putting book inside school bag"],
-  ]),
-  instr("keep-toys-in-toy-box", "keep", "Keep toys in toy box", [M.toys, M.toyBox], `${I}/toy-box/toys-in-toy-box`, [
-    ["Take toys", "Child picking up toys from floor"],
-    ["Keep toys in toy box", "Child putting toys inside toy box"],
-  ]),
-  instr("keep-clothes-in-cupboard", "keep", "Keep clothes in cupboard", [M.clothes, M.cupboard], `${I}/cupboard/clothes-in-cupboard`, [
-    ["Take clothes", "Child holding folded clothes, standing at cupboard"],
-    ["Open cupboard", "Child opening cupboard door"],
-    ["Keep clothes in cupboard", "Child keeping clothes inside cupboard"],
-  ]),
-  instr("keep-plate-in-kitchen", "keep", "Keep plate in kitchen", [M.plate, M.kitchen], `${I}/kitchen/plate-kitchen`, [
-    ["Take plate", "Child holding plate with both hands"],
-    ["Keep plate on counter", "Child keeping plate on kitchen counter"],
-  ]),
-  instr("keep-pillow-on-bed", "keep", "Keep pillow on bed", [M.pillow, M.bed], `${I}/bed/pillow-on-bed`, [
-    ["Take pillow", "Child holding pillow, standing near bed"],
-    ["Keep pillow on bed", "Child keeping pillow on bed"],
-  ]),
-  instr("keep-book-on-table", "keep", "Keep book on table", [M.book, M.table], `${I}/table/book-on-table`, [
-    ["Take book", "Child holding book, standing near table"],
-    ["Keep book on table", "Child keeping book on table"],
-  ]),
-  instr("keep-shoes-near-door", "keep", "Keep shoes near door", [M.shoes, M.door], `${I}/door/shoes-near-door`, [
-    ["Take shoes", "Child holding pair of shoes"],
-    ["Keep shoes near door", "Child keeping shoes on floor near door"],
-  ]),
-  instr("keep-bottle-in-fridge", "keep", "Keep bottle in fridge", [M.bottle, M.fridge], `${I}/fridge/bottle-in-fridge`, [
-    ["Open fridge", "Child holding bottle, fridge door open"],
-    ["Keep bottle in fridge", "Child putting bottle inside fridge"],
-  ]),
-];
-
 /* ---------- Do This: sorting ---------- */
 
 export const sortingItems: InstructionItem[] = [
@@ -128,40 +80,15 @@ export const sortingItems: InstructionItem[] = [
     ["Take books", "Child holding books, standing at bookshelf"],
     ["Keep books on shelf", "Child keeping books on bookshelf"],
   ]),
-  // Same action as "Keep toys in toy box": reuses those photos.
   instr("sort-toys", "sorting", "Keep toys in toy box", [M.toys, M.toyBox], `${I}/toy-box/toys-in-toy-box`, [
     ["Take toys", "Child picking up toys from floor"],
     ["Keep toys in toy box", "Child putting toys inside toy box"],
   ]),
 ];
 
-/* ---------- Do This: bring / give / take / go ---------- */
+/* ---------- Do This: go & come, and putting things away in the right room ---------- */
 
-export const actionCommandItems: InstructionItem[] = [
-  instr("bring-bottle", "bring", "Bring bottle", [M.bottle], `${I}/bring/bring-bottle`, [
-    ["Take bottle", "Child picking up bottle"],
-    ["Give bottle to man", "Child giving bottle to man"],
-  ]),
-  instr("bring-book", "bring", "Bring book", [M.book], `${I}/bring/bring-book`, [
-    ["Take book", "Child picking up book"],
-    ["Give book to man", "Child giving book to man"],
-  ]),
-
-  instr("give-ball-man", "give", "Give ball to man", [M.ball, M.man], `${I}/give/ball-to-man`, [
-    ["Go to man", "Child holding ball, walking to man"],
-    ["Give ball to man", "Child giving ball to man"],
-  ]),
-  instr("give-bottle-woman", "give", "Give bottle to woman", [M.bottle, M.woman], `${I}/give/bottle-to-woman`, [
-    ["Go to woman", "Child walking mid-stride across the room toward woman, holding bottle against his chest; woman stands far away on the other side of the room, big empty gap between them, not touching"],
-    ["Give bottle to woman", "Child giving bottle to woman"],
-  ]),
-
-  instr("take-plate-kitchen", "take", "Take plate to kitchen", [M.plate, M.kitchen], `${I}/kitchen/take-plate-kitchen`, [
-    ["Take plate", "Child holding plate with both hands"],
-    ["Go to kitchen", "Child walking into kitchen with plate"],
-    ["Keep plate on counter", "Child keeping plate on kitchen counter"],
-  ]),
-
+export const goItems: InstructionItem[] = [
   instr("go-bedroom", "go", "Go to bedroom", [M.bedroom], `${I}/go/go-bedroom`, [
     ["Go to bedroom", "Child walking to bedroom door"],
     ["Stand in bedroom", "Child standing inside bedroom with empty hands"],
@@ -185,6 +112,61 @@ export const actionCommandItems: InstructionItem[] = [
   instr("walk-with-woman", "go", "Walk with woman", [M.woman], `${I}/go/walk-with-woman`, [
     ["Hold woman hand", "Child holding woman's hand"],
     ["Walk with woman", "Child and woman walking side by side across an open room, holding hands, both clearly mid-stride, seen from the side, no furniture in front of them"],
+  ]),
+
+  // Kitchen
+  instr("keep-plate-in-kitchen", "go", "Keep plate in kitchen", [M.plate, M.kitchen], `${I}/kitchen/plate-kitchen`, [
+    ["Take plate", "Child holding plate with both hands"],
+    ["Keep plate on counter", "Child keeping plate on kitchen counter"],
+  ]),
+  instr("keep-cup-in-kitchen", "go", "Keep cup in kitchen", [M.cup, M.kitchen], `${I}/kitchen/cup-kitchen`, [
+    ["Take cup", "Child holding the white cup with both hands"],
+    ["Go to kitchen", "Child walking into kitchen holding the cup"],
+    ["Keep cup on counter", "Child keeping the cup on kitchen counter"],
+  ]),
+  instr("keep-spoon-in-stand", "go", "Keep spoon in spoon stand", [M.spoon, M.spoonStand], `${I}/kitchen/spoon-in-stand`, [
+    ["Take spoon", "Child holding the steel spoon, standing at the kitchen counter beside the empty spoon stand"],
+    ["Keep spoon in stand", "Child putting the spoon into the steel spoon stand on the kitchen counter"],
+  ]),
+  instr("keep-box-on-shelf", "go", "Keep box on shelf", [M.steelBox, M.kitchenShelf], `${I}/kitchen/box-on-shelf`, [
+    ["Take box", "Child holding the steel box with both hands in the kitchen"],
+    ["Keep box on shelf", "Child keeping the steel box on the low kitchen shelf, within his reach"],
+  ]),
+  instr("keep-bottle-in-fridge", "go", "Keep bottle in fridge", [M.bottle, M.fridge], `${I}/fridge/bottle-in-fridge`, [
+    ["Open fridge", "Child holding bottle, fridge door open"],
+    ["Keep bottle in fridge", "Child putting bottle inside fridge"],
+  ]),
+  instr("keep-milk-in-fridge", "go", "Keep milk in fridge", [M.milk, M.fridge], `${I}/fridge/milk-in-fridge`, [
+    ["Open fridge", "Child holding the milk packet, fridge door open"],
+    ["Keep milk in fridge", "Child putting the milk packet inside fridge"],
+  ]),
+
+  // Bedroom
+  instr("keep-pillow-on-bed", "go", "Keep pillow on bed", [M.pillow, M.bed], `${I}/bed/pillow-on-bed`, [
+    ["Take pillow", "Child holding pillow, standing near bed"],
+    ["Keep pillow on bed", "Child keeping pillow on bed"],
+  ]),
+  instr("keep-clothes-in-cupboard", "go", "Keep clothes in cupboard", [M.clothes, M.cupboard], `${I}/cupboard/clothes-in-cupboard`, [
+    ["Take clothes", "Child holding folded clothes, standing at cupboard"],
+    ["Open cupboard", "Child opening cupboard door"],
+    ["Keep clothes in cupboard", "Child keeping clothes inside cupboard"],
+  ]),
+
+  // Bathroom
+  instr("keep-towel-in-bathroom", "go", "Keep towel in bathroom", [M.towel, M.bathroom], `${I}/bathroom/towel-bathroom`, [
+    ["Take towel", "Child holding the folded towel"],
+    ["Go to bathroom", "Child walking into the bathroom holding the towel"],
+    ["Hang towel", "Child hanging the towel on the towel rod on the bathroom wall"],
+  ]),
+  instr("keep-soap-in-soap-box", "go", "Keep soap in soap box", [M.soap, M.soapBox], `${I}/bathroom/soap-in-soap-box`, [
+    ["Take soap", "Child holding the soap bar at the bathroom washbasin, the empty soap box beside the basin"],
+    ["Keep soap in soap box", "Child putting the soap into the soap box beside the washbasin"],
+  ]),
+
+  // Front door
+  instr("keep-shoes-near-door", "go", "Keep shoes near door", [M.shoes, M.door], `${I}/door/shoes-near-door`, [
+    ["Take shoes", "Child holding pair of shoes"],
+    ["Keep shoes near door", "Child keeping shoes on floor near door"],
   ]),
 ];
 

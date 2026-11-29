@@ -214,13 +214,6 @@
   "refs": [],
   "date": "2026-11-28"
  },
- "/media/occupations/doctor-helping.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "An Indian woman doctor in a white coat gently listening to a 6-year-old boy's chest with a stethoscope in a bright clinic room; the boy sits on the examination bed.",
-  "refs": [],
-  "date": "2026-11-27"
- },
  "/media/occupations/doctor.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -596,39 +589,6 @@
   ],
   "date": "2026-11-27"
  },
- "/media/instructions/bedroom/bottle-bedroom-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/bedroom.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bedroom/bottle-bedroom-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child walking into bedroom with bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/bedroom.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bedroom/bottle-bedroom-3.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child keeping bottle on bedside table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/bedroom.webp"
-  ],
-  "date": "2026-11-27"
- },
  "/media/instructions/bookshelf/books-on-bookshelf-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -736,48 +696,6 @@
    "/media/people/boy.webp",
    "/media/household/bottle.webp",
    "/media/household/box.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bring/bring-book-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child picking up book. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bring/bring-book-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child giving book to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp",
-   "/media/people/man.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bring/bring-bottle-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/bring/bring-bottle-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child giving bottle to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/people/man.webp"
   ],
   "date": "2026-11-27"
  },
@@ -944,28 +862,6 @@
   ],
   "date": "2026-11-27"
  },
- "/media/instructions/give/ball-to-man-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child holding ball, walking to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/ball.webp",
-   "/media/people/man.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/give/ball-to-man-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child giving ball to father. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/ball.webp",
-   "/media/people/man.webp"
-  ],
-  "date": "2026-11-27"
- },
  "/media/instructions/go/come-to-man-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -1026,39 +922,6 @@
   ],
   "date": "2026-11-27"
  },
- "/media/instructions/kitchen/bottle-kitchen-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child picking up bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/kitchen/bottle-kitchen-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child walking into kitchen with bottle. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/kitchen/bottle-kitchen-3.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child keeping bottle on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
  "/media/instructions/kitchen/plate-kitchen-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -1071,39 +934,6 @@
   "date": "2026-11-27"
  },
  "/media/instructions/kitchen/plate-kitchen-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child keeping plate on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/plate.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/kitchen/take-plate-kitchen-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child holding plate with both hands. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/plate.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/kitchen/take-plate-kitchen-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child walking into kitchen with plate. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/plate.webp",
-   "/media/rooms/kitchen.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/kitchen/take-plate-kitchen-3.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
   "prompt": "Child keeping plate on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
@@ -1246,50 +1076,6 @@
   ],
   "date": "2026-11-27"
  },
- "/media/instructions/school-bag/book-in-bag-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child holding book, school bag open. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp",
-   "/media/school/bag.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/school-bag/book-in-bag-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child putting book inside school bag. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp",
-   "/media/school/bag.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/table/book-on-table-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child holding book, standing near table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp",
-   "/media/furniture/table.webp"
-  ],
-  "date": "2026-11-27"
- },
- "/media/instructions/table/book-on-table-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child keeping book on table. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/school/book.webp",
-   "/media/furniture/table.webp"
-  ],
-  "date": "2026-11-27"
- },
  "/media/instructions/table/bottle-left-of-table-1.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
@@ -1412,114 +1198,114 @@
  "/media/fruits/coconut.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole brown dry coconut with its hairy husk, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole brown dry coconut with its hairy husk lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/guava.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green guavas, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole fresh green guava lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/lemon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole yellow lemons, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole yellow lemon, photographed close up so it fills much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/papaya.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe yellow papaya, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole ripe yellow papaya lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/pineapple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe golden-yellow pineapple with its green crown, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole ripe golden-yellow pineapple with its green crown lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/pomegranate.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole red pomegranate, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole red pomegranate lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/strawberry.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three fresh red strawberries with green tops, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one fresh red strawberry with its green top, photographed close up so it fills much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/watermelon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole round green striped watermelon, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole round green striped watermelon lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/beans.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of fresh green beans, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of three fresh green beans side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/capsicum.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh green capsicum (bell pepper), on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole fresh green capsicum (bell pepper) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/cauliflower.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh white cauliflower head with a few green leaves around it, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole fresh white cauliflower head with a few green leaves around it lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/corn.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one fresh yellow corn cob with the husk peeled back, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one fresh yellow corn cob with the husk peeled back lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/cucumber.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green cucumbers, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole fresh green cucumber lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/ladies-finger.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of fresh green ladies finger (okra) pods, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of three fresh green ladies finger (okra) pods side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/pumpkin.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/radish.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole long white radishes (mooli) with short green tops, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one long white radish (mooli) with short green tops lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/actions/woman-cooking.webp": {
   "provider": "gemini",
@@ -1527,15 +1313,6 @@
   "prompt": "The same woman as the reference stirring a pot on a gas stove in a simple South Indian kitchen, whole upper body visible.",
   "refs": [
    "/media/people/woman.webp"
-  ],
-  "date": "2026-11-28"
- },
- "/media/occupations/police-stopping-cars.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime.",
-  "refs": [
-   "/media/occupations/police.webp"
   ],
   "date": "2026-11-28"
  },
@@ -1547,28 +1324,6 @@
    "/media/occupations/teacher.webp"
   ],
   "date": "2026-11-27"
- },
- "/media/instructions/give/bottle-to-woman-1.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child walking mid-stride across the room toward woman, holding bottle against his chest; woman stands far away on the other side of the room, big empty gap between them, not touching. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/people/woman.webp"
-  ],
-  "date": "2026-11-28"
- },
- "/media/instructions/give/bottle-to-woman-2.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "Child giving bottle to woman. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
-  "refs": [
-   "/media/people/boy.webp",
-   "/media/household/bottle.webp",
-   "/media/people/woman.webp"
-  ],
-  "date": "2026-11-28"
  },
  "/media/instructions/go/walk-with-woman-1.webp": {
   "provider": "gemini",
@@ -1635,9 +1390,9 @@
  "/media/fruits/banana.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one ripe yellow banana of the kind sold in South India lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/fruits.webp": {
   "provider": "gemini",
@@ -1649,23 +1404,23 @@
  "/media/fruits/mango.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe yellow Banganapalli mango, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole ripe yellow Banganapalli mango lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/household/cup.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain white ceramic tea cup with a handle, no saucer, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Product-style photo of a plain white ceramic tea cup with a handle, no saucer, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/household/spoon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain stainless-steel table spoon, as used in South Indian homes, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Product-style photo of one plain stainless-steel table spoon, as used in South Indian homes, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/places/hospital.webp": {
   "provider": "gemini",
@@ -1698,23 +1453,23 @@
  "/media/school/eraser.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain white rectangular school eraser of the kind Indian children use, no writing, on a child's wooden study desk at home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain white rectangular school eraser of the kind Indian children use, no writing, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/school/pencil.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing, on a child's wooden study desk at home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one sharpened school pencil painted with red and black stripes along its length, the kind Indian children use, no writing, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/brinjal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three small round purple brinjals with green stalks, the kind sold in South Indian markets, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one small round purple brinjal with its green stalk, the kind sold in South India lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/vegetables.webp": {
   "provider": "gemini",
@@ -1740,9 +1495,9 @@
  "/media/vehicles/cycle.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket, outside a small roadside tea shop on a Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black roadster bicycle, the classic Indian kind with a rear carrier, no basket, parked on its stand at the edge of the road, side view, its front wheel close to a compound wall, outside a small roadside tea shop on a Chennai street, parked the way people leave their cycle while they drink tea. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vehicles/train.webp": {
   "provider": "gemini",
@@ -1777,9 +1532,9 @@
  "/media/vegetables/cabbage.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh green cabbage head, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole fresh green cabbage head lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vehicles/auto-rickshaw.webp": {
   "provider": "gemini",
@@ -2044,9 +1799,9 @@
  "/media/vehicles/bus.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it, front-side view, driving along a tree-lined Chennai main road in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it, front-side view, in service: a driver in a khaki uniform sits at the wheel, clearly visible through the windscreen, and the bus is about half full, with seated and a few standing passengers clearly visible through the side windows, driving in its lane along a tree-lined Chennai main road in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vehicles/lorry.webp": {
   "provider": "gemini",
@@ -2072,9 +1827,9 @@
  "/media/vehicles/taxi.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), side-front view, a driver sitting at the wheel, waiting at the roadside of a Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), front-side view, a driver at the wheel, driving straight in its lane with all four wheels on the road, parallel to the lane markings, on an ordinary Chennai road in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vehicles/tricycle.webp": {
   "provider": "gemini",
@@ -2088,25 +1843,6 @@
   "model": "gemini-3.1-flash-image",
   "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a blue container truck with a closed blue box body, side-front view, driving on a wide highway at the edge of Chennai. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
- },
- "/media/occupations/doctor-at-hospital.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same doctor as the reference (same face, white coat, stethoscope) at work inside a South Indian hospital ward: she stands beside a hospital bed checking an elderly patient, holding a medical file. Behind her: a row of hospital beds with white sheets and green curtains, a saline drip stand, and a nurse in a white uniform. Bright, clean ward, daylight from windows. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/doctor.webp"
-  ],
-  "date": "2026-11-28"
- },
- "/media/occupations/teacher-at-school.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/teacher.webp",
-   "/media/places/school.webp"
-  ],
   "date": "2026-11-28"
  },
  "/media/rooms/bedroom-sleeping.webp": {
@@ -2144,12 +1880,12 @@
  "/media/occupations/driver-driving-bus.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same red-orange city bus as the second reference driving along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel, in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same red-orange city bus as the second reference driving in its lane along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel, and passengers visible through the side windows, in the daytime. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/driver.webp",
    "/media/vehicles/bus.webp"
   ],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/clothes/socks.webp": {
   "provider": "gemini",
@@ -2161,50 +1897,590 @@
  "/media/fruits/apple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two shiny red apples, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one shiny red apple lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/grapes.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one bunch of fresh green grapes, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one bunch of fresh green grapes lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/fruits/orange.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole ripe orange-coloured oranges, on the wooden board of a fruit seller's push cart at a Chennai street market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole ripe orange-coloured orange lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/carrot.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few fresh orange carrots, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one fresh orange carrot lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/onion.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few whole pink-skinned Indian onions, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole pink-skinned Indian onion lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/potato.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few whole brown potatoes, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one whole brown potato lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-11-29"
  },
  "/media/vegetables/tomato.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few ripe red tomatoes, on a jute sack on a vegetable vendor's stall at a Chennai market. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "Photo of one ripe red tomato lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/milk-packet.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one plain white plastic pouch of milk, about 500 ml, sealed, with no printing, logo or writing on it, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/soap-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an empty plain white plastic soap box (open soap dish), centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/soap.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one bar of plain green bathing soap, no wrapper, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/spoon-stand.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of an empty round stainless-steel cutlery stand (spoon stand) with holes in the top, as used in South Indian kitchens, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/steel-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of one round stainless-steel kitchen storage box (dabba) with its lid on, about 12 cm tall, no writing, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/towel.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Product-style photo of a neatly folded plain blue cotton bath towel, centred, whole object in frame, on a plain light-grey background with a soft shadow. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/barber.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian barber, a man in a plain shirt holding a comb and scissors, standing and facing the camera with a gentle smile, in his small neighbourhood salon. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/nurse.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of an Indian woman nurse in a plain white nurse's uniform with a white cap, standing and facing the camera with a gentle smile, in a bright hospital corridor. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/postman.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of an Indian postman in a khaki uniform carrying a brown shoulder bag of letters, standing and facing the camera with a gentle smile, on a quiet Chennai street. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/shopkeeper.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian shopkeeper, a man in his forties in a white shirt and veshti, standing and facing the camera with a gentle smile, behind the counter of his small provision shop. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/tailor.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian tailor, a man in his fifties with a measuring tape around his neck, standing and facing the camera with a gentle smile, in his small tailor shop. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/vegetable-seller.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian woman vegetable seller in a simple cotton saree, standing and facing the camera with a gentle smile, at a Chennai vegetable market. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/watchman.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of an Indian apartment watchman (security guard) in a plain navy-blue uniform and cap, standing and facing the camera with a gentle smile, at the gate of a Chennai apartment building that has no name, sign or lettering anywhere on it. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/blackboard.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a clean black chalkboard (blackboard) on the front wall of a South Indian primary-school classroom, the board completely blank with nothing written on it. The board is the clear main subject, large and centred, whole board in frame; the teacher's table in front and the wall around are softly out of focus. No children. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/crayons.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of an open box of wax crayons in bright colours, crayons lying in a neat row, no writing on the box, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/lunch-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one round stainless-steel lunch box (tiffin box) with its lid clipped on, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/notebook.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one closed school notebook with a plain brown paper cover, no label or writing, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/pen.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one blue ballpoint pen with its cap on, no writing on it, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/pencil-box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a closed plain blue metal pencil box (geometry box) for a child, no pictures or writing, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/scale.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one plain transparent 15 cm plastic ruler (scale) with only small measuring lines, no numbers or words, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/sharpener.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one small plain blue plastic pencil sharpener, no writing, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/at-home/bottle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same blue steel water bottle with the white screw cap as the reference, standing upright, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere. No people or hands anywhere in the picture, no papers on the table.",
+  "refs": [
+   "/media/household/bottle.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/household/at-home/cup.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same white tea cup as the reference, standing on the kitchen counter next to the stove, in the kitchen of a South Indian home: grey granite counter, steel sink and white cabinets, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/cup.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/household/at-home/pillow.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same white pillow as the first reference lying at the head of the same bed as the second reference (plain blue bedsheet), in a South Indian home bedroom, seen from the side of the bed. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/pillow.webp",
+   "/media/furniture/bed.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/household/at-home/plate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same round white plate as the reference, standing upright in an otherwise empty stainless-steel dish rack beside the kitchen sink, in the kitchen of a South Indian home: grey granite counter, steel sink and white cabinets, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/plate.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/household/at-home/spoon.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few steel spoons like the first reference standing handle-down in the steel spoon stand from the second reference, on the kitchen counter, in the kitchen of a South Indian home: grey granite counter, steel sink and white cabinets, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/spoon.webp",
+   "/media/household/spoon-stand.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/household/kitchen-shelf.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "The same kitchen as the reference. Close view of a low open stainless-steel wall shelf in that kitchen, at a child's reach, holding a few round steel storage boxes in a row with one empty space at the end. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/barber-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same barber as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing beside the barber's chair in his small Chennai salon, a big mirror on the wall behind. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/barber.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/barber-cutting-hair.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same barber as the reference (same face, hair and clothes) cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in the barber's chair, a cape around him, mirror in front. The barber is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/barber.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/doctor-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same doctor as the first reference (same face, white coat, stethoscope) standing at the entrance gate of the hospital in the second reference, facing the camera, whole body visible. The white hospital building with the red plus sign is clearly behind her; a few people walk in through the gate. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/doctor.webp",
+   "/media/places/hospital.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/doctor-giving-medicine.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same doctor as the reference (same face, hair and clothes) handing a small strip of tablets to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it. The doctor is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/doctor.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/nurse-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same nurse as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing at the entrance gate of the hospital in the second reference, the white hospital building with the red plus sign clearly behind her. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/nurse.webp",
+   "/media/places/hospital.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/nurse-checking-temperature.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same nurse as the reference (same face, hair and clothes) checking the temperature of a 6-year-old boy with a forehead thermometer as he sits calmly on a hospital bed. The nurse is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/nurse.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/police-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same police officer as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing at the entrance steps of a Tamil Nadu police station: a plain two-storey cream building with a red-tiled porch, a police jeep parked in front. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/police.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/postman-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same postman as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing in front of a small Indian post office: a plain single-storey building with a red cylindrical Indian post box at the door. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/postman.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/postman-giving-letter.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same postman as the reference (same face, hair and clothes) handing a letter to a woman standing at the gate of her house on a quiet Chennai street. The postman is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/postman.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/shopkeeper-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same shopkeeper as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing behind the counter of his small Chennai provision shop: glass jars of sweets on the counter, packets on the shelves behind, banana bunches hanging at the front. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/shopkeeper.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/shopkeeper-selling.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same shopkeeper as the reference (same face, hair and clothes) handing a small packet across his shop counter to a woman in a cotton saree who is buying it. The shopkeeper is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/shopkeeper.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/tailor-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same tailor as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing in his small Chennai tailor shop, a sewing machine on the table and stitched shirts hanging on a rod behind. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/tailor.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/tailor-stitching-clothes.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same tailor as the reference (same face, hair and clothes) sitting at his sewing machine, stitching a piece of cloth, both hands guiding the cloth under the needle. The tailor is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/tailor.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/vegetable-seller-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same vegetable seller as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing at her vegetable stall at a Chennai market, neat heaps of tomatoes, onions, brinjals and greens on the stall in front of her. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/vegetable-seller.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/vegetable-seller-selling-vegetables.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same vegetable seller as the reference (same face, hair and clothes) weighing tomatoes on a hanging hand scale at her vegetable stall for a woman customer. The vegetable seller is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/vegetable-seller.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/watchman-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same watchman as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing beside the closed iron gate of a Chennai apartment building, the apartment block behind, with no name, sign or lettering anywhere on the building, gate or walls. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/watchman.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/watchman-opening-gate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same watchman as the reference (same face, hair and clothes) pushing open the iron gate of the apartment building with both hands. The watchman is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/watchman.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/school/at-school/bag.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same red school backpack as the reference, zipped closed, sitting on the wooden bench of a classroom desk, in a South Indian primary-school classroom, other desks softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/school/bag.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/school/at-school/book.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same orange picture book as the reference, lying closed, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/school/book.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/bathroom/soap-in-soap-box-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the soap bar at the bathroom washbasin, the empty soap box beside the basin. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/soap.webp",
+   "/media/household/soap-box.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/bathroom/soap-in-soap-box-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting the soap into the soap box beside the washbasin. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/soap.webp",
+   "/media/household/soap-box.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/bathroom/towel-bathroom-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the folded towel. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/towel.webp",
+   "/media/rooms/bathroom.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/bathroom/towel-bathroom-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking into the bathroom holding the towel. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/towel.webp",
+   "/media/rooms/bathroom.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/bathroom/towel-bathroom-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child hanging the towel on the towel rod on the bathroom wall. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/towel.webp",
+   "/media/rooms/bathroom.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/fridge/milk-in-fridge-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the milk packet, fridge door open. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/milk-packet.webp",
+   "/media/household/fridge.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/fridge/milk-in-fridge-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting the milk packet inside fridge. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/milk-packet.webp",
+   "/media/household/fridge.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/box-on-shelf-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the steel box with both hands in the kitchen. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/steel-box.webp",
+   "/media/household/kitchen-shelf.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/box-on-shelf-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping the steel box on the low kitchen shelf, within his reach. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/steel-box.webp",
+   "/media/household/kitchen-shelf.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/cup-kitchen-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the white cup with both hands. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/cup.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/cup-kitchen-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child walking into kitchen holding the cup. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/cup.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/cup-kitchen-3.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child keeping the cup on kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/cup.webp",
+   "/media/rooms/kitchen.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/spoon-in-stand-1.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child holding the steel spoon, standing at the kitchen counter beside the empty spoon stand. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/spoon.webp",
+   "/media/household/spoon-stand.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/instructions/kitchen/spoon-in-stand-2.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Child putting the spoon into the steel spoon stand on the kitchen counter. The child is the same boy as the first reference photo (same face, hair and clothes); any objects, furniture, rooms or people match the other reference photos exactly. Show the whole body of the child and the full object and destination, inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor. One clear moment of the action, calm and easy for a young child to understand, nothing distracting in the background.",
+  "refs": [
+   "/media/people/boy.webp",
+   "/media/household/spoon.webp",
+   "/media/household/spoon-stand.webp"
+  ],
+  "date": "2026-11-29"
+ },
+ "/media/occupations/teacher-at-work.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/teacher.webp",
+   "/media/places/school.webp"
+  ],
   "date": "2026-11-28"
  }
 }

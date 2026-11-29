@@ -9,6 +9,21 @@ const r = (id: string, categoryId: string, src: string, alt: string, steps: Reco
   learningSteps: steps,
 });
 
+/**
+ * An occupation: "This is nurse" → "Where work?" "Nurse works hospital" (the person at that
+ * place) → "Who is checking temperature?" "Nurse is checking temperature" (the person at work).
+ * Photos: <id>.webp, <id>-at-work.webp, <id>-<doing>.webp. A step without a photo alt keeps the main photo.
+ */
+const O = "/media/occupations";
+const job = (id: string, name: string, where?: [place: string, alt: string], doing?: [what: string, alt?: string]): RecognitionItem =>
+  r(id, "occupations", `${O}/${id}.webp`, name, [
+    step("Who is this?", `This is ${name.toLowerCase()}`),
+    ...(where ? [step("Where work?", `${name} works ${where[0]}`, { media: img(`${O}/${id}-at-work.webp`, where[1]) })] : []),
+    ...(doing
+      ? [step(`Who is ${doing[0]}?`, `${name} is ${doing[0]}`, doing[1] ? { media: img(`${O}/${id}-${doing[0].replace(/ /g, "-")}.webp`, doing[1]) } : undefined)]
+      : []),
+  ]);
+
 export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- People ---------- */
   r("man", "people", "/media/people/portrait/man.webp", "Man", [step("Who is this?", "This is man")]),
@@ -17,38 +32,28 @@ export const peoplePlacesItems: RecognitionItem[] = [
   r("girl", "people", "/media/people/portrait/girl.webp", "Girl", [step("Who is this?", "This is girl")]),
   r("baby", "people", "/media/people/baby.webp", "Baby", [step("Who is this?", "This is baby")]),
 
-  /* ---------- Occupations: name the profession, then "Who is <doing>?" → "<Profession> is <doing>" ---------- */
-  r("doctor", "occupations", "/media/occupations/doctor.webp", "Doctor", [
-    step("Who is this?", "This is doctor"),
-    step("Where work?", "Doctor works hospital", { media: img("/media/occupations/doctor-at-hospital.webp", "Doctor working in a hospital ward") }),
-    step("Who is helping people?", "Doctor is helping people", { media: img("/media/occupations/doctor-helping.webp", "Doctor checking a child") }),
-  ]),
-  r("teacher", "occupations", "/media/occupations/teacher.webp", "Teacher", [
-    step("Who is this?", "This is teacher"),
-    step("Where work?", "Teacher works school", { media: img("/media/occupations/teacher-at-school.webp", "Teacher with children at school") }),
-    step("Who is teaching children?", "Teacher is teaching children", { media: img("/media/occupations/teacher-teaching.webp", "Teacher teaching children in a classroom") }),
-  ]),
-  r("police", "occupations", "/media/occupations/police.webp", "Police", [
-    step("Who is this?", "This is police"),
-    step("Who is stopping cars?", "Police is stopping cars", { media: img("/media/occupations/police-stopping-cars.webp", "Police officer stopping cars at a crossing") }),
-  ]),
-  r("driver", "occupations", "/media/occupations/driver.webp", "Driver", [
-    step("Who is this?", "This is driver"),
-    step("Who is driving bus?", "Driver is driving bus", { media: img("/media/occupations/driver-driving-bus.webp", "Driver driving a red bus on a Chennai road") }),
-  ]),
-  r("chef", "occupations", "/media/occupations/chef.webp", "Chef", [
-    step("Who is this?", "This is chef"),
-    step("Who is cooking food?", "Chef is cooking food"),
-  ]),
+  /* ---------- Occupations: "This is <job>" → "Where work?" (the person at that place) → "<Job> is <doing>" ---------- */
+  job("doctor", "Doctor", ["hospital", "Doctor standing in front of the hospital"], ["giving medicine", "Doctor giving medicine to a boy and his mother"]),
+  job("teacher", "Teacher", ["school", "Teacher with children at school"], ["teaching", "Teacher teaching children in a classroom"]),
+  job("police", "Police", ["police station", "Police officer at the police station"]),
+  job("driver", "Bus driver", undefined, ["driving bus", "Bus driver driving a red bus on a Chennai road"]),
+  job("chef", "Chef", undefined, ["cooking food"]),
+  job("nurse", "Nurse", ["hospital", "Nurse at the hospital entrance"], ["checking temperature", "Nurse checking a boy's temperature"]),
+  job("shopkeeper", "Shopkeeper", ["shop", "Shopkeeper behind the counter of his shop"], ["selling", "Shopkeeper handing a packet to a woman"]),
+  job("vegetable-seller", "Vegetable seller", ["market", "Vegetable seller at her market stall"], ["selling vegetables", "Vegetable seller weighing vegetables for a woman"]),
+  job("postman", "Postman", ["post office", "Postman in front of the post office"], ["giving letter", "Postman giving a letter to a woman at her gate"]),
+  job("barber", "Barber", ["salon", "Barber standing in his salon"], ["cutting hair", "Barber cutting a boy's hair"]),
+  job("tailor", "Tailor", ["tailor shop", "Tailor in his tailor shop"], ["stitching clothes", "Tailor stitching cloth at a sewing machine"]),
+  job("watchman", "Watchman", ["apartment", "Watchman at the apartment gate"], ["opening gate", "Watchman opening the apartment gate"]),
 
-  /* ---------- Places: lived-in scenes; "Who works?" shows the worker inside ---------- */
+  /* ---------- Places: lived-in scenes; "Who works?" shows the worker at the place ---------- */
   r("hospital", "places", "/media/places/hospital.webp", "Hospital", [
     step("What is this?", "This is hospital"),
-    step("Who works?", "Doctor works hospital", { media: img("/media/occupations/doctor-at-hospital.webp", "Doctor working in a hospital ward") }),
+    step("Who works?", "Doctor works hospital", { media: img("/media/occupations/doctor-at-work.webp", "Doctor standing in front of the hospital") }),
   ]),
   r("school-place", "places", "/media/places/school.webp", "School", [
     step("What is this?", "This is school"),
-    step("Who works?", "Teacher works school", { media: img("/media/occupations/teacher-at-school.webp", "Teacher with children at school") }),
+    step("Who works?", "Teacher works school", { media: img("/media/occupations/teacher-at-work.webp", "Teacher with children at school") }),
   ]),
   r("park", "places", "/media/places/park.webp", "Park", [
     step("What is this?", "This is park"),

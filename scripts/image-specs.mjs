@@ -110,7 +110,6 @@ export const SPECS = [
 
   // Occupations & places
   { src: "/media/occupations/doctor.webp", tier: 0, aspect: "3:4", prompt: "Full-body photo of an Indian woman doctor in a white coat with a stethoscope around her neck, standing in a bright clean clinic corridor, facing the camera." },
-  { src: "/media/occupations/doctor-helping.webp", tier: 0, prompt: "An Indian woman doctor in a white coat gently listening to a 6-year-old boy's chest with a stethoscope in a bright clinic room; the boy sits on the examination bed." },
   { src: "/media/occupations/teacher.webp", tier: 0, aspect: "3:4", prompt: "An Indian woman teacher in a simple cotton saree standing beside a green chalkboard in a primary classroom, holding a book, facing the camera. The chalkboard is blank." },
   // "Who is <doing>?" pictures: the same person as the profession photo, doing the job.
   { src: "/media/occupations/teacher-teaching.webp", tier: 1, refs: ["/media/occupations/teacher.webp"], prompt: "The same teacher as the reference standing at the blank green chalkboard and teaching a small class of Indian primary-school children who sit at desks facing her, seen from the back of the classroom. The children's faces are not the focus." },
@@ -207,9 +206,9 @@ SPECS.push(
   { src: "/media/places/park.webp", tier: 0, prompt: `${LIVED} A neighbourhood children's park in Chennai in the evening: green grass, a walking path, coconut and neem trees. Children play on a swing set and a slide; two parents sit on a stone bench watching. Whole park scene in frame, with the swings and slide in the middle. ${NO_SIGNS}` },
   { src: "/media/places/shop.webp", tier: 0, prompt: `${LIVED} A small South Indian provision shop (petti kadai) on a quiet Chennai street, daytime: glass jars of sweets on the counter, packets on the shelves and banana bunches hanging at the front, under a tiled roof. The shopkeeper, a man in a white shirt and veshti, stands behind the counter handing a packet to a woman in a cotton saree who is buying it. ${NO_SIGNS}` },
 
-  // "Where work?" — the worker inside their workplace, at work, not the building from outside.
-  { src: "/media/occupations/doctor-at-hospital.webp", tier: 1, refs: ["/media/occupations/doctor.webp"], prompt: `${LIVED} The same doctor as the reference (same face, white coat, stethoscope) at work inside a South Indian hospital ward: she stands beside a hospital bed checking an elderly patient, holding a medical file. Behind her: a row of hospital beds with white sheets and green curtains, a saline drip stand, and a nurse in a white uniform. Bright, clean ward, daylight from windows. ${NO_SIGNS}` },
-  { src: "/media/occupations/teacher-at-school.webp", tier: 1, refs: ["/media/occupations/teacher.webp", "/media/places/school.webp"], prompt: `${LIVED} The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. ${NO_SIGNS}` },
+  // "Where work?": the worker at their workplace, with the place itself clearly in the picture.
+  { src: "/media/occupations/doctor-at-work.webp", tier: 1, refs: ["/media/occupations/doctor.webp", "/media/places/hospital.webp"], prompt: `${LIVED} The same doctor as the first reference (same face, white coat, stethoscope) standing at the entrance gate of the hospital in the second reference, facing the camera, whole body visible. The white hospital building with the red plus sign is clearly behind her; a few people walk in through the gate. ${NO_SIGNS}` },
+  { src: "/media/occupations/teacher-at-work.webp", tier: 1, refs: ["/media/occupations/teacher.webp", "/media/places/school.webp"], prompt: `${LIVED} The same teacher as the first reference (same face and saree) at work at the school in the second reference: she stands on the school verandah in the morning, smiling, as primary-school children in uniform with school bags line up in front of her in the sandy yard. The cream and maroon school building with pillars is behind her. Teacher's whole body visible. ${NO_SIGNS}` },
 
   // Rooms: the room photo stays empty (it is also the destination in "Go to bedroom"); the
   // "for sleeping / cooking / sitting" step shows the room in use. The bathroom stays empty.
@@ -218,7 +217,6 @@ SPECS.push(
   { src: "/media/rooms/living-room-sitting.webp", tier: 1, refs: ["/media/rooms/living-room.webp", MAN, WOMAN, CHILD], prompt: `${LIVED} The same living room as the first reference (grey fabric sofa, small coffee table, rug). The man, the woman and the boy from the other references sit together on the sofa, relaxed and talking, cups of tea on the coffee table. Wide shot showing the whole room.` },
 
   // People & Places
-  { src: "/media/occupations/police-stopping-cars.webp", tier: 1, refs: ["/media/occupations/police.webp"], prompt: "The same police officer as the reference standing at a road crossing with one arm raised, palm out, stopping two cars, which wait in front of him. Whole body of the officer visible, quiet street, daytime." },
   { src: "/media/people/portrait/boy.webp", ...PORTRAIT(CHILD) },
   { src: "/media/people/portrait/girl.webp", ...PORTRAIT(GIRL) },
   { src: "/media/people/portrait/man.webp", ...PORTRAIT(MAN) },
@@ -274,18 +272,18 @@ SPECS.push(
 // versions). The colour in each prompt is the colour its sentence names.
 const BUS = "a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it";
 SPECS.push(
-  { src: "/media/vehicles/bus.webp", tier: 0, prompt: INPLACE(`${BUS}, front-side view`, "driving along a tree-lined Chennai main road in the daytime") },
+  { src: "/media/vehicles/bus.webp", tier: 0, prompt: INPLACE(`${BUS}, front-side view, in service: a driver in a khaki uniform sits at the wheel, clearly visible through the windscreen, and the bus is about half full, with seated and a few standing passengers clearly visible through the side windows`, "driving in its lane along a tree-lined Chennai main road in the daytime") },
   { src: "/media/occupations/driver.webp", tier: 0, prompt: `${LIVED} An Indian bus driver in a khaki uniform shirt driving a modern Chennai city bus, photographed from inside the bus beside and slightly behind him: both hands on the large steering wheel, eyes on the road. Through the big windscreen a Chennai road with light traffic is visible ahead, softly out of focus. ${NO_SIGNS}` },
-  { src: "/media/occupations/driver-driving-bus.webp", tier: 1, refs: ["/media/occupations/driver.webp", "/media/vehicles/bus.webp"], prompt: INPLACE("the same red-orange city bus as the second reference driving along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel", "in the daytime") },
+  { src: "/media/occupations/driver-driving-bus.webp", tier: 1, refs: ["/media/occupations/driver.webp", "/media/vehicles/bus.webp"], prompt: INPLACE("the same red-orange city bus as the second reference driving in its lane along a Chennai main road, front-side view from the kerb, with the same driver as the first reference clearly visible through the windscreen, hands on the steering wheel, and passengers visible through the side windows", "in the daytime") },
   { src: "/media/vehicles/car.webp", tier: 0, prompt: INPLACE("a red modern compact hatchback car (like a Maruti Swift), side-front view", "parked at the kerb of a quiet residential street in Chennai, with houses, compound gates and a neem tree behind") },
-  { src: "/media/vehicles/taxi.webp", tier: 0, prompt: INPLACE("a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), side-front view, a driver sitting at the wheel", "waiting at the roadside of a Chennai street") },
+  { src: "/media/vehicles/taxi.webp", tier: 0, prompt: INPLACE("a white compact sedan used as a taxi in Chennai, with a yellow number plate (blank, no characters), front-side view, a driver at the wheel, driving straight in its lane with all four wheels on the road, parallel to the lane markings", "on an ordinary Chennai road in the daytime") },
   { src: "/media/vehicles/auto-rickshaw.webp", tier: 0, prompt: INPLACE("a yellow and black Indian auto rickshaw, side-front view, the driver sitting in it", "waiting at the roadside of a Chennai street, with small shops behind") },
   { src: "/media/vehicles/lorry.webp", tier: 0, prompt: INPLACE("an Indian goods lorry with an orange cab and an orange open cargo body loaded with a few sacks, side-front view, no painted slogans", "parked under a big roadside tree on a road at the edge of Chennai, with a low compound wall, coconut trees and a few houses behind, no shops") },
   { src: "/media/vehicles/truck.webp", tier: 0, prompt: INPLACE("a blue container truck with a closed blue box body, side-front view", "driving on a wide highway at the edge of Chennai") },
   { src: "/media/vehicles/mini-truck.webp", tier: 0, prompt: INPLACE("a small white mini truck (a light goods carrier like a Tata Ace) with an open cargo bed carrying a few sacks, side-front view", "parked on a Chennai market street") },
   { src: "/media/vehicles/bike.webp", tier: 0, prompt: INPLACE("a black motorcycle standing on its side stand, side view", "parked outside the gate of a house on a quiet Chennai street") },
   { src: "/media/vehicles/scooter.webp", tier: 0, prompt: INPLACE("a red modern scooter (like a Honda Activa or TVS Jupiter) standing on its stand, side view", "parked outside the gate of a house on a quiet Chennai street") },
-  { src: "/media/vehicles/cycle.webp", tier: 0, prompt: INPLACE("a black roadster bicycle, the classic Indian kind with a rear carrier, standing on its side stand, side view, no basket", "outside a small roadside tea shop on a Chennai street") },
+  { src: "/media/vehicles/cycle.webp", tier: 0, prompt: INPLACE("a black roadster bicycle, the classic Indian kind with a rear carrier, no basket, parked on its stand at the edge of the road, side view, its front wheel close to a compound wall", "outside a small roadside tea shop on a Chennai street, parked the way people leave their cycle while they drink tea") },
   { src: "/media/vehicles/tricycle.webp", tier: 0, prompt: INPLACE("a green children's tricycle, side view", "on the paved compound of a Chennai apartment building, near the entrance steps") },
   { src: "/media/vehicles/train.webp", tier: 0, prompt: INPLACE("an Indian Railways electric suburban train arriving at a Chennai suburban railway station, front-side view along the platform", "with a few passengers waiting far down the platform") },
   { src: "/media/vehicles/aeroplane.webp", tier: 0, prompt: INPLACE("a white passenger aeroplane low in the sky with its wheels down, coming in to land, side view, no airline name, logo or flag", "over Chennai rooftops and coconut trees") },
@@ -295,8 +293,7 @@ SPECS.push(
   { src: "/media/animals/hen.webp", tier: 0, prompt: INPLACE("a brown country hen (nattu kozhi) standing, side view", "in the sandy courtyard of a village house in Tamil Nadu, the tiled-roof house behind") },
   { src: "/media/animals/cat.webp", tier: 0, prompt: INPLACE("a white cat sitting calmly and looking at the camera", "on the front doorstep of a South Indian house, a white kolam drawn on the floor in front") },
 
-  // police-stopping-cars.webp is the same officer: it is the reference here.
-  { src: "/media/occupations/police.webp", tier: 1, aspect: "3:4", refs: ["/media/occupations/police-stopping-cars.webp"], prompt: INPLACE("the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text", "at the side of a Chennai traffic junction") },
+  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: INPLACE("the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text", "at the side of a Chennai traffic junction") },
   { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: `${LIVED} An Indian chef in a white chef's coat and cap stirring a large pot on a stove in a busy, clean South Indian restaurant kitchen. The chef is the clear subject, large and sharp; the kitchen behind (steel counters, vessels, another cook far behind) is softly out of focus. ${NO_SIGNS}` },
 );
 
@@ -312,7 +309,7 @@ const DINING = "on the dining table of a South Indian home, seen from slightly a
 const KITCHEN = "on the grey granite kitchen counter of a South Indian home";
 const BED = "laid neatly on the bed in a South Indian home bedroom";
 const HANGER = "on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom";
-const DESK = "on a child's wooden study desk at home, seen from slightly above";
+const DESK = "on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind";
 const PLACE = {
   fruits: MARKET_FRUIT,
   vegetables: MARKET_VEG,
@@ -332,7 +329,7 @@ const PLACE = {
   school: DESK,
 };
 const KEEP_BACKDROP = new Set(
-  ["household/bottle", "household/box", "household/ball", "household/plate", "household/pillow", "household/toy-box", "household/vegetable-basket", "household/fruit-basket", "household/clothes-basket", "school/book", "school/bag", "clothes/clothes", "clothes/shoes", "fruits/fruits", "vegetables/vegetables"].map((k) => `/media/${k}.webp`),
+  ["household/bottle", "household/cup", "household/spoon", "household/box", "household/ball", "household/plate", "household/pillow", "household/toy-box", "household/vegetable-basket", "household/fruit-basket", "household/clothes-basket", "school/book", "school/bag", "clothes/clothes", "clothes/shoes", "fruits/fruits", "vegetables/vegetables"].map((k) => `/media/${k}.webp`),
 );
 const placeFor = (src) => {
   const key = src.replace("/media/", "").replace(".webp", "");
@@ -360,3 +357,139 @@ SPECS.push(
   { src: "/media/vegetables/tomato.webp", tier: 0, prompt: ON("a few ripe red tomatoes", MARKET_VEG) },
   { src: "/media/clothes/socks.webp", tier: 0, prompt: ON("one pair of plain black children's socks laid side by side, photographed close up so the socks fill most of the frame", BED) },
 );
+
+// Fruits and vegetables: ONE of it alone on a plain table at home, nothing else in the
+// picture, so the child looks only at the fruit. The colour matches its sentence.
+const ALONE = (what) =>
+  `Photo of ${what} lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. ${ONLY} Nothing else on the table: no plate, bowl, cloth, knife or other food.`;
+SPECS.push(
+  ...Object.entries({
+    "fruits/apple": "one shiny red apple",
+    "fruits/banana": "one ripe yellow banana of the kind sold in South India",
+    "fruits/orange": "one whole ripe orange-coloured orange",
+    "fruits/mango": "one whole ripe yellow Banganapalli mango",
+    "fruits/grapes": "one bunch of fresh green grapes",
+    "fruits/watermelon": "one whole round green striped watermelon",
+    "fruits/pineapple": "one whole ripe golden-yellow pineapple with its green crown",
+    "fruits/strawberry": "one fresh red strawberry with its green top, photographed close up so it fills much of the frame",
+    "fruits/pomegranate": "one whole red pomegranate",
+    "fruits/guava": "one whole fresh green guava",
+    "fruits/papaya": "one whole ripe yellow papaya",
+    "fruits/lemon": "one whole yellow lemon, photographed close up so it fills much of the frame",
+    "fruits/coconut": "one whole brown dry coconut with its hairy husk",
+    "vegetables/potato": "one whole brown potato",
+    "vegetables/brinjal": "one small round purple brinjal with its green stalk, the kind sold in South India",
+    "vegetables/tomato": "one ripe red tomato",
+    "vegetables/carrot": "one fresh orange carrot",
+    "vegetables/onion": "one whole pink-skinned Indian onion",
+    "vegetables/cabbage": "one whole fresh green cabbage head",
+    "vegetables/cauliflower": "one whole fresh white cauliflower head with a few green leaves around it",
+    "vegetables/cucumber": "one whole fresh green cucumber",
+    "vegetables/pumpkin": "one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin",
+    "vegetables/capsicum": "one whole fresh green capsicum (bell pepper)",
+    "vegetables/radish": "one long white radish (mooli) with short green tops",
+    "vegetables/corn": "one fresh yellow corn cob with the husk peeled back",
+    "vegetables/beans": "three fresh green beans side by side, photographed close up so they fill much of the frame",
+    "vegetables/ladies-finger": "three fresh green ladies finger (okra) pods side by side, photographed close up so they fill much of the frame",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: ALONE(what) })),
+);
+
+// Household things where they are kept at home, and school things where they are used at
+// school. The plain anchors (bottle.webp, book.webp…) stay as they are for the lessons that
+// show the object to pick up; these are the Learn Things photos.
+const KITCHEN_HOME = "in the kitchen of a South Indian home: grey granite counter, steel sink and white cabinets, softly out of focus";
+SPECS.push(
+  // Plain objects for Go & Come (the thing the child picks up, and where it goes).
+  ...Object.entries({
+    "household/cup": "a plain white ceramic tea cup with a handle, no saucer",
+    "household/spoon": "one plain stainless-steel table spoon, as used in South Indian homes",
+    "household/spoon-stand": "an empty round stainless-steel cutlery stand (spoon stand) with holes in the top, as used in South Indian kitchens",
+    "household/steel-box": "one round stainless-steel kitchen storage box (dabba) with its lid on, about 12 cm tall, no writing",
+    "household/milk-packet": "one plain white plastic pouch of milk, about 500 ml, sealed, with no printing, logo or writing on it",
+    "household/towel": "a neatly folded plain blue cotton bath towel",
+    "household/soap": "one bar of plain green bathing soap, no wrapper, no writing",
+    "household/soap-box": "an empty plain white plastic soap box (open soap dish)",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: OBJ(what) + " " + ONLY })),
+  { src: "/media/household/kitchen-shelf.webp", tier: 1, refs: ["/media/rooms/kitchen.webp"], prompt: `The same kitchen as the reference. Close view of a low open stainless-steel wall shelf in that kitchen, at a child's reach, holding a few round steel storage boxes in a row with one empty space at the end. ${NO_SIGNS}` },
+
+  // Learn Things: household
+  { src: "/media/household/at-home/bottle.webp", tier: 1, refs: ["/media/household/bottle.webp"], prompt: ON("the same blue steel water bottle with the white screw cap as the reference, standing upright", DINING) + " No people or hands anywhere in the picture, no papers on the table." },
+  { src: "/media/household/at-home/plate.webp", tier: 1, refs: ["/media/household/plate.webp"], prompt: ON("the same round white plate as the reference, standing upright in an otherwise empty stainless-steel dish rack beside the kitchen sink", KITCHEN_HOME) },
+  { src: "/media/household/at-home/cup.webp", tier: 1, refs: ["/media/household/cup.webp"], prompt: ON("the same white tea cup as the reference, standing on the kitchen counter next to the stove", KITCHEN_HOME) },
+  { src: "/media/household/at-home/spoon.webp", tier: 1, refs: ["/media/household/spoon.webp", "/media/household/spoon-stand.webp"], prompt: ON("a few steel spoons like the first reference standing handle-down in the steel spoon stand from the second reference, on the kitchen counter", KITCHEN_HOME) },
+  { src: "/media/household/at-home/pillow.webp", tier: 1, refs: ["/media/household/pillow.webp", "/media/furniture/bed.webp"], prompt: ON("the same white pillow as the first reference lying at the head of the same bed as the second reference (plain blue bedsheet)", "in a South Indian home bedroom, seen from the side of the bed") },
+
+  // Learn Things: school (pencil and eraser follow DESK above)
+  { src: "/media/school/at-school/book.webp", tier: 1, refs: ["/media/school/book.webp"], prompt: ON("the same orange picture book as the reference, lying closed", DESK) },
+  { src: "/media/school/at-school/bag.webp", tier: 1, refs: ["/media/school/bag.webp"], prompt: ON("the same red school backpack as the reference, zipped closed, sitting on the wooden bench of a classroom desk", "in a South Indian primary-school classroom, other desks softly out of focus behind") },
+  ...Object.entries({
+    notebook: "one closed school notebook with a plain brown paper cover, no label or writing",
+    pen: "one blue ballpoint pen with its cap on, no writing on it",
+    sharpener: "one small plain blue plastic pencil sharpener, no writing",
+    scale: "one plain transparent 15 cm plastic ruler (scale) with only small measuring lines, no numbers or words",
+    crayons: "an open box of wax crayons in bright colours, crayons lying in a neat row, no writing on the box",
+    "pencil-box": "a closed plain blue metal pencil box (geometry box) for a child, no pictures or writing",
+    "lunch-box": "one round stainless-steel lunch box (tiffin box) with its lid clipped on",
+  }).map(([id, what]) => ({ src: `/media/school/${id}.webp`, tier: 0, prompt: ON(what, DESK) })),
+  { src: "/media/school/blackboard.webp", tier: 0, prompt: `${LIVED} Photo of a clean black chalkboard (blackboard) on the front wall of a South Indian primary-school classroom, the board completely blank with nothing written on it. The board is the clear main subject, large and centred, whole board in frame; the teacher's table in front and the wall around are softly out of focus. No children. ${NO_SIGNS}` },
+);
+
+// Occupations: "<job>.webp" (the person), "<job>-at-work.webp" (the person at that place,
+// the place clearly in the picture) and "<job>-<doing>.webp" (the person doing the job).
+const WORKER = (who, where) =>
+  `${LIVED} Full-body photo of ${who}, standing and facing the camera with a gentle smile, ${where}. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. ${NO_SIGNS}`;
+const SAME = (job) => `the same ${job} as the reference (same face, hair and clothes)`;
+const O = "/media/occupations";
+const jobSpecs = {
+  doctor: { doing: ["giving-medicine", "handing a small strip of tablets to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it"] },
+  police: { at: "standing at the entrance steps of a Tamil Nadu police station: a plain two-storey cream building with a red-tiled porch, a police jeep parked in front" },
+  nurse: {
+    who: "an Indian woman nurse in a plain white nurse's uniform with a white cap",
+    where: "in a bright hospital corridor",
+    at: "standing at the entrance gate of the hospital in the second reference, the white hospital building with the red plus sign clearly behind her",
+    atRefs: ["/media/places/hospital.webp"],
+    doing: ["checking-temperature", "checking the temperature of a 6-year-old boy with a forehead thermometer as he sits calmly on a hospital bed"],
+  },
+  shopkeeper: {
+    who: "a South Indian shopkeeper, a man in his forties in a white shirt and veshti",
+    where: "behind the counter of his small provision shop",
+    at: "standing behind the counter of his small Chennai provision shop: glass jars of sweets on the counter, packets on the shelves behind, banana bunches hanging at the front",
+    doing: ["selling", "handing a small packet across his shop counter to a woman in a cotton saree who is buying it"],
+  },
+  "vegetable-seller": {
+    who: "a South Indian woman vegetable seller in a simple cotton saree",
+    where: "at a Chennai vegetable market",
+    at: "standing at her vegetable stall at a Chennai market, neat heaps of tomatoes, onions, brinjals and greens on the stall in front of her",
+    doing: ["selling-vegetables", "weighing tomatoes on a hanging hand scale at her vegetable stall for a woman customer"],
+  },
+  postman: {
+    who: "an Indian postman in a khaki uniform carrying a brown shoulder bag of letters",
+    where: "on a quiet Chennai street",
+    at: "standing in front of a small Indian post office: a plain single-storey building with a red cylindrical Indian post box at the door",
+    doing: ["giving-letter", "handing a letter to a woman standing at the gate of her house on a quiet Chennai street"],
+  },
+  barber: {
+    who: "a South Indian barber, a man in a plain shirt holding a comb and scissors",
+    where: "in his small neighbourhood salon",
+    at: "standing beside the barber's chair in his small Chennai salon, a big mirror on the wall behind",
+    doing: ["cutting-hair", "cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in the barber's chair, a cape around him, mirror in front"],
+  },
+  tailor: {
+    who: "a South Indian tailor, a man in his fifties with a measuring tape around his neck",
+    where: "in his small tailor shop",
+    at: "standing in his small Chennai tailor shop, a sewing machine on the table and stitched shirts hanging on a rod behind",
+    doing: ["stitching-clothes", "sitting at his sewing machine, stitching a piece of cloth, both hands guiding the cloth under the needle"],
+  },
+  watchman: {
+    who: "an Indian apartment watchman (security guard) in a plain navy-blue uniform and cap",
+    where: "at the gate of a Chennai apartment building that has no name, sign or lettering anywhere on it",
+    at: "standing beside the closed iron gate of a Chennai apartment building, the apartment block behind, with no name, sign or lettering anywhere on the building, gate or walls",
+    doing: ["opening-gate", "pushing open the iron gate of the apartment building with both hands"],
+  },
+};
+for (const [id, j] of Object.entries(jobSpecs)) {
+  const self = `${O}/${id}.webp`;
+  if (j.who) SPECS.push({ src: self, tier: 0, aspect: "3:4", prompt: WORKER(j.who, j.where) });
+  if (j.at) SPECS.push({ src: `${O}/${id}-at-work.webp`, tier: 1, refs: [self, ...(j.atRefs ?? [])], prompt: WORKER(SAME(id === "police" ? "police officer" : id.replace("-", " ")), j.at) });
+  if (j.doing) SPECS.push({ src: `${O}/${id}-${j.doing[0]}.webp`, tier: 1, refs: [self], prompt: `${LIVED} Photo of ${SAME(id.replace("-", " "))} ${j.doing[1]}. The ${id.replace("-", " ")} is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. ${NO_SIGNS}` });
+}

@@ -2,7 +2,7 @@ import type { Category, LessonItem, Mode } from "../engine/types";
 import { categories } from "./categories";
 import { modes } from "./modes";
 import { conceptItems, positionItems } from "./items/concepts";
-import { actionCommandItems, keepItems, putItItems, sequenceItems, sortingItems } from "./items/instructions";
+import { goItems, putItItems, sequenceItems, sortingItems } from "./items/instructions";
 import { mealItems } from "./items/meals";
 import { actionItems, peoplePlacesItems } from "./items/people-places";
 import { thingItems } from "./items/things";
@@ -16,9 +16,8 @@ export const items: LessonItem[] = [
   ...conceptItems,
   ...positionItems,
   ...putItItems,
-  ...keepItems,
   ...sortingItems,
-  ...actionCommandItems,
+  ...goItems,
   ...sequenceItems,
   ...peoplePlacesItems,
   ...actionItems,

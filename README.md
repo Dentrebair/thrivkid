@@ -51,7 +51,7 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 | Home card | Engine | Example |
 |---|---|---|
 | Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable*. **Food** opens like a folder: Everyday food, Breakfast, Lunch, Dinner, Snacks, Juices |
-| Positions | `SpatialLesson`, `InstructionLesson`, `SequenceLesson` | **Where is it?** picture → Show → *Bottle under table* (position word highlighted) · **Put it** *Keep bottle on table* · **Do this** *Keep bottle in bedroom*, *Take clothes and keep in cupboard* |
+| Positions | `SpatialLesson`, `InstructionLesson`, `SequenceLesson` | **Where is it?** picture → Show → *Bottle under table* (position word highlighted) · **Put it** *Keep bottle on table* · **Do this** *Keep cup in kitchen*, *Keep towel in bathroom*, *Take clothes and keep in cupboard* |
 | People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is helping people?* → *Doctor is helping people* |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
 | Random Practice | any | a shuffled mix from the modes you pick |
@@ -60,7 +60,7 @@ A mode with one category opens that lesson directly. A category with `parentId` 
 
 On every screen the sentence sits **above** the picture (its space is kept while hidden, so the picture doesn't jump), and each demonstration phrase sits above its photo (beside it on a phone held upright).
 
-Occupations always follow the same pattern: name the profession (*This is chef*), then ask who is doing the job in the picture (*Who is cooking food?* → *Chef is cooking food*). People in commands are *man* and *woman* (*Give ball to man*), not family names.
+Occupations always follow the same pattern: name the profession (*This is nurse*), where they work, with the person at that place (*Where work?* → *Nurse works hospital*), then who is doing the job in the picture (*Who is checking temperature?* → *Nurse is checking temperature*). Only jobs a child in Chennai sees in everyday life. People in commands are *man* and *woman* (*Come to man*), not family names.
 
 ## The four engines
 
@@ -68,7 +68,7 @@ Each item has a `kind`, and that alone picks the engine. There is no component p
 
 - **recognition**: picture, then any number of `learningSteps` (parent asks the question → Show → answer → Next). A step can swap the picture with `media`.
 - **spatial**: picture, one question (asked aloud, listed in the guide), one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
-- **instruction**: optional `promptMedia` (the object and destination); the parent says the command. **Show Me** reveals the command and the `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take bottle" → "Go to bedroom" → "Keep bottle on table"), or a single GIF/video. **Again** replays it.
+- **instruction**: optional `promptMedia` (the object and destination); the parent says the command. **Show Me** reveals the command and the `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take cup" → "Go to kitchen" → "Keep cup on counter"), or a single GIF/video. **Again** replays it.
 - **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
 
 The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
@@ -96,15 +96,15 @@ All content lives in [`src/content/`](src/content/), typed by [`src/engine/types
 ```
 
 ```ts
-instr("keep-bottle-bedroom", "keep", "Keep bottle in bedroom", [M.bottle, M.bedroom], "/media/instructions/bedroom/bottle-bedroom", [
+instr("keep-cup-in-kitchen", "go", "Keep cup in kitchen", [M.cup, M.kitchen], `${I}/kitchen/cup-kitchen`, [
   // [phrase shown under the photo, description used to generate the photo]
-  ["Take bottle", "Child picking up bottle"],                          // → bottle-bedroom-1.webp
-  ["Go to bedroom", "Child walking into bedroom with bottle"],         // → bottle-bedroom-2.webp
-  ["Keep bottle on table", "Child keeping bottle on bedside table"],   // → bottle-bedroom-3.webp
+  ["Take cup", "Child holding the white cup with both hands"],        // → cup-kitchen-1.webp
+  ["Go to kitchen", "Child walking into kitchen holding the cup"],     // → cup-kitchen-2.webp
+  ["Keep cup on counter", "Child keeping the cup on kitchen counter"], // → cup-kitchen-3.webp
 ])
 ```
 
-Each entry is one demonstration photo. The short phrase appears under the photo after **Show Me** (exactly as written, like all teaching text). `npm run images` turns the description into the prompt and uses the lesson's own pictures (bottle, bedroom) plus the child as reference images.
+Each entry is one demonstration photo. The short phrase appears under the photo after **Show Me** (exactly as written, like all teaching text). `npm run images` turns the description into the prompt and uses the lesson's own pictures (cup, kitchen) plus the child as reference images.
 
 **New category:** add one line to [`categories.ts`](src/content/categories.ts) with a `modeId`, then add items with that `categoryId`.
 
@@ -143,7 +143,7 @@ The script needs `cwebp` (`brew install webp`). Raw PNGs are kept in `.media-raw
 
 **Everything must look South Indian** (Tamil Nadu, Kerala, Karnataka): people and clothes, homes, food (rice on a banana leaf, milk in a steel tumbler), vehicles (Indian Railways coaches, a black roadster cycle), shops, schools and streets. The child should recognise what they see at home and outside. Stock photos of foreign scenes (chopsticks, Western loaves, foreign buses, signs in other scripts) do not belong. The shared `STYLE` in `scripts/image-specs.mjs` asks for this on every generated photo.
 
-Use real or photorealistic images only. Do not use cartoons, anime, 3D characters or illustrations. The goal is *screen object → real-world recognition*. Use one subject and one action per picture, with the whole body in frame when movement matters. **Vehicles, animals, workers and people stand in their real Chennai surroundings**, not against a plain wall. The subject is large, sharp and near the centre, and the street or room around it is softly out of focus. Nothing of the same kind sits close by (no second bus beside the bus), and other traffic or people are small and far behind. `INPLACE()` and `HERO` in `scripts/image-specs.mjs` add this to a prompt. **Things are shown where you would find them:** fruit on a seller's cart, vegetables on a market stall, meals and cups on the home dining table, juice on a juice-shop counter, clothes on a hanger or the bed, slippers at the doorstep, pencils on a study desk. The object is large and sharp with nothing right next to it, and the place is softly out of focus (`ON()` and `PLACE` in `scripts/image-specs.mjs`). The objects that instruction lessons reuse (bottle, ball, box, plate, bag, book, baskets, shoes and others, listed in `KEEP_BACKDROP`) keep their plain backdrop so the demonstration frames still match them. **Places are the exception:** they look as they do on a normal day, with a few calm people doing what the place is for (students in the school yard, traffic on the hospital road, a customer at the shop). "Who works?" and "Where work?" show the worker inside, at work (the doctor in a ward), never just the building. Room photos stay empty because "Go to bedroom" uses them as destinations, and the "for sleeping / cooking / sitting" step shows the room in use. `LIVED` and `NO_SIGNS` in `scripts/image-specs.mjs` add this to a prompt. Demonstrations and position scenes are the exception: they show exactly the objects the sentence names (bottle and table), and nothing more. `ONLY` adds this rule to a prompt. The object and the destination must both be clearly visible.
+Use real or photorealistic images only. Do not use cartoons, anime, 3D characters or illustrations. The goal is *screen object → real-world recognition*. Use one subject and one action per picture, with the whole body in frame when movement matters. **Vehicles, animals, workers and people stand in their real Chennai surroundings**, not against a plain wall. The subject is large, sharp and near the centre, and the street or room around it is softly out of focus. Vehicles look the way they do on the road: a bus in service with its driver and passengers, a taxi driving straight in its lane, a cycle parked on its stand by the wall. Nothing of the same kind sits close by (no second bus beside the bus), and other traffic or people are small and far behind. `INPLACE()` and `HERO` in `scripts/image-specs.mjs` add this to a prompt. **Fruits and vegetables are the one thing alone:** one apple, one potato, on a plain table at home with nothing else in the picture (`ALONE()`). **Other things are shown where they are kept:** the cup on the kitchen counter, spoons in the spoon stand, the plate in the dish rack, the pillow on the bed, school things on a classroom desk, meals on the home dining table, juice on a juice-shop counter, clothes on a hanger or the bed, slippers at the doorstep, The object is large and sharp with nothing right next to it, and the place is softly out of focus (`ON()` and `PLACE` in `scripts/image-specs.mjs`). The objects that instruction lessons reuse (bottle, ball, box, plate, bag, book, baskets, shoes and others, listed in `KEEP_BACKDROP`) keep a plain-backdrop photo so the demonstration frames still match them; Learn Things shows them in place from `household/at-home/` and `school/at-school/`. **Places are the exception:** they look as they do on a normal day, with a few calm people doing what the place is for (students in the school yard, traffic on the hospital road, a customer at the shop). "Who works?" and "Where work?" show the worker at the place, with the place clearly in the picture (the doctor at the hospital gate), and the "doing" step shows the job (the doctor giving medicine). Room photos stay empty because "Go to bedroom" uses them as destinations, and the "for sleeping / cooking / sitting" step shows the room in use. `LIVED` and `NO_SIGNS` in `scripts/image-specs.mjs` add this to a prompt. Demonstrations and position scenes are the exception: they show exactly the objects the sentence names (bottle and table), and nothing more. `ONLY` adds this rule to a prompt. The object and the destination must both be clearly visible.
 
 `video` (autoplay, muted, looped) and `audio` media types already render, so a filmed clip can replace a set of photos later without engine changes.
 

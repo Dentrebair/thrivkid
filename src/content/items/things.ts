@@ -291,43 +291,75 @@ export const thingItems: RecognitionItem[] = [
     step("What is sofa?", "Sofa is furniture"),
   ]),
 
-  /* ---------- Household ---------- */
-  thing("bottle", "household", M.bottle.src, "Bottle", [
+  /* ---------- Household: each where it is kept at home ---------- */
+  thing("bottle", "household", "/media/household/at-home/bottle.webp", "Bottle", [
     step("What is this?", "This is bottle"),
     step("What color?", "Bottle is blue color"),
   ]),
-  thing("plate", "household", M.plate.src, "Plate", [
+  thing("plate", "household", "/media/household/at-home/plate.webp", "Plate", [
     step("What is this?", "This is plate"),
     step("What color?", "Plate is white color"),
   ]),
-  thing("cup", "household", "/media/household/cup.webp", "Cup", [
+  thing("cup", "household", "/media/household/at-home/cup.webp", "Cup", [
     step("What is this?", "This is cup"),
     step("What color?", "Cup is white color"),
   ]),
-  thing("spoon", "household", "/media/household/spoon.webp", "Spoon", [
+  thing("spoon", "household", "/media/household/at-home/spoon.webp", "Spoon", [
     step("What is this?", "This is spoon"),
     step("What use?", "Spoon for eating"),
   ]),
-  thing("pillow", "household", M.pillow.src, "Pillow", [
+  thing("pillow", "household", "/media/household/at-home/pillow.webp", "Pillow", [
     step("What is this?", "This is pillow"),
     step("What use?", "Pillow for sleeping"),
   ]),
 
-  /* ---------- School ---------- */
-  thing("book", "school", M.book.src, "Book", [
+  /* ---------- School: each where it is used at school ---------- */
+  thing("book", "school", "/media/school/at-school/book.webp", "Book", [
     step("What is this?", "This is book"),
     step("What use?", "Book for reading"),
+  ]),
+  thing("notebook", "school", "/media/school/notebook.webp", "Notebook", [
+    step("What is this?", "This is notebook"),
+    step("What use?", "Notebook for writing"),
   ]),
   thing("pencil", "school", "/media/school/pencil.webp", "Pencil", [
     step("What is this?", "This is pencil"),
     step("What use?", "Pencil for writing"),
   ]),
-  thing("school-bag", "school", M.bag.src, "School bag", [
-    step("What is this?", "This is bag"),
-    step("What use?", "Bag for books"),
+  thing("pen", "school", "/media/school/pen.webp", "Pen", [
+    step("What is this?", "This is pen"),
+    step("What use?", "Pen for writing"),
   ]),
   thing("eraser", "school", "/media/school/eraser.webp", "Eraser", [
     step("What is this?", "This is eraser"),
+  ]),
+  thing("sharpener", "school", "/media/school/sharpener.webp", "Sharpener", [
+    step("What is this?", "This is sharpener"),
+    step("What use?", "Sharpener for pencil"),
+  ]),
+  thing("scale", "school", "/media/school/scale.webp", "Scale", [
+    step("What is this?", "This is scale"),
+    step("What use?", "Scale for drawing lines"),
+  ]),
+  thing("crayons", "school", "/media/school/crayons.webp", "Crayons", [
+    step("What is this?", "This is crayons"),
+    step("What use?", "Crayons for coloring"),
+  ]),
+  thing("pencil-box", "school", "/media/school/pencil-box.webp", "Pencil box", [
+    step("What is this?", "This is pencil box"),
+    step("What use?", "Pencil box for pencils"),
+  ]),
+  thing("school-bag", "school", "/media/school/at-school/bag.webp", "School bag", [
+    step("What is this?", "This is bag"),
+    step("What use?", "Bag for books"),
+  ]),
+  thing("lunch-box", "school", "/media/school/lunch-box.webp", "Lunch box", [
+    step("What is this?", "This is lunch box"),
+    step("What use?", "Lunch box for food"),
+  ]),
+  thing("blackboard", "school", "/media/school/blackboard.webp", "Blackboard", [
+    step("What is this?", "This is blackboard"),
+    step("What use?", "Blackboard for writing"),
   ]),
 
   /* ---------- Clothes ---------- */
