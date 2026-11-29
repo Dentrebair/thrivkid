@@ -17,6 +17,8 @@ export interface EngineProps<T> {
    * it opens, shown above the buttons. Both come from the LessonPlayer (it owns the item list).
    */
   skipTo?: { button: ReactNode; panel: ReactNode };
+  /** The child needed help with this item (spelling: a wrong letter or Show on the last step). */
+  onMissed?: () => void;
 }
 
 /** Resolve teaching text at the parent's chosen language level. */

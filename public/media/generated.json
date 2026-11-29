@@ -2482,5 +2482,509 @@
    "/media/places/school.webp"
   ],
   "date": "2026-11-28"
+ },
+ "/media/animals/buffalo.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black water buffalo standing, side view, beside a green paddy field in Tamil Nadu. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/butterfly.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a butterfly with orange and black wings resting with its wings open on a flower, photographed close up, in a garden. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/donkey.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a grey donkey standing, side view, beside a quiet street in a Tamil Nadu town. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/fish.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one orange goldfish swimming in a clear round glass fish bowl with clean water, on a table in a South Indian home living room. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/frog.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a green frog sitting, on a wet stone at the edge of a pond. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/goat.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a brown and white Indian goat standing, side view, beside a quiet village road in Tamil Nadu. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/horse.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a brown horse standing calmly, side view, on the sand of Marina Beach in Chennai in the early morning, the sea behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/lion.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a lion standing, side view, in a zoo enclosure with grass and rocks, like the Vandalur zoo in Chennai. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/monkey.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a bonnet macaque monkey sitting, on a low stone wall under a big tree in Tamil Nadu. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/rabbit.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white rabbit sitting, on green grass in a home garden. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/sheep.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white sheep standing, side view, on a grassy field at the edge of a Tamil Nadu village. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/squirrel.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of an Indian palm squirrel with three pale stripes on its back, sitting, side view, on a tree trunk in a Chennai garden. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/tiger.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tiger walking, side view, in a zoo enclosure with grass and trees, like the Vandalur zoo in Chennai. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/animals/tortoise.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tortoise walking, side view, on green grass in a garden. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/birds/crow.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a black Indian house crow with a grey neck, perched, side view, on the compound wall of a Chennai house, a tree behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/birds/duck.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white duck standing, side view, at the grassy edge of a village pond in Tamil Nadu. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/birds/parrot.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a green rose-ringed parakeet with a red beak, perched, side view, on a tree branch in a Chennai garden. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/birds/peacock.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a peacock standing with its long tail closed, side view, on grass at the edge of a Tamil Nadu village field. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/belt.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one brown leather belt for a child, coiled, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/pyjama.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of light-blue cotton pyjama trousers for a child, laid flat, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/raincoat.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a yellow children's raincoat with a hood, hanging on a wall hook, by the front door of a South Indian home, the doorstep and a white kolam softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/sandals.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of brown children's sandals, by the front door of a South Indian home, the doorstep and a white kolam softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/skirt.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain blue cotton skirt for a girl, on a wooden hanger hooked on an open cupboard door in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/clothes/sweater.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a red knitted woollen sweater for a child, laid flat, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/biscuit.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of four round plain biscuits on a small steel plate, no writing on them, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/butter.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a block of yellow butter on a small steel plate, on the grey granite kitchen counter of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/chutney.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of white coconut chutney, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/curd.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of thick white curd, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/rasam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of hot tomato rasam, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/sambar.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a stainless-steel bowl of sambar with pieces of vegetables, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/food/tea.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small clear glass of milky tea (chai), on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/fruits/amla.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of three whole pale green Indian gooseberries (amla, nellikai), photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/fruits/dates.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of five dark brown dates in a small heap, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/fruits/jackfruit.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one whole green spiky jackfruit lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/fruits/muskmelon.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one whole muskmelon with netted beige-orange skin lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/fruits/sapota.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one whole brown sapota (chikoo) fruit, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/blanket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a neatly folded checked cotton blanket, laid neatly on the bed in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/bowl.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one empty stainless-steel bowl, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/broom.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a soft grass broom (thudappam) leaning against the wall, in the corner of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/bucket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one blue plastic bucket, in a South Indian home bathroom: white tiles and a washbasin, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/clock.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a round white wall clock with black hands and plain marks instead of numbers, on the light-cream wall of a South Indian home living room. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/comb.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one black plastic hair comb, on a wooden dressing table in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/fan.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white ceiling fan with three blades, seen from below, on the ceiling of a South Indian home living room. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/glass.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one clear drinking glass filled with water, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/lamp.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a brass oil lamp (kuthu vilakku) with one small lit flame, on a low wooden stand in a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/mat.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a woven straw floor mat (korai paai) rolled out flat, on the floor of a South Indian home living room. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/mirror.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a rectangular mirror with a wooden frame on the wall, above the washbasin in a South Indian home bathroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/toothbrush.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one toothbrush with a blue handle standing in a small cup, on the edge of the washbasin in a South Indian home bathroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/tumbler.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one stainless-steel drinking tumbler, on the dining table of a South Indian home, seen from slightly above. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/household/window.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a window with green-painted iron grills and open wooden shutters, daylight and a tree outside, in a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/bell.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a brass school hand bell with a wooden handle, on the teacher's table in a South Indian primary-school classroom; the chalkboard behind is completely blank, with no charts or posters on the walls. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/chalk.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of four white chalk sticks, on the ledge under a black chalkboard in a South Indian primary-school classroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/desk.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a wooden classroom desk with its attached bench, empty, in a South Indian primary-school classroom, other desks softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/glue.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one white glue bottle with an orange cap, no writing or label, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/scissors.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a pair of small child's safety scissors with blue handles, on a wooden desk in a South Indian primary-school classroom, seen from slightly above, the classroom softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/school/uniform.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a school uniform for a boy: white shirt and navy-blue shorts together on one hanger, hooked on an open cupboard door in a South Indian home bedroom. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/beetroot.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one whole dark red beetroot with short leaf stalks lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/chilli.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of three fresh green chillies side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/drumstick.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of three long green drumsticks (moringa pods) side by side lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/garlic.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one whole white garlic bulb, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/ginger.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one piece of fresh ginger root, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/mint.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one small bunch of fresh green mint leaves (pudina) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/peas.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of a few fresh green pea pods, one pod split open showing the round green peas, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vegetables/spinach.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one bunch of fresh green spinach leaves (keerai) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/ambulance.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white ambulance with a red stripe and a red cross on the side, side-front view, no words on it, driving in its lane on a Chennai road. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/boat.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a wooden fishing boat painted plain blue, side view, no letters, numbers or names painted anywhere on it, pulled up on the sand of a Chennai beach, the sea behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/helicopter.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white and blue helicopter flying, side view, in a clear blue sky over Chennai rooftops. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/jeep.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a dark green open jeep (like a Mahindra Thar), side-front view, parked at the side of a Chennai road. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/metro.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a modern blue and white Chennai Metro train, side-front view, running on an elevated track above a Chennai road, seen from street level. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/ship.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a large cargo ship, side view, at sea off the Chennai coast on a calm day. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/tractor.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a plain red tractor, side view, no brand name, model number, badge or lettering anywhere on it, on a mud road beside green paddy fields in Tamil Nadu. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
+ },
+ "/media/vehicles/van.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white passenger van (like a Maruti Eeco), side-front view, parked at the kerb of a quiet Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-11-29"
  }
 }

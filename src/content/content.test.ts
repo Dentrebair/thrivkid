@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { resolveText } from "../engine/text";
 import type { LessonItem, Media, TeachingText } from "../engine/types";
 import { categories, items, modes } from "./index";
+import { MY_WORDS, cleanWord } from "./myWords";
+import { SPELL_COMPLEX, SPELL_SIMPLE } from "./items/spelling";
 
 function allMedia(item: LessonItem): Media[] {
   switch (item.kind) {
@@ -12,6 +14,8 @@ function allMedia(item: LessonItem): Media[] {
     case "instruction":
     case "sequence":
       return [...(item.promptMedia ?? []), ...[item.demonstration].flat()];
+    case "spelling":
+      return item.image ? [item.image] : [];
   }
 }
 
@@ -25,6 +29,8 @@ function allText(item: LessonItem): TeachingText[] {
       return [item.command];
     case "sequence":
       return [item.command, ...item.steps];
+    case "spelling":
+      return [item.word];
   }
 }
 
@@ -53,7 +59,8 @@ describe("content", () => {
   it("gives every category at least one item, or categories inside it", () => {
     const used = new Set(items.map((i) => i.categoryId));
     const parents = new Set(categories.map((c) => c.parentId).filter(Boolean));
-    expect(categories.filter((c) => !used.has(c.id) && !parents.has(c.id)).map((c) => c.id)).toEqual([]);
+    // "My words" is filled by the parent on the device.
+    expect(categories.filter((c) => !used.has(c.id) && !parents.has(c.id) && c.id !== MY_WORDS).map((c) => c.id)).toEqual([]);
   });
 
   it("gives recognition items at least one step and sequences at least two", () => {
@@ -110,6 +117,18 @@ describe("content", () => {
     for (const item of items) {
       if (item.kind === "spatial") {
         expect(resolveText(item.answer, 1).toLowerCase(), item.id).toMatch(new RegExp(`\\b${item.concept}\\b`));
+      }
+    }
+  });
+
+  it("spells with lowercase letters a–z only, at the right level", () => {
+    for (const item of items) {
+      if (item.kind === "spelling") {
+        expect(cleanWord(item.word), item.id).toBe(item.word);
+        expect(item.word.length, item.id).toBeGreaterThan(1);
+        // Simple: 3 to 5 letters. Complex: 6 or more.
+        if (item.categoryId.startsWith(`${SPELL_SIMPLE}-`)) expect(item.word.length, item.id).toBeLessThanOrEqual(5);
+        if (item.categoryId.startsWith(`${SPELL_COMPLEX}-`)) expect(item.word.length, item.id).toBeGreaterThanOrEqual(6);
       }
     }
   });

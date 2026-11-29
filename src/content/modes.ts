@@ -7,5 +7,6 @@ export const modes: Mode[] = [
   // Where is it?, Put it and Do this, together: all about where things are and where they go.
   { id: "positions", title: "Positions", example: "Bottle under table", cover: img("/media/positions/under/bottle-under-table.webp", "Bottle under table") },
   { id: "people-places", title: "People & Places", example: "This is doctor", cover: img("/media/occupations/doctor.webp", "Doctor") },
+  { id: "spelling", title: "Spelling", example: "apple", cover: img("/media/fruits/apple.webp", "Apple") },
   { id: "actions", title: "Actions", example: "Boy running", cover: img("/media/actions/boy-running.webp", "Boy running") },
 ];

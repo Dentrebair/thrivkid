@@ -112,7 +112,18 @@ export interface SequenceItem extends ItemBase {
   steps: TeachingText[];
 }
 
-export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem;
+/**
+ * Spell a word: copy it → fill the missing letters → spell it from the picture alone.
+ * Without a photo the last step is "from the sound": the app says the word.
+ */
+export interface SpellingItem extends ItemBase {
+  kind: "spelling";
+  /** Lowercase letters a–z only. */
+  word: string;
+  image?: Media;
+}
+
+export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem | SpellingItem;
 export type LessonKind = LessonItem["kind"];
 
 /* ---------- Navigation ---------- */

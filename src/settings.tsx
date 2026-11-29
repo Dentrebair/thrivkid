@@ -8,16 +8,37 @@ export interface Settings {
   practiceLength: number;
   /** Show the parent guide (one worked example) before each category's lesson. */
   showGuide: boolean;
+  /** Spelling: letters on the tiles that are not in the word (0 = only the word's letters). */
+  spellingExtras: number;
+  /** Spelling: the phone says each letter as it is placed, and the word when it is done. */
+  spellingVoice: boolean;
+  /** Spelling: CAPITAL letters instead of small ones. */
+  spellingCapitals: boolean;
+  /** Spelling: build it from tiles then type it, or type it only (a quick test). */
+  spellingSteps: "both" | "type";
 }
 
-export const DEFAULT_SETTINGS: Settings = { languageLevel: 1, shuffle: false, practiceLength: 10, showGuide: true };
+export const DEFAULT_SETTINGS: Settings = {
+  languageLevel: 1,
+  shuffle: false,
+  practiceLength: 10,
+  showGuide: true,
+  spellingExtras: 2,
+  spellingVoice: true,
+  spellingCapitals: false,
+  spellingSteps: "both",
+};
 
 const STORAGE_KEY = "visual-learning.settings.v1";
 
 function load(): Settings {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? { ...DEFAULT_SETTINGS, ...JSON.parse(raw) } : DEFAULT_SETTINGS;
+    if (!raw) return DEFAULT_SETTINGS;
+    const saved = { ...DEFAULT_SETTINGS, ...JSON.parse(raw) };
+    // Earlier versions saved "all" / "picture".
+    if (saved.spellingSteps !== "both" && saved.spellingSteps !== "type") saved.spellingSteps = saved.spellingSteps === "picture" ? "type" : "both";
+    return saved;
   } catch {
     return DEFAULT_SETTINGS;
   }

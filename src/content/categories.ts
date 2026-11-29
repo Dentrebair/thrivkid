@@ -1,5 +1,6 @@
 import type { Category } from "../engine/types";
 import { img } from "./helpers";
+import { spellingCategories } from "./items/spelling";
 
 /**
  * Add a category here, then add items with its id.
@@ -10,6 +11,7 @@ export const categories: Category[] = [
   { id: "vegetables", title: "Vegetables", modeId: "learn", group: "Things" },
   { id: "fruits", title: "Fruits", modeId: "learn", group: "Things" },
   { id: "animals", title: "Animals", modeId: "learn", group: "Things" },
+  { id: "birds", title: "Birds", modeId: "learn", group: "Things" },
   { id: "vehicles", title: "Vehicles", modeId: "learn", group: "Things" },
   { id: "furniture", title: "Furniture", modeId: "learn", group: "Things" },
   { id: "household", title: "Household", modeId: "learn", group: "Things" },
@@ -43,6 +45,11 @@ export const categories: Category[] = [
   { id: "occupations", title: "Occupations", modeId: "people-places", group: "Environment" },
   { id: "places", title: "Places", modeId: "people-places", group: "Environment" },
   { id: "rooms", title: "Rooms in House", modeId: "people-places", group: "Environment" },
+
+  // Spelling: Simple and Complex folders (see items/spelling.ts), then the parent's own words
+  ...spellingCategories,
+  // Filled by the parent on this device (see myWords.ts).
+  { id: "my-words", title: "My words", modeId: "spelling" },
 
   // Actions
   { id: "actions", title: "Actions", modeId: "actions" },

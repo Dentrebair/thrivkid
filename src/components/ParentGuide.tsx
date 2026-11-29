@@ -2,6 +2,7 @@ import { getCategory, itemsForCategory } from "../content";
 import { usePrimaryKey } from "../engine/hooks";
 import type { LessonItem, Media } from "../engine/types";
 import { useTeachingText } from "../lessons/shared";
+import { useSettings, type Settings } from "../settings";
 import { MediaView } from "./MediaView";
 import { PrimaryButton } from "./LessonStage";
 
@@ -18,18 +19,21 @@ interface Row {
  */
 export function ParentGuide({ categoryId, onClose, closeLabel }: { categoryId: string; onClose: () => void; closeLabel: string }) {
   const t = useTeachingText();
+  const { settings } = useSettings();
   usePrimaryKey(onClose, { overlay: true });
   const category = getCategory(categoryId);
   const example = itemsForCategory(categoryId)[0];
   if (!example) return null;
 
-  const { picture, rows } = describe(example, t);
+  const { picture, rows, tip } = describe(example, t, settings);
 
   return (
     <div className="guide">
       <div className="guide-body">
         <h2 className="guide-title">How to teach {category?.title ?? "this lesson"}</h2>
-        <p className="guide-tip">For you, the parent: the child sees only the picture. Say the words out loud, wait for the child to answer, then tap the button.</p>
+        <p className="guide-tip">
+          {tip ?? "For you, the parent: the child sees only the picture. Say the words out loud, wait for the child to answer, then tap the button."}
+        </p>
 
         <div className="guide-example">
           {picture && (
@@ -55,7 +59,7 @@ export function ParentGuide({ categoryId, onClose, closeLabel }: { categoryId: s
   );
 }
 
-function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>): { picture?: Media; rows: Row[] } {
+function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, settings: Settings): { picture?: Media; rows: Row[]; tip?: string } {
   switch (item.kind) {
     case "recognition":
       return {
@@ -94,5 +98,22 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>): { pi
           { action: "Tap Show Me, then Next Step", words: item.steps.map(t).join(" → ") },
         ],
       };
+    case "spelling": {
+      const w = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
+      const from = item.image ? "Show the picture" : "The phone says the word";
+      return {
+        picture: item.image,
+        tip: "For you, the parent: let the child place the letters. Only the right next letter stays; a wrong one just wiggles. Tap Show if the child needs the word, and Hear to say it again.",
+        rows: [
+          ...(settings.spellingSteps === "both"
+            ? [
+                { action: `${from}. Build it: the child picks the right letters from the mixed tiles` },
+                { action: "Tap Next. Type it: only the empty boxes and a keyboard, no clues" },
+              ]
+            : [{ action: `${from}. Type it: only the empty boxes and a keyboard, no clues` }]),
+          { action: "Tap Show if the child is stuck, then the button to move on", words: w },
+        ],
+      };
+    }
   }
 }

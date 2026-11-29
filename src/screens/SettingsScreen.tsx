@@ -1,6 +1,7 @@
 import { items } from "../content";
 import { resolveText } from "../engine/text";
 import type { LanguageLevel } from "../engine/types";
+import { speechSupported } from "../engine/speech";
 import { navigate } from "../router";
 import { useSettings } from "../settings";
 
@@ -11,6 +12,7 @@ const LEVELS: { level: LanguageLevel; name: string }[] = [
 ];
 
 const PRACTICE_LENGTHS = [5, 10, 20];
+const SPELLING_EXTRAS = [0, 2, 4];
 
 /** Example sentence for each level, taken from the real potato content. */
 function exampleFor(level: LanguageLevel): string {
@@ -83,6 +85,59 @@ export function SettingsScreen() {
             </button>
           ))}
         </div>
+      </fieldset>
+
+      <fieldset className="setting">
+        <legend>Spelling</legend>
+        <p className="setting-label">Extra letters on the tiles</p>
+        <div className="chips">
+          {SPELLING_EXTRAS.map((n) => (
+            <button
+              key={n}
+              type="button"
+              className={`chip${settings.spellingExtras === n ? " on" : ""}`}
+              aria-pressed={settings.spellingExtras === n}
+              onClick={() => update({ spellingExtras: n })}
+            >
+              {n === 0 ? "None" : n}
+            </button>
+          ))}
+        </div>
+        <p className="setting-label">Steps</p>
+        <div className="chips">
+          {(
+            [
+              ["both", "Build it from tiles, then type it"],
+              ["type", "Type it only (a quick test)"],
+            ] as const
+          ).map(([value, name]) => (
+            <button
+              key={value}
+              type="button"
+              className={`chip${settings.spellingSteps === value ? " on" : ""}`}
+              aria-pressed={settings.spellingSteps === value}
+              onClick={() => update({ spellingSteps: value })}
+            >
+              {name}
+            </button>
+          ))}
+        </div>
+        <label className={`option${settings.spellingVoice ? " on" : ""}`}>
+          <input type="checkbox" checked={settings.spellingVoice} onChange={(e) => update({ spellingVoice: e.target.checked })} />
+          <span className="option-name">Say each letter and the word</span>
+        </label>
+        <label className={`option${settings.spellingCapitals ? " on" : ""}`}>
+          <input type="checkbox" checked={settings.spellingCapitals} onChange={(e) => update({ spellingCapitals: e.target.checked })} />
+          <span className="option-name">Use capital letters</span>
+        </label>
+        <p className="hint">
+          {speechSupported
+            ? "The voice is the phone's own. A real keyboard works in both steps."
+            : "This browser has no voice, so spelling stays silent. A real keyboard always works."}
+        </p>
+        <button type="button" className="link-btn" onClick={() => navigate("/my-words")}>
+          My spelling words ›
+        </button>
       </fieldset>
 
       <div className="settings-footer">

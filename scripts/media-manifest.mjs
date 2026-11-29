@@ -22,7 +22,7 @@ export async function loadManifest() {
     if (item.kind === "recognition") {
       add(item.image, tag);
       item.learningSteps.forEach((s) => add(s.media, tag));
-    } else if (item.kind === "spatial") {
+    } else if (item.kind === "spatial" || item.kind === "spelling") {
       add(item.image, tag);
     } else {
       (item.promptMedia ?? []).forEach((m) => add(m, tag));

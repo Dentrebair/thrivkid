@@ -50,9 +50,10 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 
 | Home card | Engine | Example |
 |---|---|---|
-| Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable*. **Food** opens like a folder: Everyday food, Breakfast, Lunch, Dinner, Snacks, Juices |
+| Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable*. Birds: crow, parrot, duck (*Crow is bird*). **Food** opens like a folder: Everyday food, Breakfast, Lunch, Dinner, Snacks, Juices |
 | Positions | `SpatialLesson`, `InstructionLesson`, `SequenceLesson` | **Where is it?** picture → Show → *Bottle under table* (position word highlighted) · **Put it** *Keep bottle on table* · **Do this** *Keep cup in kitchen*, *Keep towel in bathroom*, *Take clothes and keep in cupboard* |
-| People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is helping people?* → *Doctor is helping people* |
+| People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is giving medicine?* → *Doctor is giving medicine* |
+| Spelling | `SpellingLesson` | apple photo → build *apple* from mixed letter tiles → type it with no clues. **Simple** (3–5 letters) and **Complex** (6 or more) open like folders, each with Fruits, Vegetables, Animals & birds, Vehicles, Home things, School, Clothes and Food; plus **My words** (the parent's own, kept on the device) |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
 | Random Practice | any | a shuffled mix from the modes you pick |
 
@@ -62,7 +63,7 @@ On every screen the sentence sits **above** the picture (its space is kept while
 
 Occupations always follow the same pattern: name the profession (*This is nurse*), where they work, with the person at that place (*Where work?* → *Nurse works hospital*), then who is doing the job in the picture (*Who is checking temperature?* → *Nurse is checking temperature*). Only jobs a child in Chennai sees in everyday life. People in commands are *man* and *woman* (*Come to man*), not family names.
 
-## The four engines
+## The five engines
 
 Each item has a `kind`, and that alone picks the engine. There is no component per topic.
 
@@ -70,6 +71,7 @@ Each item has a `kind`, and that alone picks the engine. There is no component p
 - **spatial**: picture, one question (asked aloud, listed in the guide), one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
 - **instruction**: optional `promptMedia` (the object and destination); the parent says the command. **Show Me** reveals the command and the `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take cup" → "Go to kitchen" → "Keep cup on counter"), or a single GIF/video. **Again** replays it.
 - **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
+- **spelling**: a `word` (lowercase a–z) and an optional photo. Two steps on the same photo (or from the sound when there is no photo): **build it** (mixed letter tiles: the word's letters plus a few others; the child picks the right ones), then **type it** (only the empty boxes and a plain on-screen keyboard, nothing picked out). Letters are never pre-filled. A real keyboard works in both steps. Only the right next letter stays; a wrong one wiggles, with no cross, buzzer or timer. **Show** fills the word in. The phone's own voice (Indian English when installed) says each letter and the word; **Hear** repeats it. A word with a wrong letter or Show on the last step counts as missed, and the end screen offers **Practise missed words**. Parent settings: extra letters on the tiles (0/2/4), both steps or type it only (a quick test), voice on/off, capital letters. **My words** (Parent settings → My spelling words, or Spelling → Edit my words): type a word, pick a photo from the app's library or none; stored in this browser only.
 
 The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
 

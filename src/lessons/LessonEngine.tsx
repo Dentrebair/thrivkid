@@ -3,6 +3,7 @@ import { InstructionLesson } from "./InstructionLesson";
 import { RecognitionLesson } from "./RecognitionLesson";
 import { SequenceLesson } from "./SequenceLesson";
 import { SpatialLesson } from "./SpatialLesson";
+import { SpellingLesson } from "./SpellingLesson";
 import type { EngineProps } from "./shared";
 
 /** Picks the engine from the item's `kind`. The only place that branches on lesson type. */
@@ -17,5 +18,7 @@ export function LessonEngine(props: EngineProps<LessonItem>) {
       return <InstructionLesson {...props} item={item} />;
     case "sequence":
       return <SequenceLesson {...props} item={item} />;
+    case "spelling":
+      return <SpellingLesson {...props} item={item} />;
   }
 }

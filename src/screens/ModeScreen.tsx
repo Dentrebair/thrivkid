@@ -1,5 +1,6 @@
 import { CoverImage } from "../components/MediaView";
 import { categoriesForMode, childCategories, getCategory, getMode, itemsUnder } from "../content";
+import { MY_WORDS } from "../content/myWords";
 import { itemPicture } from "../engine/picture";
 import type { Category } from "../engine/types";
 import { navigate } from "../router";
@@ -28,6 +29,11 @@ export function ModeScreen({ modeId, parentId }: { modeId: string; parentId?: st
           ‹ {parent ? mode.title : "Home"}
         </button>
         <h1 className="page-title">{parent ? parent.title : mode.title}</h1>
+        {modeId === "spelling" && (
+          <button type="button" className="link-btn" onClick={() => navigate("/my-words")}>
+            Edit my words
+          </button>
+        )}
       </header>
 
       {[...groups].map(([group, list]) => (
@@ -42,14 +48,19 @@ export function ModeScreen({ modeId, parentId }: { modeId: string; parentId?: st
                   key={c.id}
                   type="button"
                   className="tile"
-                  onClick={() => navigate(opensFolder ? `/mode/${modeId}/${c.id}` : `/learn/${c.id}`)}
+                  // An empty "My words" opens the list to fill instead of an empty lesson.
+                  onClick={() =>
+                    navigate(opensFolder ? `/mode/${modeId}/${c.id}` : c.id === MY_WORDS && !items.length ? "/my-words" : `/learn/${c.id}`)
+                  }
                 >
                   <span className="tile-photo">
                     <CoverImage media={c.cover ?? itemPicture(items[0])} />
                   </span>
                   <span className="tile-body">
                     <span className="tile-title">{c.title}</span>
-                    <span className="tile-count">{items.length === 1 ? "1 lesson" : `${items.length} lessons`}</span>
+                    <span className="tile-count">
+                      {c.id === MY_WORDS && !items.length ? "Add words" : items.length === 1 ? "1 lesson" : `${items.length} lessons`}
+                    </span>
                   </span>
                 </button>
               );

@@ -1132,3 +1132,330 @@ section:first-of-type .group-title {
     font-size: var(--text-teach-step);
   }
 }
+
+/* ---------- Spelling: slots for the word, then letter tiles or a keyboard ---------- */
+
+.setting-label {
+  margin: var(--space-md) 0 var(--space-xs);
+  font-size: var(--text-md);
+  font-weight: 500;
+  color: var(--color-ink-2);
+}
+
+.spell {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+  max-width: 900px;
+}
+
+/* One box per letter, in the teaching face. The next box to fill has a mint floor. */
+.spell-slots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+  width: 100%;
+}
+
+.slot {
+  flex: 0 1 64px;
+  min-width: 0;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule), inset 0 -3px 0 var(--color-rule);
+  font-family: var(--font-teach);
+  font-weight: 700;
+  font-size: clamp(2rem, 1.4rem + 2vw, 2.75rem);
+  line-height: 1;
+  color: var(--color-ink);
+}
+
+.slot.next {
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-accent), inset 0 -4px 0 var(--color-accent);
+}
+
+.slot.filled {
+  background: var(--color-paper-2);
+}
+
+.spell-slots.done .slot {
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-accent);
+}
+
+/* Tiles: big moulded keys the child taps. A used tile keeps its place, so nothing jumps. */
+.letter-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.letter-tile,
+.key {
+  border: 0;
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-teach);
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule), 0 var(--press-depth) 0 var(--color-rule);
+  touch-action: manipulation;
+  user-select: none;
+  transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+}
+
+.letter-tile {
+  width: 72px;
+  height: 72px;
+  font-size: 2.5rem;
+}
+
+.letter-tile:hover:not(:disabled),
+.key:hover {
+  background: var(--color-hover-ground);
+}
+
+.letter-tile:active:not(:disabled),
+.key:active {
+  transform: translateY(var(--press-depth));
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule);
+}
+
+.letter-tile:disabled {
+  cursor: default;
+}
+
+.letter-tile.used {
+  visibility: hidden;
+}
+
+/* A wrong letter: a small sideways wiggle, nothing red, no sound. */
+.nudge {
+  animation: nudge 360ms var(--ease-out);
+}
+
+@keyframes nudge {
+  20% {
+    transform: translateX(-5px);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+  80% {
+    transform: translateX(-2px);
+  }
+}
+
+/* On-screen keyboard: QWERTY like the real one, every key the same (no clues). */
+.keys {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+
+.keys-row {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+  width: 100%;
+}
+
+.key {
+  flex: 0 1 60px;
+  min-width: 0;
+  height: 44px;
+  font-size: 1.6rem;
+}
+
+
+/* Short screens (a phone on its side): smaller boxes so the photo keeps some room. */
+@media (max-height: 700px) {
+  .slot {
+    height: 56px;
+  }
+  .letter-tile {
+    width: 56px;
+    height: 56px;
+    font-size: 2rem;
+  }
+  .key {
+    height: 40px;
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .letter-tile {
+    width: 56px;
+    height: 56px;
+    font-size: 2rem;
+  }
+  .keys-row,
+  .keys {
+    gap: var(--space-2xs);
+  }
+}
+
+/* ---------- My spelling words (parent screen) ---------- */
+
+.field {
+  display: grid;
+  gap: var(--space-2xs);
+}
+
+.text-input {
+  min-height: var(--tap);
+  padding: 0 var(--space-md);
+  border: 0;
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule);
+  font-family: var(--font-teach);
+  font-size: var(--text-xl);
+  color: var(--color-ink);
+}
+
+.text-input:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.photo-pick {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: var(--space-xs);
+  max-height: 320px;
+  margin-bottom: var(--space-md);
+  padding: var(--space-2xs);
+  overflow-y: auto;
+}
+
+.photo-choice {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-input);
+  overflow: hidden;
+  background: var(--color-photo-well);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule);
+  color: var(--color-ink-2);
+  font-size: var(--text-sm);
+}
+
+.photo-choice .tile-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-choice.on {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 1px;
+}
+
+.my-words-list {
+  margin: 0 0 var(--space-md);
+  padding: 0;
+  list-style: none;
+}
+
+.my-words-list li {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-xs) 0;
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.my-word-photo {
+  position: relative;
+  width: 72px;
+  height: 54px;
+  border-radius: var(--radius-input);
+  overflow: hidden;
+  background: var(--color-photo-well);
+}
+
+.my-word-photo .tile-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.my-word {
+  font-family: var(--font-teach);
+  font-weight: 700;
+  font-size: var(--text-xl);
+}
+
+/* Phone on its side: the board sits in the right column with the word and buttons, so it shrinks. */
+@media (orientation: landscape) and (max-height: 540px) {
+  .stage:has(.spell) {
+    gap: var(--space-xs);
+    grid-template-rows: auto auto auto;
+    align-content: center;
+  }
+  .spell {
+    grid-column: 2;
+    grid-row: 2;
+    gap: var(--space-xs);
+  }
+  .slot {
+    height: 44px;
+    font-size: 1.6rem;
+  }
+  .letter-tiles {
+    gap: var(--space-xs);
+  }
+  .letter-tile {
+    width: 44px;
+    height: 44px;
+    font-size: 1.6rem;
+  }
+  .keys,
+  .keys-row {
+    gap: var(--space-2xs);
+  }
+  .key {
+    height: 32px;
+    font-size: 1.1rem;
+  }
+  /* Four buttons (Back, Hear, Skip to, Show) share the right column. */
+  .stage:has(.spell) .stage-actions {
+    gap: var(--space-xs);
+  }
+  .stage:has(.spell) .btn {
+    min-height: var(--tap-sm);
+    padding: 0 var(--space-sm);
+  }
+  .stage:has(.spell) .btn-primary {
+    min-width: 5.5rem;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) and (max-width: 720px) {
+  .stage:has(.spell) .btn {
+    padding: 0 var(--space-xs);
+  }
+  .stage:has(.spell) .btn-primary {
+    min-width: 4.5rem;
+  }
+}
+
+/* Spelling has no sentence line above the photo, so the photo takes that space. */
+.stage:has(.spell) {
+  gap: var(--space-sm);
+}

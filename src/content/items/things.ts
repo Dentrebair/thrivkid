@@ -201,6 +201,23 @@ export const thingItems: RecognitionItem[] = [
     step("What is hen?", "Hen is bird"),
   ]),
 
+  /* ---------- Birds ---------- */
+  thing("crow", "birds", "/media/birds/crow.webp", "Crow", [
+    step("What is this?", "This is crow"),
+    step("What color?", "Crow is black color"),
+    step("What is crow?", "Crow is bird"),
+  ]),
+  thing("parrot", "birds", "/media/birds/parrot.webp", "Parrot", [
+    step("What is this?", "This is parrot"),
+    step("What color?", "Parrot is green color"),
+    step("What is parrot?", "Parrot is bird"),
+  ]),
+  thing("duck", "birds", "/media/birds/duck.webp", "Duck", [
+    step("What is this?", "This is duck"),
+    step("What color?", "Duck is white color"),
+    step("What is duck?", "Duck is bird"),
+  ]),
+
   /* ---------- Vehicles ---------- */
   thing("car", "vehicles", "/media/vehicles/car.webp", "Car", [
     step("What is this?", "This is car"),

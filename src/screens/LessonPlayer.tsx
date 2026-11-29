@@ -22,8 +22,11 @@ const SKIP_BUTTON_ID = "skip-to";
 const SKIP_PANEL_ID = "skip-to-panel";
 
 /** Runs a list of items of any kind, one after another. Parent controls every step. */
-export function LessonPlayer({ title, items, onClose, onRestart, guideFirst }: Props) {
+export function LessonPlayer({ title, items: allItems, onClose, onRestart, guideFirst }: Props) {
   const { settings } = useSettings();
+  // "Practise missed" narrows the run to the items the child needed help with.
+  const [items, setItems] = useState(allItems);
+  const [missed, setMissed] = useState<string[]>([]);
   const [index, setIndex] = useState(0);
   const [done, setDone] = useState(items.length === 0);
   const fullscreen = useFullscreen();
@@ -88,7 +91,18 @@ export function LessonPlayer({ title, items, onClose, onRestart, guideFirst }: P
       </header>
 
       {done ? (
-        <DoneScreen empty={items.length === 0} onAgain={onRestart} onClose={onClose} />
+        <DoneScreen
+          empty={items.length === 0}
+          missed={missed.length}
+          onAgain={onRestart}
+          onClose={onClose}
+          onMissed={() => {
+            setItems(items.filter((i) => missed.includes(i.id)));
+            setMissed([]);
+            setIndex(0);
+            setDone(false);
+          }}
+        />
       ) : (
         <>
           {guide && (
@@ -102,6 +116,7 @@ export function LessonPlayer({ title, items, onClose, onRestart, guideFirst }: P
               finishLabel={finishLabel}
               skipTo={skipTo}
               onFinish={() => (isLast ? setDone(true) : goTo(index + 1))}
+              onMissed={() => setMissed((m) => (m.includes(item.id) ? m : [...m, item.id]))}
               onBack={index > 0 ? () => goTo(index - 1) : undefined}
             />
           </div>
@@ -111,8 +126,20 @@ export function LessonPlayer({ title, items, onClose, onRestart, guideFirst }: P
   );
 }
 
-function DoneScreen({ empty, onAgain, onClose }: { empty: boolean; onAgain: () => void; onClose: () => void }) {
-  usePrimaryKey(empty ? onClose : onAgain);
+function DoneScreen({
+  empty,
+  missed,
+  onAgain,
+  onClose,
+  onMissed,
+}: {
+  empty: boolean;
+  missed: number;
+  onAgain: () => void;
+  onClose: () => void;
+  onMissed: () => void;
+}) {
+  usePrimaryKey(empty ? onClose : missed ? onMissed : onAgain);
   return (
     <LessonStage
       variant="answer"
@@ -123,7 +150,14 @@ function DoneScreen({ empty, onAgain, onClose }: { empty: boolean; onAgain: () =
         ) : (
           <>
             <SecondaryButton onClick={onClose}>Close</SecondaryButton>
-            <PrimaryButton onClick={onAgain}>Again</PrimaryButton>
+            {missed > 0 ? (
+              <>
+                <SecondaryButton onClick={onAgain}>All again</SecondaryButton>
+                <PrimaryButton onClick={onMissed}>{missed === 1 ? "Practise 1 missed word" : `Practise ${missed} missed words`}</PrimaryButton>
+              </>
+            ) : (
+              <PrimaryButton onClick={onAgain}>Again</PrimaryButton>
+            )}
           </>
         )
       }

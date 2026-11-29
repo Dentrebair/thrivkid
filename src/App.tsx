@@ -1,3 +1,4 @@
+import { MyWordsScreen } from "./screens/MyWordsScreen";
 import { useState } from "react";
 import { categoriesForMode, childCategories, getCategory, itemsForCategory } from "./content";
 import { shuffle } from "./engine/shuffle";
@@ -35,6 +36,8 @@ export function App() {
       return <SettingsScreen />;
     case "credits":
       return <CreditsScreen />;
+    case "my-words":
+      return <MyWordsScreen />;
     default:
       return <NotFound />;
   }
