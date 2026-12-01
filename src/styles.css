@@ -1197,8 +1197,7 @@ section:first-of-type .group-title {
   gap: var(--space-sm);
 }
 
-.letter-tile,
-.key {
+.letter-tile {
   border: 0;
   border-radius: var(--radius-input);
   background: var(--color-surface);
@@ -1218,13 +1217,11 @@ section:first-of-type .group-title {
   font-size: 2.5rem;
 }
 
-.letter-tile:hover:not(:disabled),
-.key:hover {
+.letter-tile:hover:not(:disabled) {
   background: var(--color-hover-ground);
 }
 
-.letter-tile:active:not(:disabled),
-.key:active {
+.letter-tile:active:not(:disabled) {
   transform: translateY(var(--press-depth));
   box-shadow: 0 0 0 var(--rule-hair) var(--color-rule);
 }
@@ -1254,28 +1251,6 @@ section:first-of-type .group-title {
   }
 }
 
-/* On-screen keyboard: QWERTY like the real one, every key the same (no clues). */
-.keys {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  width: 100%;
-}
-
-.keys-row {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-xs);
-  width: 100%;
-}
-
-.key {
-  flex: 0 1 60px;
-  min-width: 0;
-  height: 44px;
-  font-size: 1.6rem;
-}
 
 
 /* Short screens (a phone on its side): smaller boxes so the photo keeps some room. */
@@ -1288,10 +1263,6 @@ section:first-of-type .group-title {
     height: 56px;
     font-size: 2rem;
   }
-  .key {
-    height: 40px;
-    font-size: 1.3rem;
-  }
 }
 
 @media (max-width: 600px) {
@@ -1299,10 +1270,6 @@ section:first-of-type .group-title {
     width: 56px;
     height: 56px;
     font-size: 2rem;
-  }
-  .keys-row,
-  .keys {
-    gap: var(--space-2xs);
   }
 }
 
@@ -1425,14 +1392,6 @@ section:first-of-type .group-title {
     height: 44px;
     font-size: 1.6rem;
   }
-  .keys,
-  .keys-row {
-    gap: var(--space-2xs);
-  }
-  .key {
-    height: 32px;
-    font-size: 1.1rem;
-  }
   /* Four buttons (Back, Hear, Skip to, Show) share the right column. */
   .stage:has(.spell) .stage-actions {
     gap: var(--space-xs);
@@ -1458,4 +1417,47 @@ section:first-of-type .group-title {
 /* Spelling has no sentence line above the photo, so the photo takes that space. */
 .stage:has(.spell) {
   gap: var(--space-sm);
+}
+
+/* Type step: an invisible text box laid over the letter boxes. Tapping the boxes focuses it, so
+ * the phone opens its own keyboard. No caret, no text, no outline of its own: the mint floor of
+ * the next box shows where the letter goes. */
+.spell-slots {
+  position: relative;
+}
+
+.type-catcher {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  background: transparent;
+  color: transparent;
+  caret-color: transparent;
+  font-size: 16px; /* 16px or more stops phones zooming in when it takes focus */
+  pointer-events: none;
+}
+
+.type-catcher.on {
+  pointer-events: auto;
+  cursor: text;
+}
+
+/* While typing, the boxes say "type here" with a soft ring, since the box itself is invisible. */
+.spell-slots.typing:has(.type-catcher:focus) .slot.next {
+  box-shadow: inset 0 0 0 2px var(--color-accent), inset 0 -4px 0 var(--color-accent);
+}
+
+/* Phone held upright, type step: the boxes sit right under the photo, not at the bottom, so the
+ * phone's own keyboard (which covers the lower part of the screen) never hides them. */
+@media (orientation: portrait) and (max-width: 600px) {
+  .stage:has(.spell-slots.typing) .stage-media {
+    flex: 0 1 auto;
+  }
+  .stage:has(.spell-slots.typing) .spell {
+    margin-bottom: auto;
+  }
 }

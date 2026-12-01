@@ -29,8 +29,17 @@ export function speak(text: string, rate = 0.8): void {
   synth.speak(u);
 }
 
-/** A letter's name ("A" reads as "ay"; a lone lowercase "a" can read as "uh"). */
-export const speakLetter = (letter: string) => speak(letter.toUpperCase(), 0.9);
+/*
+ * Letter names spelled out, so the voice says "ay", "bee", "see". Passing the letter itself
+ * goes wrong both ways: "A" is read as "capital A", and a lone "a" can be read as "uh".
+ */
+const LETTER_NAMES: Record<string, string> = {
+  a: "ay", b: "bee", c: "see", d: "dee", e: "ee", f: "eff", g: "jee", h: "aitch", i: "eye",
+  j: "jay", k: "kay", l: "ell", m: "em", n: "en", o: "oh", p: "pee", q: "cue", r: "ar",
+  s: "ess", t: "tee", u: "you", v: "vee", w: "double you", x: "ex", y: "why", z: "zed",
+};
+
+export const speakLetter = (letter: string) => speak(LETTER_NAMES[letter.toLowerCase()] ?? letter.toLowerCase(), 0.9);
 
 export function stopSpeaking(): void {
   synth?.cancel();

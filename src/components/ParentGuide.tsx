@@ -108,9 +108,9 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
           ...(settings.spellingSteps === "both"
             ? [
                 { action: `${from}. Build it: the child picks the right letters from the mixed tiles` },
-                { action: "Tap Next. Type it: only the empty boxes and a keyboard, no clues" },
+                { action: "Tap Next. Type it: only the empty boxes; the child types on the phone or computer keyboard (tap the boxes if the phone keyboard is closed)" },
               ]
-            : [{ action: `${from}. Type it: only the empty boxes and a keyboard, no clues` }]),
+            : [{ action: `${from}. Type it: only the empty boxes; the child types on the phone or computer keyboard (tap the boxes if the phone keyboard is closed)` }]),
           { action: "Tap Show if the child is stuck, then the button to move on", words: w },
         ],
       };

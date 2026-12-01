@@ -11,7 +11,8 @@ import type { EngineProps } from "./shared";
 /**
  * Spelling, in two steps on the same photo (or from the sound, when there is no photo):
  *   1. Build it: mixed letter tiles; the child picks the right ones to complete the word.
- *   2. Type it: only the empty boxes and a plain keyboard, nothing picked out as a clue.
+ *   2. Type it: only the empty boxes. The child types on the device's own keyboard (the phone's
+ *      keyboard opens by itself; a computer's keyboard just works). No on-screen keyboard.
  * Letters are never pre-filled: the child always spells the whole word.
  * Only the right next letter stays. A wrong one gives a small nudge and nothing else: no
  * cross, no buzzer, no timer. Show fills the word in; the parent decides when to move on.
@@ -19,7 +20,6 @@ import type { EngineProps } from "./shared";
 type Step = "build" | "type";
 
 const ALPHABET = "abcdefghijklmnopqrstuvwxyz";
-const KEY_ROWS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
 
 interface Tile {
   id: number;
@@ -41,6 +41,8 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   const word = item.word;
   const show = (s: string) => (settings.spellingCapitals ? s.toUpperCase() : s);
   const voice = settings.spellingVoice && speechSupported;
+  // The hidden text box over the letter boxes: focusing it opens the phone's own keyboard.
+  const typeRef = useRef<HTMLInputElement>(null);
 
   // Everything that belongs to one step, rebuilt when the step changes.
   const fresh = () => ({ filled: word.split("").map(() => false), tiles: makeTiles(word, settings.spellingExtras), wrong: 0, shown: false, nudge: "" });
@@ -57,28 +59,45 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   }, [step, noPhoto, voice, word]);
   useEffect(() => stopSpeaking, []);
 
-  /** `from` names what was pressed ("tile-3", "key-q"), so that one thing can nudge. */
+  // Type step on a computer: focus the box so typing goes straight in. (A phone needs the
+  // focus to come from a tap, which goStep and the boxes themselves provide.)
+  // Once the word is spelled, let go of the keyboard so the phone closes it and Next is in view.
+  useEffect(() => {
+    if (step === "type" && !complete) typeRef.current?.focus({ preventScroll: true });
+    if (complete) typeRef.current?.blur();
+  }, [step, complete]);
+
+  // The latest state, so several letters arriving in one go (a phone keyboard can send "nana"
+  // at once) are each checked against the boxes as the previous letter left them.
+  const live = useRef(state);
+  live.current = state;
+  const commit = (st: typeof state) => {
+    live.current = st;
+    setState(st);
+  };
+
+  /** `from` names what was pressed ("tile-3"), so that one thing can nudge. */
   const place = (letter: string, from = "", tileId?: number) => {
-    if (complete) return;
+    const st = live.current;
+    const at = st.filled.indexOf(false);
+    if (at === -1) return;
     const l = letter.toLowerCase();
-    if (l !== word[next]) {
-      setState((st) => ({ ...st, wrong: st.wrong + 1, nudge: from || "slot" }));
+    if (l !== word[at]) {
+      commit({ ...st, wrong: st.wrong + 1, nudge: from || "slot" });
       return;
     }
-    setState((st) => {
-      const nowFilled = st.filled.slice();
-      nowFilled[next] = true;
-      // The tile tapped, or (from a keyboard) the first unused tile with that letter.
-      const pick = tileId ?? st.tiles.find((t) => !t.used && t.letter === l)?.id;
-      return { ...st, filled: nowFilled, tiles: st.tiles.map((t) => (t.id === pick ? { ...t, used: true } : t)), nudge: "" };
-    });
+    const nowFilled = st.filled.slice();
+    nowFilled[at] = true;
+    // The tile tapped, or (from a keyboard) the first unused tile with that letter.
+    const pick = tileId ?? st.tiles.find((t) => !t.used && t.letter === l)?.id;
+    commit({ ...st, filled: nowFilled, tiles: st.tiles.map((t) => (t.id === pick ? { ...t, used: true } : t)), nudge: "" });
     if (voice) {
-      if (filled.filter((f) => !f).length === 1) speak(word);
+      if (nowFilled.every(Boolean)) speak(word);
       else speakLetter(l);
     }
   };
 
-  // A real keyboard works in every step.
+  // A computer's keyboard works in both steps (while the type box has focus, it handles the keys).
   const placeRef = useRef(place);
   placeRef.current = place;
   useEffect(() => {
@@ -94,7 +113,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  // The nudge on a wrong tile lasts a moment, then clears.
+  // The nudge on a wrong letter lasts a moment, then clears.
   useEffect(() => {
     if (!nudge) return;
     const t = window.setTimeout(() => setState((st) => ({ ...st, nudge: "" })), 400);
@@ -104,12 +123,17 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   const goStep = (i: number) => {
     stopSpeaking();
     setStepIndex(i);
-    setState(fresh());
+    commit(fresh());
+    // Still inside the tap, so the phone agrees to open its keyboard.
+    if (steps[i] === "type") typeRef.current?.focus();
+    else typeRef.current?.blur();
   };
 
   const primary = () => {
     if (!complete) {
-      setState((st) => ({ ...st, filled: st.filled.map(() => true), tiles: st.tiles.map((t) => ({ ...t, used: true })), shown: true }));
+      const st = live.current;
+      commit({ ...st, filled: st.filled.map(() => true), tiles: st.tiles.map((t) => ({ ...t, used: true })), shown: true });
+      typeRef.current?.blur();
       if (voice) speak(word);
     } else if (!isLastStep) goStep(stepIndex + 1);
     else {
@@ -129,33 +153,44 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
 
   const board = (
     <div className="spell">
-      <div className={`spell-slots${complete ? " done" : ""}`} aria-label={complete ? show(word) : `${word.length} letters`}>
+      <div className={`spell-slots${complete ? " done" : ""}${step === "type" ? " typing" : ""}`}>
         {slots.map((ch, i) => (
-          <span key={`${i}-${i === next ? wrong : 0}`} className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}`} aria-hidden="true">
+          <span
+            key={`${i}-${i === next ? wrong : 0}`}
+            className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}`}
+            aria-hidden="true"
+          >
             {filled[i] ? show(ch) : ""}
           </span>
         ))}
+        {/* Type step: an invisible text box over the boxes. Tapping the boxes opens the phone's
+            keyboard; each letter typed is checked like a tile, then the box is emptied again. */}
+        <input
+          ref={typeRef}
+          // Always in the page (a hidden box cannot take focus), but only live in the type step.
+          className={`type-catcher${step === "type" && !complete ? " on" : ""}`}
+          tabIndex={step === "type" && !complete ? 0 : -1}
+          value=""
+          onChange={(e) => {
+            for (const ch of e.target.value) if (/[a-z]/i.test(ch)) place(ch);
+          }}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") {
+              e.preventDefault();
+              primary();
+            }
+          }}
+          aria-label={complete ? show(word) : `Type the word, ${word.length} letters`}
+          autoCapitalize="none"
+          autoCorrect="off"
+          autoComplete="off"
+          spellCheck={false}
+          inputMode="text"
+          enterKeyHint="next"
+        />
       </div>
 
-      {step === "type" ? (
-        <div className="keys" role="group" aria-label="Keyboard">
-          {KEY_ROWS.map((row) => (
-            <div key={row} className="keys-row">
-              {row.split("").map((l) => (
-                <button
-                  key={l}
-                  type="button"
-                  className={`key${nudge === `key-${l}` ? " nudge" : ""}`}
-                  onClick={() => place(l, `key-${l}`)}
-                  aria-label={`Letter ${l.toUpperCase()}`}
-                >
-                  {show(l)}
-                </button>
-              ))}
-            </div>
-          ))}
-        </div>
-      ) : (
+      {step === "build" && (
         <div className="letter-tiles" role="group" aria-label="Letters">
           {tiles.map((t) => (
             <button
@@ -164,7 +199,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
               className={`letter-tile${t.used ? " used" : ""}${nudge === `tile-${t.id}` ? " nudge" : ""}`}
               disabled={t.used || complete}
               onClick={() => place(t.letter, `tile-${t.id}`, t.id)}
-              aria-label={`Letter ${t.letter.toUpperCase()}`}
+              aria-label={`Letter ${t.letter}`}
             >
               {show(t.letter)}
             </button>

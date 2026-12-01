@@ -581,3 +581,115 @@ SPECS.push(
     "food/chutney": ["a small stainless-steel bowl of white coconut chutney", DINING],
   }).map(([path, [what, where]]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: ON(what, where) })),
 );
+
+// Objects from above (replaces the side-on "in its place" photos for small things): the camera
+// looks down on the object, so nothing else (no wall, room, people, other desks) is behind it.
+// One object, large and sharp, on a plain surface, like the fruits and vegetables.
+const TABLE_TOP = "a large plain light wooden table";
+const TOP = (what, surface = TABLE_TOP) =>
+  `Photo of ${what}, placed on ${surface}, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. ${ONLY}`;
+const SHEET = "a plain light-grey bedsheet, laid flat and photographed from directly above";
+const FLOOR = "a plain light tiled floor";
+const ALONE_ON_WALL = (what) =>
+  `Photo of ${what} on a plain light-cream wall, seen straight on, the whole of it in frame and filling most of the picture. Nothing else on the wall or in front of it: no furniture, people, shelves, charts or posters. ${ONLY} ${NO_SIGNS}`;
+SPECS.push(
+  // School
+  ...Object.entries({
+    pencil: "one sharpened school pencil painted with red and black stripes along its length, no writing",
+    eraser: "one plain white rectangular school eraser, no writing",
+    pen: "one blue ballpoint pen with its cap on, no writing on it",
+    sharpener: "one small plain blue plastic pencil sharpener, no writing",
+    scale: "one plain transparent 15 cm plastic ruler (scale) with only small measuring lines, no numbers or words",
+    crayons: "an open box of wax crayons in bright colours, the crayons lying in a neat row, no writing on the box",
+    notebook: "one closed school notebook with a plain brown paper cover, no label or writing",
+    "pencil-box": "one closed plain blue metal pencil box (geometry box) for a child, no pictures or writing",
+    "lunch-box": "one round stainless-steel lunch box (tiffin box) with its lid clipped on",
+    glue: "one white glue bottle with an orange cap, no writing or label",
+    chalk: "four white chalk sticks side by side",
+    scissors: "a pair of small child's safety scissors with blue handles",
+    bell: "a brass school hand bell with a wooden handle, standing upright",
+  }).map(([id, what]) => ({ src: `/media/school/${id}.webp`, tier: 0, prompt: TOP(what, "a plain wooden school desk top") })),
+  { src: "/media/school/at-school/book.webp", tier: 1, refs: ["/media/school/book.webp"], prompt: TOP("the same orange picture book as the reference, closed", "a plain wooden school desk top") },
+  { src: "/media/school/at-school/bag.webp", tier: 1, refs: ["/media/school/bag.webp"], prompt: TOP("the same red school backpack as the reference, zipped closed, lying on its back", "a plain wooden school desk top") },
+  { src: "/media/school/uniform.webp", tier: 0, prompt: TOP("a boy's school uniform laid out flat: a white half-sleeve shirt with navy-blue shorts just below it", SHEET) },
+  { src: "/media/school/desk.webp", tier: 0, prompt: `Photo of one wooden school desk with its attached bench, standing alone against a plain light-cream wall on a plain floor, seen from slightly above and in front so the whole desk is in frame and fills most of the picture. No other desks, benches, children, charts or posters anywhere. ${ONLY} ${NO_SIGNS}` },
+  { src: "/media/school/blackboard.webp", tier: 0, prompt: ALONE_ON_WALL("a clean black chalkboard (blackboard) fixed on a school wall, completely blank with nothing written on it") },
+
+  // Food and meals
+  ...Object.entries({
+    "food/rice": "a heap of plain cooked white rice served on a fresh green banana leaf",
+    "food/bread": "a small stack of soft white sandwich-bread slices, no packet",
+    "food/milk": "a stainless-steel tumbler filled to the top with white milk, the milk clearly visible",
+    "food/egg": "two plain white chicken eggs",
+    "food/tea": "a small clear glass of milky tea (chai)",
+    "food/curd": "a small stainless-steel bowl of thick white curd",
+    "food/rasam": "a small stainless-steel bowl of hot tomato rasam",
+    "food/sambar": "a stainless-steel bowl of sambar with pieces of vegetables",
+    "food/butter": "a block of yellow butter on a small steel plate",
+    "food/biscuit": "four round plain biscuits on a small steel plate, no writing on them",
+    "food/chutney": "a small stainless-steel bowl of white coconut chutney",
+    "meals/idli": "three soft white idlis on a round stainless-steel plate",
+    "meals/dosa": "one golden crispy dosa, folded, on a round stainless-steel plate",
+    "meals/pongal": "a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate",
+    "meals/upma": "a serving of rava upma on a round stainless-steel plate",
+    "meals/poori": "three puffed golden pooris on a round stainless-steel plate",
+    "meals/appam": "two appams (lacy hoppers with a soft centre) on a round stainless-steel plate",
+    "meals/meals": "a full South Indian lunch on a banana leaf: rice in the middle with small portions of sambar, rasam, two vegetable side dishes, curd and a papad around it",
+    "meals/sambar-rice": "a serving of sambar rice on a round stainless-steel plate",
+    "meals/curd-rice": "a serving of white curd rice on a round stainless-steel plate",
+    "meals/lemon-rice": "a serving of yellow lemon rice on a round stainless-steel plate",
+    "meals/chapati": "two chapatis, one folded, on a round stainless-steel plate",
+    "meals/idiyappam": "a few white idiyappam (string hoppers) on a round stainless-steel plate",
+    "meals/ragi-mudde": "two round ragi balls (ragi mudde) on a round stainless-steel plate",
+    "meals/uthappam": "one thick uthappam topped with onion and tomato on a round stainless-steel plate",
+    "meals/sundal": "a small steel bowl of chickpea sundal with grated coconut",
+    "meals/boiled-peanuts": "a small heap of boiled peanuts in their shells in a steel bowl",
+    "meals/roasted-corn": "one roasted corn cob with dark char marks, lying on a plain steel plate",
+    "meals/sprouts": "a small steel bowl of green moong sprouts",
+    "meals/orange-juice": "a tall clear glass filled with fresh orange juice of a strong, deep orange colour (clearly orange, not yellow), no straw, no fruit beside it",
+    "meals/watermelon-juice": "a tall clear glass filled with fresh red watermelon juice, no straw, no fruit beside it",
+    "meals/mango-juice": "a tall clear glass filled with thick mango juice of a bright lemon-yellow colour (clearly yellow, not orange), no straw, no fruit beside it",
+    "meals/grape-juice": "a tall clear glass filled with dark purple grape juice, no straw, no fruit beside it",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: TOP(what) })),
+
+  // Household
+  { src: "/media/household/at-home/bottle.webp", tier: 1, refs: ["/media/household/bottle.webp"], prompt: TOP("the same blue steel water bottle with the white screw cap as the reference, standing upright") },
+  { src: "/media/household/at-home/plate.webp", tier: 1, refs: ["/media/household/plate.webp"], prompt: TOP("the same round white plate as the reference, empty") },
+  { src: "/media/household/at-home/cup.webp", tier: 1, refs: ["/media/household/cup.webp"], prompt: TOP("the same white tea cup as the reference") },
+  { src: "/media/household/at-home/spoon.webp", tier: 1, refs: ["/media/household/spoon.webp"], prompt: TOP("the same stainless-steel spoon as the reference") },
+  { src: "/media/household/at-home/pillow.webp", tier: 1, refs: ["/media/household/pillow.webp"], prompt: TOP("the same white pillow as the reference", "a plain blue bedsheet on a bed, photographed from directly above") },
+  ...Object.entries({
+    bowl: ["one empty stainless-steel bowl"],
+    glass: ["one clear drinking glass filled with water"],
+    tumbler: ["one stainless-steel drinking tumbler"],
+    comb: ["one black plastic hair comb"],
+    toothbrush: ["one toothbrush with a blue handle", "a plain white bathroom shelf"],
+    bucket: ["one empty blue plastic bucket with its handle up, seen from above at a slant so its round side and handle clearly show it is a bucket", FLOOR],
+    mat: ["a woven straw floor mat (korai paai) rolled out flat, the whole mat in frame", FLOOR],
+    blanket: ["a neatly folded checked cotton blanket", SHEET],
+    lamp: ["a brass oil lamp (kuthu vilakku) with one small lit flame, standing upright"],
+  }).map(([id, [what, surface]]) => ({ src: `/media/household/${id}.webp`, tier: 0, prompt: TOP(what, surface) })),
+  { src: "/media/household/broom.webp", tier: 0, prompt: `Photo of a soft grass broom (thudappam) leaning against a plain light-cream wall on a plain light floor, the whole broom in frame and large. Nothing else: no furniture, doors, buckets or other things. ${ONLY}` },
+  { src: "/media/household/mirror.webp", tier: 0, prompt: ALONE_ON_WALL("a rectangular mirror with a wooden frame, its glass clearly shiny and reflective, showing a soft blurred reflection of a bright window and a curtain from the opposite side of the room") },
+  { src: "/media/household/clock.webp", tier: 0, prompt: ALONE_ON_WALL("a round white wall clock with black hands and plain marks instead of numbers") },
+
+  // Clothes, laid flat and photographed from above
+  ...Object.entries({
+    "t-shirt": "a plain blue polo t-shirt for a child, laid flat",
+    shirt: "a plain white full-sleeve button-front shirt for a child, laid flat",
+    pant: "a pair of plain navy-blue full-length trousers for a child, laid flat",
+    shorts: "a pair of plain green cotton shorts for a child, laid flat",
+    frock: "a plain pink cotton frock (dress) for a little girl, laid flat",
+    saree: "a red silk saree with a gold border, neatly folded",
+    dhoti: "a white cotton dhoti (veshti) with a thin gold border, neatly folded",
+    socks: "one pair of plain black children's socks laid side by side, photographed close up",
+    cap: "a plain blue cotton cap for a child with a front peak, no logo",
+    belt: "one brown leather belt for a child, coiled",
+    skirt: "a plain blue cotton skirt for a girl, laid flat",
+    pyjama: "a pair of light-blue cotton pyjama trousers for a child, laid flat",
+    sweater: "a red knitted woollen sweater for a child, laid flat",
+    raincoat: "a yellow children's raincoat with a hood, laid flat",
+  }).map(([id, what]) => ({ src: `/media/clothes/${id}.webp`, tier: 0, prompt: TOP(what, SHEET) })),
+  { src: "/media/clothes/slippers.webp", tier: 0, prompt: TOP("a pair of blue and white rubber slippers (hawai chappals)", FLOOR) },
+  { src: "/media/clothes/sandals.webp", tier: 0, prompt: TOP("a pair of brown children's sandals", FLOOR) },
+);
