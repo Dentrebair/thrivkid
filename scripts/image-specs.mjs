@@ -186,6 +186,8 @@ const INPLACE = (what, where) => `${LIVED} Photo of ${what}, ${where}. ${HERO} N
 // Lived-in scenes (places, workplaces, rooms in use): natural, but calm enough to read.
 const LIVED = "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded.";
 const NO_SIGNS = "No signboards, banners, posters or readable writing anywhere.";
+// Shops, salons and offices look the way they do in Chennai today, not an old-style stall.
+const CHENNAI_SHOP = "It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names.";
 const PORTRAIT = (anchor) => ({
   tier: 1,
   aspect: "3:4",
@@ -204,7 +206,7 @@ SPECS.push(
   { src: "/media/places/school.webp", tier: 0, prompt: `${LIVED} A South Indian government primary school campus in the morning: a single-storey building painted cream and maroon with a long verandah and pillars, a sandy school yard with a neem tree in front. About ten primary-school children in school uniform (white shirt, navy-blue shorts or pinafore) walk with their school bags and play in the yard, and a few stand on the verandah. ${NO_SIGNS}` },
   { src: "/media/places/hospital.webp", tier: 0, prompt: `${LIVED} A mid-size hospital on an ordinary Chennai main road, seen from across the road: a clean four-storey white building with a large red plus sign above the entrance and a white ambulance parked at the gate. In front, everyday Chennai traffic moves calmly on the road: a yellow and black auto rickshaw, two scooters and a car. A few people walk in through the gate. Roadside trees and the footpath are visible. ${NO_SIGNS}` },
   { src: "/media/places/park.webp", tier: 0, prompt: `${LIVED} A neighbourhood children's park in Chennai in the evening: green grass, a walking path, coconut and neem trees. Children play on a swing set and a slide; two parents sit on a stone bench watching. Whole park scene in frame, with the swings and slide in the middle. ${NO_SIGNS}` },
-  { src: "/media/places/shop.webp", tier: 0, prompt: `${LIVED} A small South Indian provision shop (petti kadai) on a quiet Chennai street, daytime: glass jars of sweets on the counter, packets on the shelves and banana bunches hanging at the front, under a tiled roof. The shopkeeper, a man in a white shirt and veshti, stands behind the counter handing a packet to a woman in a cotton saree who is buying it. ${NO_SIGNS}` },
+  { src: "/media/places/shop.webp", tier: 0, prompt: `${LIVED} Inside a modern neighbourhood grocery shop (departmental store) in Chennai today, daytime: bright white lights, a clean tiled floor, neat aisles of tall steel shelves full of packets of rice, dal, oil bottles, biscuits and soaps, and a billing counter with a computer screen and a barcode scanner at the front. The shopkeeper, a man in his forties in a white shirt and veshti, stands at the billing counter handing a cloth bag of groceries to a woman in a cotton saree. ${CHENNAI_SHOP} ${NO_SIGNS}` },
 
   // "Where work?": the worker at their workplace, with the place itself clearly in the picture.
   { src: "/media/occupations/doctor-at-work.webp", tier: 1, refs: ["/media/occupations/doctor.webp", "/media/places/hospital.webp"], prompt: `${LIVED} The same doctor as the first reference (same face, white coat, stethoscope) standing at the entrance gate of the hospital in the second reference, facing the camera, whole body visible. The white hospital building with the red plus sign is clearly behind her; a few people walk in through the gate. ${NO_SIGNS}` },
@@ -293,7 +295,7 @@ SPECS.push(
   { src: "/media/animals/hen.webp", tier: 0, prompt: INPLACE("a brown country hen (nattu kozhi) standing, side view", "in the sandy courtyard of a village house in Tamil Nadu, the tiled-roof house behind") },
   { src: "/media/animals/cat.webp", tier: 0, prompt: INPLACE("a white cat sitting calmly and looking at the camera", "on the front doorstep of a South Indian house, a white kolam drawn on the floor in front") },
 
-  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: INPLACE("the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text", "at the side of a Chennai traffic junction") },
+  { src: "/media/occupations/police.webp", tier: 0, aspect: "3:4", prompt: INPLACE("a Tamil Nadu Police officer in Chennai, a Tamil man in his late thirties with a thick black moustache, in the Tamil Nadu Police uniform: a neatly pressed khaki shirt with shoulder epaulettes and a white whistle cord, khaki trousers, a black leather belt, polished black shoes and a khaki peaked police cap; standing straight and facing the camera with a gentle smile, whole body visible, no badges with readable text", "on the footpath of a busy but calm Chennai city road with modern concrete buildings, a yellow and black auto rickshaw and scooters on the road behind") },
   { src: "/media/occupations/chef.webp", tier: 0, aspect: "3:4", prompt: `${LIVED} An Indian chef in a white chef's coat and cap stirring a large pot on a stove in a busy, clean South Indian restaurant kitchen. The chef is the clear subject, large and sharp; the kitchen behind (steel counters, vessels, another cook far behind) is softly out of focus. ${NO_SIGNS}` },
 );
 
@@ -436,61 +438,68 @@ SPECS.push(
 
 // Occupations: "<job>.webp" (the person), "<job>-at-work.webp" (the person at that place,
 // the place clearly in the picture) and "<job>-<doing>.webp" (the person doing the job).
-const WORKER = (who, where) =>
-  `${LIVED} Full-body photo of ${who}, standing and facing the camera with a gentle smile, ${where}. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. ${NO_SIGNS}`;
+const WORKER = (who, where, signs = NO_SIGNS) =>
+  `${LIVED} Full-body photo of ${who}, standing and facing the camera with a gentle smile, ${where}. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. ${signs}`;
+const WORKING = (who, what, signs = NO_SIGNS) =>
+  `${LIVED} Photo of ${who} at work, ${what}. The person is the clear subject, large and sharp, whole upper body or more in frame; the place is clearly visible around them. ${CHENNAI_SHOP} ${signs}`;
 const SAME = (job) => `the same ${job} as the reference (same face, hair and clothes)`;
 const O = "/media/occupations";
 const jobSpecs = {
-  doctor: { doing: ["giving-medicine", "handing a small strip of tablets to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it"] },
-  police: { at: "standing at the entrance steps of a Tamil Nadu police station: a plain two-storey cream building with a red-tiled porch, a police jeep parked in front" },
+  doctor: { doing: ["giving-medicine", "handing three medicines across the desk to a mother: a strip of tablets, a small brown bottle of syrup and a small medicine box, all three clearly visible in the doctor's hands and on the desk, with plain white labels that have no writing on them, to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it"] },
+  police: {
+    at: "standing in front of a Greater Chennai Police station: a two-storey concrete city police station building painted cream with a dark-red border, an iron gate and compound wall, a white Tamil Nadu Police Bolero jeep with a red and blue light bar parked in front, a few police two-wheelers beside it. The station building is clearly visible behind him",
+    signs: "One large board above the station entrance may read POLICE STATION in plain English capital letters; no other writing anywhere.",
+  },
   nurse: {
     who: "an Indian woman nurse in a plain white nurse's uniform with a white cap",
     where: "in a bright hospital corridor",
     at: "standing at the entrance gate of the hospital in the second reference, the white hospital building with the red plus sign clearly behind her",
     atRefs: ["/media/places/hospital.webp"],
-    doing: ["checking-temperature", "checking the temperature of a 6-year-old boy with a forehead thermometer as he sits calmly on a hospital bed"],
+    doing: ["putting-injection", "giving an injection in the upper arm of a 6-year-old boy who sits calmly on his mother's lap in a clean hospital room, the nurse holding a small syringe, a cotton swab in her other hand"],
   },
   shopkeeper: {
     who: "a South Indian shopkeeper, a man in his forties in a white shirt and veshti",
-    where: "behind the counter of his small provision shop",
-    at: "standing behind the counter of his small Chennai provision shop: glass jars of sweets on the counter, packets on the shelves behind, banana bunches hanging at the front",
-    doing: ["selling", "handing a small packet across his shop counter to a woman in a cotton saree who is buying it"],
+    where: "at the billing counter of his modern grocery shop in Chennai, tall steel shelves of packets behind",
+    at: "arranging packets of rice and dal neatly on the steel shelves of his modern grocery shop in the second reference, his hands placing a packet on the shelf",
+    atRefs: ["/media/places/shop.webp"],
+    working: true,
+    doing: ["selling", "at the billing counter of his modern grocery shop, handing a cloth bag of groceries to a woman in a cotton saree who is buying it, a computer screen and barcode scanner on the counter"],
   },
   "vegetable-seller": {
     who: "a South Indian woman vegetable seller in a simple cotton saree",
     where: "at a Chennai vegetable market",
-    at: "standing at her vegetable stall at a Chennai market, neat heaps of tomatoes, onions, brinjals and greens on the stall in front of her",
     doing: ["selling-vegetables", "weighing tomatoes on a hanging hand scale at her vegetable stall for a woman customer"],
   },
   postman: {
-    who: "an Indian postman in a khaki uniform carrying a brown shoulder bag of letters",
+    who: "the same postman as the reference (same face, khaki India Post uniform and brown shoulder bag of letters), now properly dressed for work: polished black leather shoes on his feet, socks, his khaki shirt tucked in",
+    whoRefs: ["/media/occupations/postman.webp"],
     where: "on a quiet Chennai street",
-    at: "standing in front of a small Indian post office: a plain single-storey building with a red cylindrical Indian post box at the door",
+    at: "inside a Chennai post office (India Post), standing behind the long wooden counter and sorting letters into the wooden pigeon-hole racks on the wall, a red post box near the door and a few letters and parcels on the counter",
+    working: true,
     doing: ["giving-letter", "handing a letter to a woman standing at the gate of her house on a quiet Chennai street"],
   },
   barber: {
-    who: "a South Indian barber, a man in a plain shirt holding a comb and scissors",
-    where: "in his small neighbourhood salon",
-    at: "standing beside the barber's chair in his small Chennai salon, a big mirror on the wall behind",
-    doing: ["cutting-hair", "cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in the barber's chair, a cape around him, mirror in front"],
+    who: "a South Indian barber, a man in his thirties in a neat black t-shirt, holding a comb and scissors",
+    where: "in a modern Chennai men's salon: bright lights, large wall mirrors, black leather salon chairs and a clean white tiled floor",
+    doing: ["cutting-hair", "cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in a black leather salon chair, a cape around him, in a modern Chennai men's salon with bright lights and large mirrors"],
   },
   tailor: {
     who: "a South Indian tailor, a man in his fifties with a measuring tape around his neck",
-    where: "in his small tailor shop",
-    at: "standing in his small Chennai tailor shop, a sewing machine on the table and stitched shirts hanging on a rod behind",
-    doing: ["stitching-clothes", "sitting at his sewing machine, stitching a piece of cloth, both hands guiding the cloth under the needle"],
+    where: "in his modern Chennai tailor shop: bright and tidy, a glass-front counter, stitched shirts and blouses on hangers along the wall",
+    at: "sitting at his electric sewing machine in his modern Chennai tailor shop, stitching a piece of cloth, both hands guiding the cloth under the needle, stitched shirts on hangers behind",
+    working: true,
   },
   watchman: {
     who: "an Indian apartment watchman (security guard) in a plain navy-blue uniform and cap",
     where: "at the gate of a Chennai apartment building that has no name, sign or lettering anywhere on it",
-    at: "standing beside the closed iron gate of a Chennai apartment building, the apartment block behind, with no name, sign or lettering anywhere on the building, gate or walls",
     doing: ["opening-gate", "pushing open the iron gate of the apartment building with both hands"],
   },
 };
 for (const [id, j] of Object.entries(jobSpecs)) {
   const self = `${O}/${id}.webp`;
-  if (j.who) SPECS.push({ src: self, tier: 0, aspect: "3:4", prompt: WORKER(j.who, j.where) });
-  if (j.at) SPECS.push({ src: `${O}/${id}-at-work.webp`, tier: 1, refs: [self, ...(j.atRefs ?? [])], prompt: WORKER(SAME(id === "police" ? "police officer" : id.replace("-", " ")), j.at) });
+  const same = SAME(id === "police" ? "police officer" : id.replace("-", " "));
+  if (j.who) SPECS.push({ src: self, tier: 0, aspect: "3:4", ...(j.whoRefs ? { refs: j.whoRefs } : {}), prompt: WORKER(j.who, j.where) });
+  if (j.at) SPECS.push({ src: `${O}/${id}-at-work.webp`, tier: 1, refs: [self, ...(j.atRefs ?? [])], prompt: j.working ? WORKING(same, j.at, j.signs) : WORKER(same, j.at, j.signs) });
   if (j.doing) SPECS.push({ src: `${O}/${id}-${j.doing[0]}.webp`, tier: 1, refs: [self], prompt: `${LIVED} Photo of ${SAME(id.replace("-", " "))} ${j.doing[1]}. The ${id.replace("-", " ")} is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. ${NO_SIGNS}` });
 }
 

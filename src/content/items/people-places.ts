@@ -11,14 +11,15 @@ const r = (id: string, categoryId: string, src: string, alt: string, steps: Reco
 
 /**
  * An occupation: "This is nurse" → "Where work?" "Nurse works hospital" (the person at that
- * place) → "Who is checking temperature?" "Nurse is checking temperature" (the person at work).
+ * place) → "Who is putting injection?" "Nurse is putting injection" (the person at work).
+ * When the "Where work?" photo shows the person working, its sentence says so ("Shopkeeper working in shop").
  * Photos: <id>.webp, <id>-at-work.webp, <id>-<doing>.webp. A step without a photo alt keeps the main photo.
  */
 const O = "/media/occupations";
-const job = (id: string, name: string, where?: [place: string, alt: string], doing?: [what: string, alt?: string]): RecognitionItem =>
+const job = (id: string, name: string, where?: [place: string, alt: string, sentence?: string], doing?: [what: string, alt?: string]): RecognitionItem =>
   r(id, "occupations", `${O}/${id}.webp`, name, [
     step("Who is this?", `This is ${name.toLowerCase()}`),
-    ...(where ? [step("Where work?", `${name} works ${where[0]}`, { media: img(`${O}/${id}-at-work.webp`, where[1]) })] : []),
+    ...(where ? [step("Where work?", where[2] ?? `${name} works ${where[0]}`, { media: img(`${O}/${id}-at-work.webp`, where[1]) })] : []),
     ...(doing
       ? [step(`Who is ${doing[0]}?`, `${name} is ${doing[0]}`, doing[1] ? { media: img(`${O}/${id}-${doing[0].replace(/ /g, "-")}.webp`, doing[1]) } : undefined)]
       : []),
@@ -33,18 +34,18 @@ export const peoplePlacesItems: RecognitionItem[] = [
   r("baby", "people", "/media/people/baby.webp", "Baby", [step("Who is this?", "This is baby")]),
 
   /* ---------- Occupations: "This is <job>" → "Where work?" (the person at that place) → "<Job> is <doing>" ---------- */
-  job("doctor", "Doctor", ["hospital", "Doctor standing in front of the hospital"], ["giving medicine", "Doctor giving medicine to a boy and his mother"]),
+  job("doctor", "Doctor", ["hospital", "Doctor standing in front of the hospital"], ["giving medicine", "Doctor giving tablets, syrup and medicine to a boy's mother"]),
   job("teacher", "Teacher", ["school", "Teacher with children at school"], ["teaching", "Teacher teaching children in a classroom"]),
-  job("police", "Police", ["police station", "Police officer at the police station"]),
+  job("police", "Police", ["police station", "Police officer in front of a Chennai police station"]),
   job("driver", "Bus driver", undefined, ["driving bus", "Bus driver driving a red bus on a Chennai road"]),
   job("chef", "Chef", undefined, ["cooking food"]),
-  job("nurse", "Nurse", ["hospital", "Nurse at the hospital entrance"], ["checking temperature", "Nurse checking a boy's temperature"]),
-  job("shopkeeper", "Shopkeeper", ["shop", "Shopkeeper behind the counter of his shop"], ["selling", "Shopkeeper handing a packet to a woman"]),
-  job("vegetable-seller", "Vegetable seller", ["market", "Vegetable seller at her market stall"], ["selling vegetables", "Vegetable seller weighing vegetables for a woman"]),
-  job("postman", "Postman", ["post office", "Postman in front of the post office"], ["giving letter", "Postman giving a letter to a woman at her gate"]),
-  job("barber", "Barber", ["salon", "Barber standing in his salon"], ["cutting hair", "Barber cutting a boy's hair"]),
-  job("tailor", "Tailor", ["tailor shop", "Tailor in his tailor shop"], ["stitching clothes", "Tailor stitching cloth at a sewing machine"]),
-  job("watchman", "Watchman", ["apartment", "Watchman at the apartment gate"], ["opening gate", "Watchman opening the apartment gate"]),
+  job("nurse", "Nurse", ["hospital", "Nurse at the hospital entrance"], ["putting injection", "Nurse giving an injection to a boy"]),
+  job("shopkeeper", "Shopkeeper", ["shop", "Shopkeeper arranging packets on the shelves of his grocery shop", "Shopkeeper working in shop"], ["selling", "Shopkeeper handing a bag across the counter to a woman"]),
+  job("vegetable-seller", "Vegetable seller", undefined, ["selling vegetables", "Vegetable seller weighing vegetables for a woman"]),
+  job("postman", "Postman", ["post office", "Postman sorting letters inside the post office", "Postman working at post office"], ["giving letter", "Postman giving a letter to a woman at her gate"]),
+  job("barber", "Barber", undefined, ["cutting hair", "Barber cutting a boy's hair in his salon"]),
+  job("tailor", "Tailor", ["tailor shop", "Tailor sitting at his sewing machine, stitching cloth in his tailor shop", "Tailor working at tailor shop"]),
+  job("watchman", "Watchman", undefined, ["opening gate", "Watchman opening the apartment gate"]),
 
   /* ---------- Places: lived-in scenes; "Who works?" shows the worker at the place ---------- */
   r("hospital", "places", "/media/places/hospital.webp", "Hospital", [
@@ -59,9 +60,9 @@ export const peoplePlacesItems: RecognitionItem[] = [
     step("What is this?", "This is park"),
     step("What doing?", "Children playing park"),
   ]),
-  r("shop", "places", "/media/places/shop.webp", "Shop", [
-    step("What is this?", "This is shop"),
-    step("What use?", "Shop for buying"),
+  r("shop", "places", "/media/places/shop.webp", "Grocery shop", [
+    step("What is this?", "This is grocery shop"),
+    step("What use?", "Grocery shop for buying"),
   ]),
 
   /* ---------- Rooms ---------- */
