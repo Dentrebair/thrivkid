@@ -230,12 +230,10 @@
  },
  "/media/occupations/police.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same police officer as the reference (same face and khaki uniform and cap), standing and facing the camera, whole body visible, no badges with readable text, at the side of a Chennai traffic junction. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/police-stopping-cars.webp"
-  ],
-  "date": "2026-11-28"
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a Tamil Nadu Police officer in Chennai, a Tamil man in his late thirties with a thick black moustache, in the Tamil Nadu Police uniform: a neatly pressed khaki shirt with shoulder epaulettes and a white whistle cord, khaki trousers, a black leather belt, polished black shoes and a khaki peaked police cap; standing straight and facing the camera with a gentle smile, whole body visible, no badges with readable text, on the footpath of a busy but calm Chennai city road with modern concrete buildings, a yellow and black auto rickshaw and scooters on the road behind. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-04"
  },
  "/media/occupations/teacher.webp": {
   "provider": "gemini",
@@ -1445,10 +1443,10 @@
  },
  "/media/places/shop.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A small South Indian provision shop (petti kadai) on a quiet Chennai street, daytime: glass jars of sweets on the counter, packets on the shelves and banana bunches hanging at the front, under a tiled roof. The shopkeeper, a man in a white shirt and veshti, stands behind the counter handing a packet to a woman in a cotton saree who is buying it. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a modern neighbourhood grocery shop (departmental store) in Chennai today, daytime: bright white lights, a clean tiled floor, neat aisles of tall steel shelves full of packets of rice, dal, oil bottles, biscuits and soaps, and a billing counter with a computer screen and a barcode scanner at the front. The shopkeeper, a man in his forties in a white shirt and veshti, stands at the billing counter handing a cloth bag of groceries to a woman in a cotton saree. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-12-04"
  },
  "/media/school/eraser.webp": {
   "provider": "gemini",
@@ -1987,10 +1985,10 @@
  },
  "/media/occupations/barber.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian barber, a man in a plain shirt holding a comb and scissors, standing and facing the camera with a gentle smile, in his small neighbourhood salon. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian barber, a man in his thirties in a neat black t-shirt, holding a comb and scissors, standing and facing the camera with a gentle smile, in a modern Chennai men's salon: bright lights, large wall mirrors, black leather salon chairs and a clean white tiled floor. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/nurse.webp": {
   "provider": "gemini",
@@ -2001,24 +1999,26 @@
  },
  "/media/occupations/postman.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of an Indian postman in a khaki uniform carrying a brown shoulder bag of letters, standing and facing the camera with a gentle smile, on a quiet Chennai street. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [],
-  "date": "2026-11-29"
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same postman as the reference (same face, khaki India Post uniform and brown shoulder bag of letters), now properly dressed for work: polished black leather shoes on his feet, socks, his khaki shirt tucked in, standing and facing the camera with a gentle smile, on a quiet Chennai street. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/postman.webp"
+  ],
+  "date": "2026-12-04"
  },
  "/media/occupations/shopkeeper.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian shopkeeper, a man in his forties in a white shirt and veshti, standing and facing the camera with a gentle smile, behind the counter of his small provision shop. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian shopkeeper, a man in his forties in a white shirt and veshti, standing and facing the camera with a gentle smile, at the billing counter of his modern grocery shop in Chennai, tall steel shelves of packets behind. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/tailor.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian tailor, a man in his fifties with a measuring tape around his neck, standing and facing the camera with a gentle smile, in his small tailor shop. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of a South Indian tailor, a man in his fifties with a measuring tape around his neck, standing and facing the camera with a gentle smile, in his modern Chennai tailor shop: bright and tidy, a glass-front counter, stitched shirts and blouses on hangers along the wall. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/vegetable-seller.webp": {
   "provider": "gemini",
@@ -2144,23 +2144,14 @@
   ],
   "date": "2026-11-29"
  },
- "/media/occupations/barber-at-work.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same barber as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing beside the barber's chair in his small Chennai salon, a big mirror on the wall behind. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/barber.webp"
-  ],
-  "date": "2026-11-29"
- },
  "/media/occupations/barber-cutting-hair.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same barber as the reference (same face, hair and clothes) cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in the barber's chair, a cape around him, mirror in front. The barber is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same barber as the reference (same face, hair and clothes) cutting a 6-year-old boy's hair with scissors and a comb as the boy sits calmly in a black leather salon chair, a cape around him, in a modern Chennai men's salon with bright lights and large mirrors. The barber is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/barber.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/doctor-at-work.webp": {
   "provider": "gemini",
@@ -2174,12 +2165,12 @@
  },
  "/media/occupations/doctor-giving-medicine.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same doctor as the reference (same face, hair and clothes) handing a small strip of tablets to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it. The doctor is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same doctor as the reference (same face, hair and clothes) handing three medicines across the desk to a mother: a strip of tablets, a small brown bottle of syrup and a small medicine box, all three clearly visible in the doctor's hands and on the desk, with plain white labels that have no writing on them, to a mother who sits with her 6-year-old son beside the doctor's desk in a bright clinic room. Her white coat is completely plain: no name, badge, logo or embroidery on it. The doctor is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/doctor.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/nurse-at-work.webp": {
   "provider": "gemini",
@@ -2191,32 +2182,23 @@
   ],
   "date": "2026-11-29"
  },
- "/media/occupations/nurse-checking-temperature.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same nurse as the reference (same face, hair and clothes) checking the temperature of a 6-year-old boy with a forehead thermometer as he sits calmly on a hospital bed. The nurse is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/nurse.webp"
-  ],
-  "date": "2026-11-29"
- },
  "/media/occupations/police-at-work.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same police officer as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing at the entrance steps of a Tamil Nadu police station: a plain two-storey cream building with a red-tiled porch, a police jeep parked in front. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same police officer as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing in front of a Greater Chennai Police station: a two-storey concrete city police station building painted cream with a dark-red border, an iron gate and compound wall, a white Tamil Nadu Police Bolero jeep with a red and blue light bar parked in front, a few police two-wheelers beside it. The station building is clearly visible behind him. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. One large board above the station entrance may read POLICE STATION in plain English capital letters; no other writing anywhere.",
   "refs": [
    "/media/occupations/police.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/postman-at-work.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same postman as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing in front of a small Indian post office: a plain single-storey building with a red cylindrical Indian post box at the door. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same postman as the reference (same face, hair and clothes) at work, inside a Chennai post office (India Post), standing behind the long wooden counter and sorting letters into the wooden pigeon-hole racks on the wall, a red post box near the door and a few letters and parcels on the counter. The person is the clear subject, large and sharp, whole upper body or more in frame; the place is clearly visible around them. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/postman.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/postman-giving-letter.webp": {
   "provider": "gemini",
@@ -2229,48 +2211,31 @@
  },
  "/media/occupations/shopkeeper-at-work.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same shopkeeper as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing behind the counter of his small Chennai provision shop: glass jars of sweets on the counter, packets on the shelves behind, banana bunches hanging at the front. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same shopkeeper as the reference (same face, hair and clothes) at work, arranging packets of rice and dal neatly on the steel shelves of his modern grocery shop in the second reference, his hands placing a packet on the shelf. The person is the clear subject, large and sharp, whole upper body or more in frame; the place is clearly visible around them. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
-   "/media/occupations/shopkeeper.webp"
+   "/media/occupations/shopkeeper.webp",
+   "/media/places/shop.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/shopkeeper-selling.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same shopkeeper as the reference (same face, hair and clothes) handing a small packet across his shop counter to a woman in a cotton saree who is buying it. The shopkeeper is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same shopkeeper as the reference (same face, hair and clothes) at the billing counter of his modern grocery shop, handing a cloth bag of groceries to a woman in a cotton saree who is buying it, a computer screen and barcode scanner on the counter. The shopkeeper is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/shopkeeper.webp"
   ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/tailor-at-work.webp": {
   "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same tailor as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing in his small Chennai tailor shop, a sewing machine on the table and stitched shirts hanging on a rod behind. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same tailor as the reference (same face, hair and clothes) at work, sitting at his electric sewing machine in his modern Chennai tailor shop, stitching a piece of cloth, both hands guiding the cloth under the needle, stitched shirts on hangers behind. The person is the clear subject, large and sharp, whole upper body or more in frame; the place is clearly visible around them. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/tailor.webp"
   ],
-  "date": "2026-11-29"
- },
- "/media/occupations/tailor-stitching-clothes.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same tailor as the reference (same face, hair and clothes) sitting at his sewing machine, stitching a piece of cloth, both hands guiding the cloth under the needle. The tailor is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/tailor.webp"
-  ],
-  "date": "2026-11-29"
- },
- "/media/occupations/vegetable-seller-at-work.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same vegetable seller as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing at her vegetable stall at a Chennai market, neat heaps of tomatoes, onions, brinjals and greens on the stall in front of her. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/vegetable-seller.webp"
-  ],
-  "date": "2026-11-29"
+  "date": "2026-12-04"
  },
  "/media/occupations/vegetable-seller-selling-vegetables.webp": {
   "provider": "gemini",
@@ -2278,15 +2243,6 @@
   "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same vegetable seller as the reference (same face, hair and clothes) weighing tomatoes on a hanging hand scale at her vegetable stall for a woman customer. The vegetable seller is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/occupations/vegetable-seller.webp"
-  ],
-  "date": "2026-11-29"
- },
- "/media/occupations/watchman-at-work.webp": {
-  "provider": "gemini",
-  "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Full-body photo of the same watchman as the reference (same face, hair and clothes), standing and facing the camera with a gentle smile, standing beside the closed iron gate of a Chennai apartment building, the apartment block behind, with no name, sign or lettering anywhere on the building, gate or walls. The person is the clear subject, large and sharp; the place behind is real but softly out of focus. Nobody else close by. No signboards, banners, posters or readable writing anywhere.",
-  "refs": [
-   "/media/occupations/watchman.webp"
   ],
   "date": "2026-11-29"
  },
@@ -2984,5 +2940,14 @@
   "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a white passenger van (like a Maruti Eeco), side-front view, parked at the kerb of a quiet Chennai street. It is the clear main subject: large, near the centre, whole subject in frame and in sharp focus. The surroundings are real and lived-in but softly out of focus. Nothing of the same kind close by; any other traffic or people are small and far behind. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
   "date": "2026-11-29"
+ },
+ "/media/occupations/nurse-putting-injection.webp": {
+  "provider": "gemini",
+  "model": "gemini-2.5-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same nurse as the reference (same face, hair and clothes) giving an injection in the upper arm of a 6-year-old boy who sits calmly on his mother's lap in a clean hospital room, the nurse holding a small syringe, a cotton swab in her other hand. The nurse is the clear subject, large and sharp, whole upper body or more in frame; anyone else is calm and only partly in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/occupations/nurse.webp"
+  ],
+  "date": "2026-12-04"
  }
 }
