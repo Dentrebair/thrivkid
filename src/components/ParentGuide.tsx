@@ -104,7 +104,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
       const from = item.image ? "Show the picture" : "The phone says the word";
       return {
         picture: item.image,
-        tip: "For you, the parent: let the child place the letters. Only the right next letter stays; a wrong one just wiggles. Tap Show if the child needs the word, and Hear to say it again.",
+        tip: "For you, the parent: let the child place the letters. Only the right next letter stays; a wrong one just wiggles. Show stays greyed out until the whole word is spelled, then Next works straight away. Hear says the word again.",
         rows: [
           ...(settings.spellingSteps === "both"
             ? [
@@ -115,7 +115,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
           ...(settings.spellingSayFirst && listeningSupported
             ? [{ action: "Say first: with the microphone on Listening, each box opens after the child says the letter. Tap it to Not listening while you talk" }]
             : []),
-          { action: "Tap Show if the child is stuck, then the button to move on", words: w },
+          { action: "When the word is spelled, tap Next", words: w },
         ],
       };
     }

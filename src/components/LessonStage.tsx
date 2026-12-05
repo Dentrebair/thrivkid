@@ -49,13 +49,25 @@ export function LessonStage({ media, text, variant, hideText, progress, panel, a
  * `waiting`: the answer has only just appeared. The button fills up over the hold and
  * does nothing until it is full (the lesson's own action checks the hold too, for the keyboard).
  */
-export function PrimaryButton({ children, onClick, waiting }: { children: ReactNode; onClick: () => void; waiting?: boolean }) {
+export function PrimaryButton({
+  children,
+  onClick,
+  waiting,
+  disabled,
+}: {
+  children: ReactNode;
+  onClick: () => void;
+  waiting?: boolean;
+  /** Greyed out and does nothing (Spelling's Show, until the word is spelled). */
+  disabled?: boolean;
+}) {
   return (
     <button
       type="button"
       className={`btn btn-primary${waiting ? " waiting" : ""}`}
       style={waiting ? { ["--hold" as string]: `${HOLD_MS}ms` } : undefined}
       aria-disabled={waiting || undefined}
+      disabled={disabled}
       onClick={waiting ? undefined : onClick}
     >
       {children}

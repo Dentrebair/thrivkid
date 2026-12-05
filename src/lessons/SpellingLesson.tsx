@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
 import { MediaView } from "../components/MediaView";
-import { useHold, usePrimaryKey } from "../engine/hooks";
+import { usePrimaryKey } from "../engine/hooks";
 import { shuffle } from "../engine/shuffle";
 import { heardLetter, listeningSupported, useLetterListener } from "../engine/listen";
 import { speak, speakLetter, speechSupported, stopSpeaking } from "../engine/speech";
@@ -16,7 +16,8 @@ import type { EngineProps } from "./shared";
  *      keyboard opens by itself; a computer's keyboard just works). No on-screen keyboard.
  * Letters are never pre-filled: the child always spells the whole word.
  * Only the right next letter stays. A wrong one gives a small nudge and nothing else: no
- * cross, no buzzer, no timer. Show fills the word in; the parent decides when to move on.
+ * cross, no buzzer, no timer. The main button stays a greyed-out Show until the child has
+ * spelled the whole word, then turns straight into Next (no answer is ever given away).
  */
 type Step = "build" | "type";
 
@@ -47,9 +48,9 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
 
   // Everything that belongs to one step, rebuilt when the step changes.
   // heardAt: the box whose letter the child has just said (Say first), -1 for none yet.
-  const fresh = () => ({ filled: word.split("").map(() => false), tiles: makeTiles(word, settings.spellingExtras), wrong: 0, shown: false, nudge: "", heardAt: -1 });
+  const fresh = () => ({ filled: word.split("").map(() => false), tiles: makeTiles(word, settings.spellingExtras), wrong: 0, nudge: "", heardAt: -1 });
   const [state, setState] = useState(fresh);
-  const { filled, tiles, wrong, shown, nudge, heardAt } = state;
+  const { filled, tiles, wrong, nudge, heardAt } = state;
   const complete = filled.every(Boolean);
   const next = filled.indexOf(false);
   const isLastStep = stepIndex === steps.length - 1;
@@ -153,18 +154,12 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     else typeRef.current?.blur();
   };
 
-  const hold = useHold(complete, stepIndex);
-
+  // Nothing happens until the word is spelled; then Next works at once.
   const primary = () => {
-    if (hold.blocked()) return;
-    if (!complete) {
-      const st = live.current;
-      commit({ ...st, filled: st.filled.map(() => true), tiles: st.tiles.map((t) => ({ ...t, used: true })), shown: true });
-      typeRef.current?.blur();
-      if (voice) speak(word);
-    } else if (!isLastStep) goStep(stepIndex + 1);
+    if (!complete) return;
+    if (!isLastStep) goStep(stepIndex + 1);
     else {
-      if (shown || wrong > 0) onMissed?.();
+      if (wrong > 0) onMissed?.();
       onFinish();
     }
   };
@@ -283,7 +278,9 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
           </SecondaryButton>
           {voice && <SecondaryButton onClick={() => speak(word)}>Hear</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary} waiting={hold.waiting}>{!complete ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
+          <PrimaryButton onClick={primary} disabled={!complete}>
+            {!complete ? "Show" : isLastStep ? finishLabel : "Next"}
+          </PrimaryButton>
         </>
       }
     />
