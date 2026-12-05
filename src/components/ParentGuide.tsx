@@ -1,5 +1,6 @@
 import { getCategory, itemsForCategory } from "../content";
 import { usePrimaryKey } from "../engine/hooks";
+import { listeningSupported } from "../engine/listen";
 import type { LessonItem, Media } from "../engine/types";
 import { useTeachingText } from "../lessons/shared";
 import { useSettings, type Settings } from "../settings";
@@ -111,6 +112,9 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
                 { action: "Tap Next. Type it: only the empty boxes; the child types on the phone or computer keyboard (tap the boxes if the phone keyboard is closed)" },
               ]
             : [{ action: `${from}. Type it: only the empty boxes; the child types on the phone or computer keyboard (tap the boxes if the phone keyboard is closed)` }]),
+          ...(settings.spellingSayFirst && listeningSupported
+            ? [{ action: "Say first: with the microphone on Listening, each box opens after the child says the letter. Tap it to Not listening while you talk" }]
+            : []),
           { action: "Tap Show if the child is stuck, then the button to move on", words: w },
         ],
       };

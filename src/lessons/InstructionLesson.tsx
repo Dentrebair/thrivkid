@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { DemonstrationView, MediaView } from "../components/MediaView";
 import { LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
-import { usePrimaryKey } from "../engine/hooks";
+import { useHold, usePrimaryKey } from "../engine/hooks";
 import type { InstructionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
@@ -14,7 +14,12 @@ export function InstructionLesson({ item, onFinish, onBack, finishLabel, skipTo 
   const [showing, setShowing] = useState(false);
   const [replay, setReplay] = useState(0);
 
-  const primary = () => (showing ? onFinish() : setShowing(true));
+  const hold = useHold(showing);
+  const primary = () => {
+    if (hold.blocked()) return;
+    if (showing) onFinish();
+    else setShowing(true);
+  };
   const back = () => (showing ? setShowing(false) : onBack?.());
   usePrimaryKey(primary);
 
@@ -42,7 +47,7 @@ export function InstructionLesson({ item, onFinish, onBack, finishLabel, skipTo 
           </SecondaryButton>
           {showing && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{showing ? finishLabel : "Show Me"}</PrimaryButton>
+          <PrimaryButton onClick={primary} waiting={hold.waiting}>{showing ? finishLabel : "Show Me"}</PrimaryButton>
         </>
       }
     />

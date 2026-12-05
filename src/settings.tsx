@@ -16,6 +16,10 @@ export interface Settings {
   spellingCapitals: boolean;
   /** Spelling: build it from tiles then type it, or type it only (a quick test). */
   spellingSteps: "both" | "type";
+  /** Spelling, type step: the child says each letter before typing it (the app listens). */
+  spellingSayFirst: boolean;
+  /** The microphone button on the type step: listening now, or not (the parent is talking, or the child spells alone). */
+  spellingListen: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -27,6 +31,8 @@ export const DEFAULT_SETTINGS: Settings = {
   spellingVoice: true,
   spellingCapitals: false,
   spellingSteps: "both",
+  spellingSayFirst: false,
+  spellingListen: true,
 };
 
 const STORAGE_KEY = "visual-learning.settings.v1";

@@ -1,6 +1,7 @@
 import { items } from "../content";
 import { resolveText } from "../engine/text";
 import type { LanguageLevel } from "../engine/types";
+import { listeningSupported } from "../engine/listen";
 import { speechSupported } from "../engine/speech";
 import { navigate } from "../router";
 import { useSettings } from "../settings";
@@ -134,6 +135,17 @@ export function SettingsScreen() {
           {speechSupported
             ? "The voice is the phone's own. A real keyboard works in both steps."
             : "This browser has no voice, so spelling stays silent. A real keyboard always works."}
+        </p>
+        <label className={`option${settings.spellingSayFirst ? " on" : ""}`}>
+          <input type="checkbox" checked={settings.spellingSayFirst} onChange={(e) => update({ spellingSayFirst: e.target.checked })} />
+          <span className="option-name">Say each letter before typing it</span>
+        </label>
+        <p className="hint">
+          {!listeningSupported
+            ? "This browser cannot listen. Open the app in Safari on iPhone, or in Chrome."
+            : settings.spellingSayFirst
+              ? "On the type step a microphone button appears under the boxes. While it says Listening, each box opens only after the app hears that letter. Tap it to Not listening while you talk, or when the child spells alone: then typing works as usual. Needs internet: Safari and Chrome send the sound to Apple or Google to recognise it."
+              : "Off: the app never listens."}
         </p>
         <button type="button" className="link-btn" onClick={() => navigate("/my-words")}>
           My spelling words ›

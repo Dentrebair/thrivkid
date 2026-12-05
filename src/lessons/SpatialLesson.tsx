@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { MediaView } from "../components/MediaView";
 import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
-import { usePrimaryKey } from "../engine/hooks";
+import { useHold, usePrimaryKey } from "../engine/hooks";
 import { splitOnWord } from "../engine/text";
 import type { SpatialItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
@@ -14,7 +14,12 @@ export function SpatialLesson({ item, onFinish, onBack, finishLabel, skipTo }: E
   const t = useTeachingText();
   const [revealed, setRevealed] = useState(false);
 
-  const primary = () => (revealed ? onFinish() : setRevealed(true));
+  const hold = useHold(revealed);
+  const primary = () => {
+    if (hold.blocked()) return;
+    if (revealed) onFinish();
+    else setRevealed(true);
+  };
   const back = () => (revealed ? setRevealed(false) : onBack?.());
   usePrimaryKey(primary);
 
@@ -44,7 +49,7 @@ export function SpatialLesson({ item, onFinish, onBack, finishLabel, skipTo }: E
             Back
           </SecondaryButton>
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{revealed ? finishLabel : "Show"}</PrimaryButton>
+          <PrimaryButton onClick={primary} waiting={hold.waiting}>{revealed ? finishLabel : "Show"}</PrimaryButton>
         </>
       }
     />

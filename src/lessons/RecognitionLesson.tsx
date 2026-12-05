@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { MediaView } from "../components/MediaView";
 import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
-import { usePrimaryKey } from "../engine/hooks";
+import { useHold, usePrimaryKey } from "../engine/hooks";
 import type { RecognitionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
@@ -19,7 +19,10 @@ export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo 
   const step = steps[stepIndex];
   const isLastStep = stepIndex === steps.length - 1;
 
+  const hold = useHold(revealed, stepIndex);
+
   const primary = () => {
+    if (hold.blocked()) return;
     if (!revealed) setRevealed(true);
     else if (!isLastStep) {
       setStepIndex(stepIndex + 1);
@@ -51,7 +54,7 @@ export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo 
             Back
           </SecondaryButton>
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{!revealed ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
+          <PrimaryButton onClick={primary} waiting={hold.waiting}>{!revealed ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
         </>
       }
     />

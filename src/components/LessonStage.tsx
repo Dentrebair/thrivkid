@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { HOLD_MS } from "../engine/hooks";
 
 export type TextVariant = "question" | "answer" | "command";
 
@@ -44,9 +45,19 @@ export function LessonStage({ media, text, variant, hideText, progress, panel, a
   );
 }
 
-export function PrimaryButton({ children, onClick }: { children: ReactNode; onClick: () => void }) {
+/**
+ * `waiting`: the answer has only just appeared. The button fills up over the hold and
+ * does nothing until it is full (the lesson's own action checks the hold too, for the keyboard).
+ */
+export function PrimaryButton({ children, onClick, waiting }: { children: ReactNode; onClick: () => void; waiting?: boolean }) {
   return (
-    <button type="button" className="btn btn-primary" onClick={onClick}>
+    <button
+      type="button"
+      className={`btn btn-primary${waiting ? " waiting" : ""}`}
+      style={waiting ? { ["--hold" as string]: `${HOLD_MS}ms` } : undefined}
+      aria-disabled={waiting || undefined}
+      onClick={waiting ? undefined : onClick}
+    >
       {children}
     </button>
   );

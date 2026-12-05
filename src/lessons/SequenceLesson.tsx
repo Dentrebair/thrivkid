@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { DemonstrationView, MediaView } from "../components/MediaView";
 import { LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
-import { usePrimaryKey } from "../engine/hooks";
+import { useHold, usePrimaryKey } from "../engine/hooks";
 import type { SequenceItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
@@ -18,7 +18,9 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: 
   const showing = stepIndex >= 0;
   const isLastStep = stepIndex === item.steps.length - 1;
 
+  const hold = useHold(showing, stepIndex);
   const primary = () => {
+    if (hold.blocked()) return;
     if (!isLastStep) setStepIndex(stepIndex + 1);
     else onFinish();
   };
@@ -58,7 +60,7 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: 
           </SecondaryButton>
           {showing && !frameForStep && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{!showing ? "Show Me" : isLastStep ? finishLabel : "Next Step"}</PrimaryButton>
+          <PrimaryButton onClick={primary} waiting={hold.waiting}>{!showing ? "Show Me" : isLastStep ? finishLabel : "Next Step"}</PrimaryButton>
         </>
       }
     />

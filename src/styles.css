@@ -458,6 +458,52 @@ section:first-of-type .group-title {
   box-shadow: inset 0 1px 0 color-mix(in oklab, var(--glint) 35%, transparent), 0 0 0 var(--rule-hair) var(--color-accent-deep), 0 var(--press-depth) 0 var(--color-accent-deep);
 }
 
+/*
+ * Right after the answer appears, Next holds for a few seconds (--hold, set by the button)
+ * so the child stays with the answer. The green fills in from the left; full means ready.
+ */
+.btn-primary.waiting {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  cursor: default;
+  background: var(--color-paper-3);
+  color: var(--color-ink-2);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule), 0 var(--press-depth) 0 var(--color-rule);
+}
+
+.btn-primary.waiting::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-accent-soft);
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: hold-fill var(--hold, 6s) linear forwards;
+}
+
+/* Hover and press look the same as at rest: nothing happens yet. */
+.btn.btn-primary.waiting:hover,
+.btn.btn-primary.waiting:active {
+  transform: none;
+  background: var(--color-paper-3);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule), 0 var(--press-depth) 0 var(--color-rule);
+}
+
+@keyframes hold-fill {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Without motion the fill would jump to full at once and look ready: leave it out. */
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary.waiting::before {
+    display: none;
+  }
+}
+
 .btn-primary:hover:not(:disabled) {
   background: var(--color-accent-deep);
 }
@@ -1460,4 +1506,63 @@ section:first-of-type .group-title {
   .stage:has(.spell-slots.typing) .spell {
     margin-bottom: auto;
   }
+}
+
+/*
+ * Say first. The next box waits for the letter to be heard (dashed ring), then opens
+ * (solid ring on a soft green) so the child can type it.
+ */
+.spell-slots .slot.next.say,
+.spell-slots.typing:has(.type-catcher:focus) .slot.next.say {
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 2px color-mix(in oklab, var(--color-accent) 45%, transparent), inset 0 -4px 0 color-mix(in oklab, var(--color-accent) 45%, transparent);
+  outline: 2px dashed var(--color-accent);
+  outline-offset: 3px;
+}
+
+.spell-slots .slot.next.heard,
+.spell-slots.typing:has(.type-catcher:focus) .slot.next.heard {
+  background: var(--color-accent-soft);
+  box-shadow: inset 0 0 0 2px var(--color-accent), inset 0 -4px 0 var(--color-accent);
+}
+
+/* The parent's microphone switch, under the boxes: plain while off, green while listening. */
+.listen-btn {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: var(--tap-sm);
+  padding: 0 var(--space-md);
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+
+.listen-btn.on {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+  box-shadow: inset 0 0 0 var(--rule-hair) var(--color-accent);
+}
+
+.listen-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.listen-icon {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
 }

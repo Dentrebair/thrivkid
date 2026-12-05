@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
 import { MediaView } from "../components/MediaView";
-import { usePrimaryKey } from "../engine/hooks";
+import { useHold, usePrimaryKey } from "../engine/hooks";
 import { shuffle } from "../engine/shuffle";
+import { heardLetter, listeningSupported, useLetterListener } from "../engine/listen";
 import { speak, speakLetter, speechSupported, stopSpeaking } from "../engine/speech";
 import type { SpellingItem } from "../engine/types";
 import { useSettings } from "../settings";
@@ -34,7 +35,7 @@ function makeTiles(word: string, extras: number): Tile[] {
 }
 
 export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, onMissed }: EngineProps<SpellingItem>) {
-  const { settings } = useSettings();
+  const { settings, update } = useSettings();
   const steps: Step[] = settings.spellingSteps === "type" ? ["type"] : ["build", "type"];
   const [stepIndex, setStepIndex] = useState(0);
   const step = steps[stepIndex];
@@ -45,9 +46,10 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   const typeRef = useRef<HTMLInputElement>(null);
 
   // Everything that belongs to one step, rebuilt when the step changes.
-  const fresh = () => ({ filled: word.split("").map(() => false), tiles: makeTiles(word, settings.spellingExtras), wrong: 0, shown: false, nudge: "" });
+  // heardAt: the box whose letter the child has just said (Say first), -1 for none yet.
+  const fresh = () => ({ filled: word.split("").map(() => false), tiles: makeTiles(word, settings.spellingExtras), wrong: 0, shown: false, nudge: "", heardAt: -1 });
   const [state, setState] = useState(fresh);
-  const { filled, tiles, wrong, shown, nudge } = state;
+  const { filled, tiles, wrong, shown, nudge, heardAt } = state;
   const complete = filled.every(Boolean);
   const next = filled.indexOf(false);
   const isLastStep = stepIndex === steps.length - 1;
@@ -76,6 +78,23 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     setState(st);
   };
 
+  /*
+   * Say first (a parent setting): on the type step, while the microphone button is on
+   * Listening, a box opens only after the child says its letter. Not listening (the parent
+   * is talking, or the child spells alone) means typing works as usual.
+   */
+  const sayFirst = settings.spellingSayFirst && listeningSupported && step === "type";
+  const listen = useLetterListener(sayFirst && settings.spellingListen && !complete, (said) => {
+    const st = live.current;
+    const at = st.filled.indexOf(false);
+    if (at === -1 || st.heardAt === at) return;
+    if (said.some((t) => heardLetter(t, word[at]))) {
+      listen.consume();
+      commit({ ...st, heardAt: at, nudge: "" });
+    }
+  });
+  const mustSay = sayFirst && settings.spellingListen && listen.status === "listening";
+
   /** `from` names what was pressed ("tile-3"), so that one thing can nudge. */
   const place = (letter: string, from = "", tileId?: number) => {
     const st = live.current;
@@ -84,6 +103,11 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     const l = letter.toLowerCase();
     if (l !== word[at]) {
       commit({ ...st, wrong: st.wrong + 1, nudge: from || "slot" });
+      return;
+    }
+    // The right letter, but not said yet: a wiggle, not a mistake.
+    if (mustSay && st.heardAt !== at) {
+      commit({ ...st, nudge: "say", wrong: st.wrong });
       return;
     }
     const nowFilled = st.filled.slice();
@@ -129,7 +153,10 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     else typeRef.current?.blur();
   };
 
+  const hold = useHold(complete, stepIndex);
+
   const primary = () => {
+    if (hold.blocked()) return;
     if (!complete) {
       const st = live.current;
       commit({ ...st, filled: st.filled.map(() => true), tiles: st.tiles.map((t) => ({ ...t, used: true })), shown: true });
@@ -157,7 +184,9 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
         {slots.map((ch, i) => (
           <span
             key={`${i}-${i === next ? wrong : 0}`}
-            className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}`}
+            className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}${
+              i === next && !complete && mustSay ? (heardAt === next ? " heard" : " say") : ""
+            }`}
             aria-hidden="true"
           >
             {filled[i] ? show(ch) : ""}
@@ -189,6 +218,31 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
           enterKeyHint="next"
         />
       </div>
+
+      {sayFirst && !complete && (
+        <button
+          type="button"
+          className={`listen-btn${mustSay ? " on" : ""}`}
+          aria-pressed={settings.spellingListen}
+          // Keep the phone keyboard open: the tap must not take focus from the type box.
+          onPointerDown={(e) => e.preventDefault()}
+          onMouseDown={(e) => e.preventDefault()}
+          onClick={() => update({ spellingListen: !settings.spellingListen })}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true" className="listen-icon">
+            <rect x="9" y="3" width="6" height="11" rx="3" />
+            <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" />
+            {!mustSay && <path d="M4 4l16 16" />}
+          </svg>
+          {!settings.spellingListen
+            ? "Not listening"
+            : listen.status === "blocked"
+              ? "Microphone blocked"
+              : listen.status === "offline"
+                ? "No internet: not listening"
+                : "Listening"}
+        </button>
+      )}
 
       {step === "build" && (
         <div className="letter-tiles" role="group" aria-label="Letters">
@@ -229,7 +283,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
           </SecondaryButton>
           {voice && <SecondaryButton onClick={() => speak(word)}>Hear</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{!complete ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
+          <PrimaryButton onClick={primary} waiting={hold.waiting}>{!complete ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
         </>
       }
     />
