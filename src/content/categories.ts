@@ -1,5 +1,6 @@
 import type { Category } from "../engine/types";
 import { img } from "./helpers";
+import { oddOneOutCategories } from "./items/odd-one-out";
 import { spellingCategories } from "./items/spelling";
 
 /**
@@ -53,4 +54,7 @@ export const categories: Category[] = [
 
   // Actions
   { id: "actions", title: "Actions", modeId: "actions" },
+
+  // Odd One Out: Basic, Medium, Complex (see items/odd-one-out.ts)
+  ...oddOneOutCategories,
 ];

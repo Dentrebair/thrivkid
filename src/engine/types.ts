@@ -123,7 +123,22 @@ export interface SpellingItem extends ItemBase {
   image?: Media;
 }
 
-export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem | SpellingItem;
+/**
+ * Odd one out: four pictures, three that go together and one that doesn't. The child taps
+ * the different one. The engine puts the four in a new random order each time.
+ */
+export interface OddOneOutItem extends ItemBase {
+  kind: "odd-one-out";
+  /** The three that go together: the same photo three times, or three things of one group. */
+  same: Media[];
+  /** The different one. */
+  odd: Media;
+  question: TeachingText;
+  /** Said and shown once the different one is found, e.g. "Ball is different". */
+  answer: TeachingText;
+}
+
+export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem | SpellingItem | OddOneOutItem;
 export type LessonKind = LessonItem["kind"];
 
 /* ---------- Navigation ---------- */

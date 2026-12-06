@@ -1,5 +1,6 @@
 import type { LessonItem } from "../engine/types";
 import { InstructionLesson } from "./InstructionLesson";
+import { OddOneOutLesson } from "./OddOneOutLesson";
 import { RecognitionLesson } from "./RecognitionLesson";
 import { SequenceLesson } from "./SequenceLesson";
 import { SpatialLesson } from "./SpatialLesson";
@@ -20,5 +21,7 @@ export function LessonEngine(props: EngineProps<LessonItem>) {
       return <SequenceLesson {...props} item={item} />;
     case "spelling":
       return <SpellingLesson {...props} item={item} />;
+    case "odd-one-out":
+      return <OddOneOutLesson {...props} item={item} />;
   }
 }

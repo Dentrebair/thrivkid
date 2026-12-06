@@ -19,6 +19,8 @@ export interface EngineProps<T> {
   skipTo?: { button: ReactNode; panel: ReactNode };
   /** The child needed help with this item (spelling: a wrong letter or Show on the last step). */
   onMissed?: () => void;
+  /** The parent guide is covering the lesson (it stays mounted underneath). */
+  hidden?: boolean;
 }
 
 /** Resolve teaching text at the parent's chosen language level. */

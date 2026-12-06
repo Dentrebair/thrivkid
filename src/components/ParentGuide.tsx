@@ -99,6 +99,17 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
           { action: "Tap Show Me, then Next Step", words: item.steps.map(t).join(" → ") },
         ],
       };
+    case "odd-one-out":
+      return {
+        picture: item.same[0],
+        tip: "For you, the parent: the app asks the question out loud and the child taps a picture. A wrong tap changes nothing on the screen; the app just asks again. The different one is in a new place every time.",
+        rows: [
+          { action: "The app asks", words: t(item.question) },
+          { action: "The child taps the different picture. It is outlined and named", words: t(item.answer) },
+          { action: "Stuck? Tap Show to outline and name it" },
+          { action: "Tap Next" },
+        ],
+      };
     case "spelling": {
       const w = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
       const from = item.image ? "Show the picture" : "The phone says the word";

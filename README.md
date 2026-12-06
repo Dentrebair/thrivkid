@@ -55,6 +55,7 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 | People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is giving medicine?* → *Doctor is giving medicine* |
 | Spelling | `SpellingLesson` | apple photo → build *apple* from mixed letter tiles → type it with no clues. **Simple** (3–5 letters) and **Complex** (6 or more) open like folders, each with Fruits, Vegetables, Animals & birds, Vehicles, Home things, School, Clothes and Food; plus **My words** (the parent's own, kept on the device) |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
+| Odd One Out | `OddOneOutLesson` | four photos → *Which one is different?* → the child taps one → *Ball is different*. **Basic**: the same photo three times and one from a far-off group (banana ×3, ball). **Medium**: the same photo three times and one from the same group (apple ×3, mango). **Complex**: three different things of one group and one from another (apple, banana, grapes, bus) |
 | Random Practice | any | a shuffled mix from the modes you pick |
 
 A mode with one category opens that lesson directly. A category with `parentId` sits inside another tile instead of on the mode screen (Food → Breakfast).
@@ -63,7 +64,7 @@ On every screen the sentence sits **above** the picture (its space is kept while
 
 Occupations always follow the same pattern: name the profession (*This is nurse*), where they work, with the person at that place (*Where work?* → *Nurse works hospital*), then who is doing the job in the picture (*Who is checking temperature?* → *Nurse is checking temperature*). Only jobs a child in Chennai sees in everyday life. People in commands are *man* and *woman* (*Come to man*), not family names.
 
-## The five engines
+## The six engines
 
 Each item has a `kind`, and that alone picks the engine. There is no component per topic.
 
@@ -71,6 +72,7 @@ Each item has a `kind`, and that alone picks the engine. There is no component p
 - **spatial**: picture, one question (asked aloud, listed in the guide), one answer, with `concept` (e.g. `"under"`) highlighted in colour. The highlight only changes colour; the text stays as written.
 - **instruction**: optional `promptMedia` (the object and destination); the parent says the command. **Show Me** reveals the command and the `demonstration`: 2–3 still photos that appear one after another with arrows, each with a short phrase ("Take cup" → "Go to kitchen" → "Keep cup on counter"), or a single GIF/video. **Again** replays it.
 - **sequence**: like instruction, but after Show Me the parent steps through `steps` one at a time (first → next → last), with one demonstration photo per step.
+- **odd-one-out**: `same` (three photos: one photo three times, or three of one group) and `odd` (the different one). The app shows and says *Which one is different?* and shuffles the four into a new order each time (a row of four on a wide screen, two by two on an upright phone). Tapping the different one rings it, fades the other three and says the `answer` (*Ball is different*); a wrong tap changes nothing on screen and the question is just asked again (no red, no buzzer, no timer). **Show** does the same for a stuck child, then **Next**. Only photos already in Learn Things are used; see [`src/content/items/odd-one-out.ts`](src/content/items/odd-one-out.ts).
 - **spelling**: a `word` (lowercase a–z) and an optional photo. Two steps on the same photo (or from the sound when there is no photo): **build it** (mixed letter tiles: the word's letters plus a few others; the child picks the right ones), then **type it** (only the empty boxes; the child types on the device's own keyboard: the phone keyboard opens when the step starts, or by tapping the boxes; there is no on-screen keyboard). Letters are never pre-filled. A computer keyboard works in both steps. Only the right next letter stays; a wrong one wiggles, with no cross, buzzer or timer. The main button is a greyed-out **Show** that does nothing until the child has spelled the whole word; then it becomes **Next** and works at once. The phone's own voice (Indian English when installed) says each letter by its name ("ay", "bee": never "capital A") and then the word; **Hear** repeats it. A word with a wrong letter on the last step counts as missed, and the end screen offers **Practise missed words**. Parent settings: extra letters on the tiles (0/2/4), both steps or type it only (a quick test), voice on/off, capital letters. **Say first** (Parent settings, off by default): on the type step a microphone button appears under the boxes. While it says *Listening*, each box opens only after the app hears the child say that letter (the browser's own speech recognition, Safari or Chrome, needs internet; sound-alikes such as "yes" for s and "you" for u count; the app's own voice never does). Tap it to *Not listening* while the parent talks or when the child spells alone, and typing works as usual. See [`src/engine/listen.ts`](src/engine/listen.ts). **My words** (Parent settings → My spelling words, or Spelling → Edit my words): type a word, pick a photo from the app's library or none; stored in this browser only.
 
 The only code that branches on `kind` is [`src/lessons/LessonEngine.tsx`](src/lessons/LessonEngine.tsx).
@@ -164,7 +166,7 @@ Not in the MVP. The seams are already in place:
 src/
   engine/      types, text resolution, shuffle, keyboard + fullscreen hooks
   content/     modes, categories, shared media, items/*.ts
-  lessons/     RecognitionLesson, SpatialLesson, InstructionLesson, SequenceLesson
+  lessons/     RecognitionLesson, SpatialLesson, InstructionLesson, SequenceLesson, SpellingLesson, OddOneOutLesson
   components/  MediaView (all media types + placeholder), LessonStage (the one layout)
   screens/     Home, ModeScreen, LessonPlayer, Practice, SettingsScreen
 scripts/

@@ -1520,3 +1520,97 @@ section:first-of-type .group-title {
   stroke-width: 2;
   stroke-linecap: round;
 }
+
+/* ---------- Odd one out ---------- */
+
+/*
+ * Four photos (all 4:3), as big as the space allows: two by two on a phone held upright,
+ * a row of four on a wide screen. The frame is a size container so each card can be sized
+ * from both the width and the height it has.
+ */
+.odd-frame {
+  width: 100%;
+  height: 100%;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+
+.odd-grid {
+  --gap: var(--space-sm);
+  --cell: min((100cqw - var(--gap)) / 2, (100cqh - var(--gap)) / 2 * 4 / 3);
+  display: grid;
+  grid-template-columns: repeat(2, var(--cell));
+  grid-auto-rows: calc(var(--cell) * 3 / 4);
+  gap: var(--gap);
+}
+
+@container (min-aspect-ratio: 8/3) {
+  .odd-grid {
+    --cell: min((100cqw - 3 * var(--gap)) / 4, 100cqh * 4 / 3);
+    grid-template-columns: repeat(4, var(--cell));
+  }
+}
+
+/* The card is the photo, edge to edge. */
+.odd-pic {
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-photo);
+  overflow: hidden;
+  background: var(--color-photo-well);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule);
+  touch-action: manipulation;
+  user-select: none;
+  transition: transform var(--dur-micro) var(--ease-out), opacity var(--dur-short) var(--ease-out);
+}
+
+.odd-pic > .media,
+.odd-pic > .media-placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-width: none;
+  max-height: none;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+.odd-pic:active:not([aria-disabled]) {
+  transform: scale(0.97);
+}
+
+.odd-pic:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  transition: none;
+}
+
+.odd-pic[aria-disabled] {
+  cursor: default;
+}
+
+/* Found (or shown): a thick ring round the different one; the other three step back. */
+.odd-pic.right {
+  overflow: visible;
+  box-shadow: 0 0 0 5px var(--color-accent);
+}
+
+.odd-pic.right > .media {
+  border-radius: var(--radius-photo);
+}
+
+.odd-grid.done .odd-pic:not(.right) {
+  opacity: 0.3;
+}
+
+/* Phone upright: the photos sit right under the question, like every other lesson's picture. */
+@media (orientation: portrait) {
+  .odd-frame {
+    place-items: start center;
+  }
+}

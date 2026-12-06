@@ -9,4 +9,5 @@ export const modes: Mode[] = [
   { id: "people-places", title: "People & Places", example: "This is doctor", cover: img("/media/occupations/doctor.webp", "Doctor") },
   { id: "spelling", title: "Spelling", example: "apple", cover: img("/media/fruits/apple.webp", "Apple") },
   { id: "actions", title: "Actions", example: "Boy running", cover: img("/media/actions/boy-running.webp", "Boy running") },
+  { id: "odd-one-out", title: "Odd One Out", example: "Which one is different?", cover: img("/media/fruits/banana.webp", "Banana") },
 ];

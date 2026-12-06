@@ -113,6 +113,7 @@ export function LessonPlayer({ title, items: allItems, onClose, onRestart, guide
             <LessonEngine
               key={`${index}-${item.id}`}
               item={item}
+              hidden={!!guide}
               finishLabel={finishLabel}
               skipTo={skipTo}
               onFinish={() => (isLast ? setDone(true) : goTo(index + 1))}

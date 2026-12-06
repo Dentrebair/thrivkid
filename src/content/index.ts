@@ -4,6 +4,7 @@ import { modes } from "./modes";
 import { conceptItems, positionItems } from "./items/concepts";
 import { goItems, putItItems, sequenceItems, sortingItems } from "./items/instructions";
 import { mealItems } from "./items/meals";
+import { oddOneOutItems } from "./items/odd-one-out";
 import { actionItems, peoplePlacesItems } from "./items/people-places";
 import { spellingItems } from "./items/spelling";
 import { thingItems } from "./items/things";
@@ -24,6 +25,7 @@ export const items: LessonItem[] = [
   ...peoplePlacesItems,
   ...actionItems,
   ...spellingItems,
+  ...oddOneOutItems,
 ];
 
 export const getMode = (id: string): Mode | undefined => modes.find((m) => m.id === id);

@@ -4,6 +4,7 @@ import type { LessonItem, Media, TeachingText } from "../engine/types";
 import { categories, items, modes } from "./index";
 import { MY_WORDS, cleanWord } from "./myWords";
 import { SPELL_COMPLEX, SPELL_SIMPLE } from "./items/spelling";
+import { ODD_BASIC, ODD_COMPLEX, ODD_MEDIUM } from "./items/odd-one-out";
 
 function allMedia(item: LessonItem): Media[] {
   switch (item.kind) {
@@ -16,6 +17,8 @@ function allMedia(item: LessonItem): Media[] {
       return [...(item.promptMedia ?? []), ...[item.demonstration].flat()];
     case "spelling":
       return item.image ? [item.image] : [];
+    case "odd-one-out":
+      return [...item.same, item.odd];
   }
 }
 
@@ -31,6 +34,8 @@ function allText(item: LessonItem): TeachingText[] {
       return [item.command, ...item.steps];
     case "spelling":
       return [item.word];
+    case "odd-one-out":
+      return [item.question, item.answer];
   }
 }
 
@@ -130,6 +135,31 @@ describe("content", () => {
         if (item.categoryId.startsWith(`${SPELL_SIMPLE}-`)) expect(item.word.length, item.id).toBeLessThanOrEqual(5);
         if (item.categoryId.startsWith(`${SPELL_COMPLEX}-`)) expect(item.word.length, item.id).toBeGreaterThanOrEqual(6);
       }
+    }
+  });
+
+  // Every photo on disk, as "/public/media/fruits/banana.webp" (Vite lists them; nothing is loaded).
+  const photosOnDisk = new Set(Object.keys(import.meta.glob("/public/media/**/*.webp")));
+
+  it("builds odd-one-out sets the way their level says, from photos that exist", () => {
+    const folder = (m: Media) => m.src.split("/")[2];
+    const odd = items.filter((i) => i.kind === "odd-one-out");
+    for (const level of [ODD_BASIC, ODD_MEDIUM, ODD_COMPLEX]) expect(odd.filter((i) => i.categoryId === level).length, level).toBeGreaterThanOrEqual(8);
+    for (const item of odd) {
+      expect(item.same.length, item.id).toBe(3);
+      for (const m of [...item.same, item.odd]) expect(photosOnDisk.has(`/public${m.src}`), m.src).toBe(true);
+      // The different one is never one of the three.
+      expect(item.same.map((m) => m.src), item.id).not.toContain(item.odd.src);
+      const sameSrcs = new Set(item.same.map((m) => m.src));
+      const sameFolders = new Set(item.same.map(folder));
+      if (item.categoryId === ODD_BASIC || item.categoryId === ODD_MEDIUM) expect(sameSrcs.size, item.id).toBe(1);
+      if (item.categoryId === ODD_COMPLEX) {
+        expect(sameSrcs.size, item.id).toBe(3);
+        expect(sameFolders.size, item.id).toBe(1);
+      }
+      // Medium: the different one is from the same group. Basic and Complex: from another group.
+      if (item.categoryId === ODD_MEDIUM) expect(folder(item.odd), item.id).toBe(folder(item.same[0]));
+      else expect(folder(item.odd), item.id).not.toBe(folder(item.same[0]));
     }
   });
 });
