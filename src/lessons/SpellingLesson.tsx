@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { BackButton, LessonStage, PrimaryButton, SpeakerButton } from "../components/LessonStage";
 import { MediaView } from "../components/MediaView";
 import { usePrimaryKey } from "../engine/hooks";
 import { shuffle } from "../engine/shuffle";
@@ -273,13 +273,12 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
       progress={{ count: steps.length, index: stepIndex }}
       actions={
         <>
-          <SecondaryButton onClick={back} disabled={stepIndex === 0 && !onBack}>
-            Back
-          </SecondaryButton>
-          {voice && <SecondaryButton onClick={() => speak(word)}>Hear</SecondaryButton>}
+          <BackButton onClick={back} disabled={stepIndex === 0 && !onBack} />
+          {voice && <SpeakerButton onClick={() => speak(word)} />}
           {skipTo?.button}
+          {/* Greyed out until the word is spelled: the app never gives the answer. */}
           <PrimaryButton onClick={primary} disabled={!complete}>
-            {!complete ? "Show" : isLastStep ? finishLabel : "Next"}
+            {isLastStep ? finishLabel : "Next"}
           </PrimaryButton>
         </>
       }

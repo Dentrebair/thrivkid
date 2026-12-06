@@ -83,13 +83,13 @@ export interface SpatialItem extends ItemBase {
 }
 
 /**
- * How an action is demonstrated after Show Me:
+ * How an action is demonstrated once i is tapped:
  * - one GIF or video, or
  * - 2+ still frames shown in order ("child holding bottle" → "child keeping bottle on table").
  */
 export type Demonstration = Media | Media[];
 
-/** Command → child does it → parent taps Show Me → demonstration. */
+/** Command → child does it → parent taps i → demonstration. */
 export interface InstructionItem extends ItemBase {
   kind: "instruction";
   command: TeachingText;
@@ -101,7 +101,7 @@ export interface InstructionItem extends ItemBase {
 }
 
 /**
- * Multi-step command. After Show Me, the parent steps through first → next → last.
+ * Multi-step command. Once i is tapped, the parent steps through first → next → last.
  * If `demonstration` is a list of frames, frame N is shown with step N.
  */
 export interface SequenceItem extends ItemBase {
@@ -138,7 +138,18 @@ export interface OddOneOutItem extends ItemBase {
   answer: TeachingText;
 }
 
-export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem | SpellingItem | OddOneOutItem;
+/**
+ * Write it: the photo only; the child writes the word on paper. The parent taps Next once
+ * it is written (not before 7 seconds). i shows the word while the child needs it.
+ */
+export interface WritingItem extends ItemBase {
+  kind: "writing";
+  /** Lowercase letters a–z only. */
+  word: string;
+  image: Media;
+}
+
+export type LessonItem = RecognitionItem | SpatialItem | InstructionItem | SequenceItem | SpellingItem | OddOneOutItem | WritingItem;
 export type LessonKind = LessonItem["kind"];
 
 /* ---------- Navigation ---------- */

@@ -33,7 +33,7 @@ export function ParentGuide({ categoryId, onClose, closeLabel }: { categoryId: s
       <div className="guide-body">
         <h2 className="guide-title">How to teach {category?.title ?? "this lesson"}</h2>
         <p className="guide-tip">
-          {tip ?? "For you, the parent: the child sees only the picture. Say the words out loud, wait for the child to answer, then tap the button."}
+          {tip ?? "For you, the parent: the child sees only the picture. Say the words out loud and wait for the child to answer. i shows the answer and hides it again; Next moves on."}
         </p>
 
         <div className="guide-example">
@@ -67,7 +67,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
         picture: item.image,
         rows: item.learningSteps.flatMap((s, i) => [
           { action: i === 0 ? "Ask" : "Tap Next, then ask", words: t(s.question) },
-          { action: "Tap Show", words: t(s.answer) },
+          { action: "Tap i to show the answer (tap i again to hide it)", words: t(s.answer) },
         ]),
       };
     case "spatial":
@@ -75,7 +75,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
         picture: item.image,
         rows: [
           { action: "Ask", words: t(item.question) },
-          { action: "Tap Show", words: t(item.answer) },
+          { action: "Tap i to show the answer (tap i again to hide it)", words: t(item.answer) },
         ],
       };
     case "instruction": {
@@ -86,7 +86,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
         rows: [
           { action: "Say", words: t(item.command) },
           { action: "Let the child try it for real" },
-          { action: "Tap Show Me", words: phrases.length ? phrases.join(" → ") : t(item.command) },
+          { action: "Tap i to show how it is done, then Next", words: phrases.length ? phrases.join(" → ") : t(item.command) },
         ],
       };
     }
@@ -96,26 +96,37 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
         rows: [
           { action: "Say", words: t(item.command) },
           { action: "Let the child try it for real" },
-          { action: "Tap Show Me, then Next Step", words: item.steps.map(t).join(" → ") },
+          { action: "Tap i to show how it is done, then Next Step for each step", words: item.steps.map(t).join(" → ") },
         ],
       };
     case "odd-one-out":
       return {
         picture: item.same[0],
-        tip: "For you, the parent: the app asks the question out loud and the child taps a picture. A wrong tap changes nothing on the screen; the app just asks again. The different one is in a new place every time.",
+        tip: "For you, the parent: the app asks the question out loud and the child taps a picture. A wrong tap changes nothing on the screen; the app just asks again. The app never gives the answer: Next stays greyed out until the child finds the different one. It is in a new place every time.",
         rows: [
           { action: "The app asks", words: t(item.question) },
           { action: "The child taps the different picture. It is outlined and named", words: t(item.answer) },
-          { action: "Stuck? Tap Show to outline and name it" },
-          { action: "Tap Next" },
+          { action: "Then tap Next" },
         ],
       };
+    case "writing": {
+      const w = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
+      return {
+        picture: item.image,
+        tip: "For you, the parent: the child writes the word on paper. Next stays greyed out for the first 7 seconds, so there is time to write. If the child needs help, i shows the word; tap i again to hide it. The speaker says the word slowly.",
+        rows: [
+          { action: "Show the picture. The child writes the word" },
+          { action: "Needs help? Tap i to show the word, i again to hide it", words: w },
+          { action: "When it is written, tap Next" },
+        ],
+      };
+    }
     case "spelling": {
       const w = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
       const from = item.image ? "Show the picture" : "The phone says the word";
       return {
         picture: item.image,
-        tip: "For you, the parent: let the child place the letters. Only the right next letter stays; a wrong one just wiggles. Show stays greyed out until the whole word is spelled, then Next works straight away. Hear says the word again.",
+        tip: "For you, the parent: let the child place the letters. Only the right next letter stays; a wrong one just wiggles. Next stays greyed out until the whole word is spelled, then works straight away. The speaker says the word again.",
         rows: [
           ...(settings.spellingSteps === "both"
             ? [

@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { DemonstrationView, MediaView } from "../components/MediaView";
-import { LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { BackButton, InfoToggle, LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
 import { usePrimaryKey } from "../engine/hooks";
 import type { SequenceItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
- * Multi-step command. Like InstructionLesson, but after Show Me the parent
- * walks through the steps one at a time (first → next → last) under the GIF.
+ * Multi-step command. Like InstructionLesson, but while i is on the parent walks
+ * through the steps one at a time (first → next → last) under the GIF. i again hides them.
  */
 export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<SequenceItem>) {
   const t = useTeachingText();
@@ -19,10 +19,10 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: 
   const isLastStep = stepIndex === item.steps.length - 1;
 
   const primary = () => {
-    if (!isLastStep) setStepIndex(stepIndex + 1);
+    if (showing && !isLastStep) setStepIndex(stepIndex + 1);
     else onFinish();
   };
-  const back = () => (showing ? setStepIndex(stepIndex - 1) : onBack?.());
+  const back = () => (stepIndex > 0 ? setStepIndex(stepIndex - 1) : onBack?.());
   usePrimaryKey(primary);
 
   // One frame per step: show the frame that matches the current step.
@@ -53,12 +53,11 @@ export function SequenceLesson({ item, onFinish, onBack, finishLabel, skipTo }: 
       progress={showing ? { count: item.steps.length, index: stepIndex } : undefined}
       actions={
         <>
-          <SecondaryButton onClick={back} disabled={!showing && !onBack}>
-            Back
-          </SecondaryButton>
+          <BackButton onClick={back} disabled={stepIndex <= 0 && !onBack} />
           {showing && !frameForStep && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{!showing ? "Show Me" : isLastStep ? finishLabel : "Next Step"}</PrimaryButton>
+          <InfoToggle on={showing} onToggle={() => setStepIndex(showing ? -1 : 0)} />
+          <PrimaryButton onClick={primary}>{showing && !isLastStep ? "Next Step" : finishLabel}</PrimaryButton>
         </>
       }
     />

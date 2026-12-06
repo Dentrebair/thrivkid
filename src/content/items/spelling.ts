@@ -22,9 +22,10 @@ const C = "/media/clothes";
 const FO = "/media/food";
 const M = "/media/meals";
 
-type Words = [word: string, src: string][];
+export type Words = [word: string, src: string][];
 
-const GROUPS: { id: string; title: string; simple: Words; complex: Words }[] = [
+/** Also used by Write it (items/writing.ts): the same words and photos. */
+export const GROUPS: { id: string; title: string; simple: Words; complex: Words }[] = [
   {
     id: "fruits",
     title: "Fruits",

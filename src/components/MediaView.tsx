@@ -10,7 +10,7 @@ interface Props {
   /** Shown on the placeholder when the file is missing (demonstration shot list). */
   fallbackSteps?: string[];
   compact?: boolean;
-  /** Show the alt text on the placeholder (only after Show Me, where it can't give the answer away). */
+  /** Show the alt text on the placeholder (only once i shows the demonstration, where it can't give the answer away). */
   showAlt?: boolean;
 }
 

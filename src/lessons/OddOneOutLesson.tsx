@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { MediaView } from "../components/MediaView";
-import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { BackButton, LessonStage, PrimaryButton } from "../components/LessonStage";
 import { usePrimaryKey } from "../engine/hooks";
 import { shuffle } from "../engine/shuffle";
 import { speak, stopSpeaking } from "../engine/speech";
@@ -11,7 +11,7 @@ import { useTeachingText, type EngineProps } from "./shared";
  * Four pictures and "Which one is different?" (shown and said). The child taps one:
  * - the different one: it is outlined and named, and Next works;
  * - any other: nothing happens to it, the app just asks again (no red, no buzzer).
- * Stuck? The parent taps Show, which outlines and names the different one.
+ * The app never gives the answer: Next stays greyed out until the child has found it.
  */
 export function OddOneOutLesson({ item, onFinish, onBack, finishLabel, skipTo, hidden }: EngineProps<OddOneOutItem>) {
   const t = useTeachingText();
@@ -29,18 +29,17 @@ export function OddOneOutLesson({ item, onFinish, onBack, finishLabel, skipTo, h
   }, [hidden, done, question]);
   useEffect(() => stopSpeaking, []);
 
-  const finish = () => {
-    setDone(true);
-    speak(answer);
-  };
-
   const tap = (odd: boolean) => {
     if (done) return;
-    if (odd) finish();
-    else speak(question);
+    if (odd) {
+      setDone(true);
+      speak(answer);
+    } else speak(question);
   };
 
-  const primary = () => (done ? onFinish() : finish());
+  const primary = () => {
+    if (done) onFinish();
+  };
   const back = () => {
     if (done) setDone(false);
     else onBack?.();
@@ -73,11 +72,11 @@ export function OddOneOutLesson({ item, onFinish, onBack, finishLabel, skipTo, h
       text={done ? answer : question}
       actions={
         <>
-          <SecondaryButton onClick={back} disabled={!done && !onBack}>
-            Back
-          </SecondaryButton>
+          <BackButton onClick={back} disabled={!done && !onBack} />
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{done ? finishLabel : "Show"}</PrimaryButton>
+          <PrimaryButton onClick={primary} disabled={!done}>
+            {finishLabel}
+          </PrimaryButton>
         </>
       }
     />

@@ -18,7 +18,15 @@ function voice(): SpeechSynthesisVoice | null {
   return cached;
 }
 
-export function speak(text: string, rate = 0.8): void {
+/*
+ * Slow on purpose: "aaapple", not "apple", so the child catches every sound. One speed for
+ * the whole app (words, questions, answers); letters are a little quicker so a name like
+ * "double you" still sounds like one letter.
+ */
+const WORD_RATE = 0.6;
+const LETTER_RATE = 0.7;
+
+export function speak(text: string, rate = WORD_RATE): void {
   if (!synth) return;
   synth.cancel();
   const u = new SpeechSynthesisUtterance(text);
@@ -39,7 +47,7 @@ const LETTER_NAMES: Record<string, string> = {
   s: "ess", t: "tee", u: "you", v: "vee", w: "double you", x: "ex", y: "why", z: "zed",
 };
 
-export const speakLetter = (letter: string) => speak(LETTER_NAMES[letter.toLowerCase()] ?? letter.toLowerCase(), 0.9);
+export const speakLetter = (letter: string) => speak(LETTER_NAMES[letter.toLowerCase()] ?? letter.toLowerCase(), LETTER_RATE);
 
 export function stopSpeaking(): void {
   synth?.cancel();

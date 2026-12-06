@@ -51,7 +51,7 @@ export function PrimaryButton({
 }: {
   children: ReactNode;
   onClick: () => void;
-  /** Greyed out and does nothing (Spelling's Show, until the word is spelled). */
+  /** Greyed out and does nothing (until the word is spelled, the answer found, or 7 seconds pass). */
   disabled?: boolean;
 }) {
   return (
@@ -88,6 +88,61 @@ export function SecondaryButton({
       aria-controls={controls}
     >
       {children}
+    </button>
+  );
+}
+
+/** The three icons a lesson uses instead of words on its small buttons. Drawn, never emoji. */
+function Icon({ name }: { name: "back" | "info" | "speaker" }) {
+  return (
+    <svg className="btn-icon-svg" viewBox="0 0 24 24" aria-hidden="true">
+      {name === "back" && <path d="M19 12H5M11 6l-6 6 6 6" />}
+      {name === "info" && (
+        <>
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M12 11v6" />
+          <circle cx="12" cy="7.5" r="0.6" className="fill" />
+        </>
+      )}
+      {name === "speaker" && (
+        <>
+          <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" className="fill" />
+          <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+        </>
+      )}
+    </svg>
+  );
+}
+
+/** ← : back one step, or to the previous object. */
+export function BackButton({ onClick, disabled }: { onClick: () => void; disabled?: boolean }) {
+  return (
+    <button type="button" className="btn btn-secondary btn-icon" onClick={onClick} disabled={disabled} aria-label="Back">
+      <Icon name="back" />
+    </button>
+  );
+}
+
+/** i : shows the answer while it is on, hides it again when tapped a second time. */
+export function InfoToggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      className={`btn btn-secondary btn-icon${on ? " on" : ""}`}
+      onClick={onToggle}
+      aria-pressed={on}
+      aria-label={on ? "Hide the answer" : "Show the answer"}
+    >
+      <Icon name="info" />
+    </button>
+  );
+}
+
+/** Speaker: says the word (slowly) again. */
+export function SpeakerButton({ onClick }: { onClick: () => void }) {
+  return (
+    <button type="button" className="btn btn-secondary btn-icon" onClick={onClick} aria-label="Hear it">
+      <Icon name="speaker" />
     </button>
   );
 }

@@ -1614,3 +1614,39 @@ section:first-of-type .group-title {
     place-items: start center;
   }
 }
+
+/* ---------- Icon buttons: ← back, i (answer on / off), speaker ---------- */
+
+.btn-icon {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: var(--tap);
+  padding: 0;
+}
+
+.btn-icon-svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.btn-icon-svg .fill {
+  fill: currentColor;
+}
+
+/* i while the answer is showing: filled, so the parent sees it is on. */
+.btn-icon.on {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-deep);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-accent), 0 var(--press-depth) 0 var(--color-accent);
+}
+
+.btn-icon.on:hover:not(:disabled) {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-deep);
+}

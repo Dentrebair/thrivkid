@@ -4,7 +4,7 @@ import { M } from "../media";
 
 /**
  * Each demonstration is 2–3 still photos of the same child doing the action,
- * shown in order after Show Me. Files are `${base}-1.webp`, `${base}-2.webp`…
+ * shown in order after i is tapped. Files are `${base}-1.webp`, `${base}-2.webp`…
  * Each photo is [short phrase shown under it, description used to generate it].
  */
 function instr(

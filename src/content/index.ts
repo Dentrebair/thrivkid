@@ -8,6 +8,7 @@ import { oddOneOutItems } from "./items/odd-one-out";
 import { actionItems, peoplePlacesItems } from "./items/people-places";
 import { spellingItems } from "./items/spelling";
 import { thingItems } from "./items/things";
+import { writingItems } from "./items/writing";
 import { MY_WORDS, myWordItems } from "./myWords";
 
 export { categories, modes };
@@ -25,6 +26,7 @@ export const items: LessonItem[] = [
   ...peoplePlacesItems,
   ...actionItems,
   ...spellingItems,
+  ...writingItems,
   ...oddOneOutItems,
 ];
 

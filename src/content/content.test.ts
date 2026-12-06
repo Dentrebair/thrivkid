@@ -5,6 +5,7 @@ import { categories, items, modes } from "./index";
 import { MY_WORDS, cleanWord } from "./myWords";
 import { SPELL_COMPLEX, SPELL_SIMPLE } from "./items/spelling";
 import { ODD_BASIC, ODD_COMPLEX, ODD_MEDIUM } from "./items/odd-one-out";
+import { WRITE_COMPLEX, WRITE_SIMPLE } from "./items/writing";
 
 function allMedia(item: LessonItem): Media[] {
   switch (item.kind) {
@@ -19,6 +20,8 @@ function allMedia(item: LessonItem): Media[] {
       return item.image ? [item.image] : [];
     case "odd-one-out":
       return [...item.same, item.odd];
+    case "writing":
+      return [item.image];
   }
 }
 
@@ -36,6 +39,8 @@ function allText(item: LessonItem): TeachingText[] {
       return [item.word];
     case "odd-one-out":
       return [item.question, item.answer];
+    case "writing":
+      return [item.word];
   }
 }
 
@@ -128,12 +133,12 @@ describe("content", () => {
 
   it("spells with lowercase letters a–z only, at the right level", () => {
     for (const item of items) {
-      if (item.kind === "spelling") {
+      if (item.kind === "spelling" || item.kind === "writing") {
         expect(cleanWord(item.word), item.id).toBe(item.word);
         expect(item.word.length, item.id).toBeGreaterThan(1);
         // Simple: 3 to 5 letters. Complex: 6 or more.
-        if (item.categoryId.startsWith(`${SPELL_SIMPLE}-`)) expect(item.word.length, item.id).toBeLessThanOrEqual(5);
-        if (item.categoryId.startsWith(`${SPELL_COMPLEX}-`)) expect(item.word.length, item.id).toBeGreaterThanOrEqual(6);
+        if (item.categoryId.startsWith(`${SPELL_SIMPLE}-`) || item.categoryId.startsWith(`${WRITE_SIMPLE}-`)) expect(item.word.length, item.id).toBeLessThanOrEqual(5);
+        if (item.categoryId.startsWith(`${SPELL_COMPLEX}-`) || item.categoryId.startsWith(`${WRITE_COMPLEX}-`)) expect(item.word.length, item.id).toBeGreaterThanOrEqual(6);
       }
     }
   });
@@ -144,7 +149,7 @@ describe("content", () => {
   it("builds odd-one-out sets the way their level says, from photos that exist", () => {
     const folder = (m: Media) => m.src.split("/")[2];
     const odd = items.filter((i) => i.kind === "odd-one-out");
-    for (const level of [ODD_BASIC, ODD_MEDIUM, ODD_COMPLEX]) expect(odd.filter((i) => i.categoryId === level).length, level).toBeGreaterThanOrEqual(8);
+    for (const level of [ODD_BASIC, ODD_MEDIUM, ODD_COMPLEX]) expect(odd.filter((i) => i.categoryId === level).length, level).toBeGreaterThanOrEqual(20);
     for (const item of odd) {
       expect(item.same.length, item.id).toBe(3);
       for (const m of [...item.same, item.odd]) expect(photosOnDisk.has(`/public${m.src}`), m.src).toBe(true);

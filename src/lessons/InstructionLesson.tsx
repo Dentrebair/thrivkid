@@ -1,21 +1,21 @@
 import { useState } from "react";
 import { DemonstrationView, MediaView } from "../components/MediaView";
-import { LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { BackButton, InfoToggle, LessonStage, MediaRow, PrimaryButton, SecondaryButton } from "../components/LessonStage";
 import { usePrimaryKey } from "../engine/hooks";
 import type { InstructionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
  * A. object pictures only; the parent says the command  B. child tries it for real
- * C. parent taps Show Me → the command appears and the demonstration plays
+ * C. i → the command appears and the demonstration plays (i again hides it) · Next moves on
  */
 export function InstructionLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<InstructionItem>) {
   const t = useTeachingText();
   const [showing, setShowing] = useState(false);
   const [replay, setReplay] = useState(0);
 
-  const primary = () => (showing ? onFinish() : setShowing(true));
-  const back = () => (showing ? setShowing(false) : onBack?.());
+  const primary = onFinish;
+  const back = () => onBack?.();
   usePrimaryKey(primary);
 
   const media = showing ? (
@@ -37,12 +37,11 @@ export function InstructionLesson({ item, onFinish, onBack, finishLabel, skipTo 
       hideText={!showing}
       actions={
         <>
-          <SecondaryButton onClick={back} disabled={!showing && !onBack}>
-            Back
-          </SecondaryButton>
+          <BackButton onClick={back} disabled={!onBack} />
           {showing && <SecondaryButton onClick={() => setReplay((n) => n + 1)}>Again</SecondaryButton>}
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{showing ? finishLabel : "Show Me"}</PrimaryButton>
+          <InfoToggle on={showing} onToggle={() => setShowing(!showing)} />
+          <PrimaryButton onClick={primary}>{finishLabel}</PrimaryButton>
         </>
       }
     />

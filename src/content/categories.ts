@@ -2,6 +2,7 @@ import type { Category } from "../engine/types";
 import { img } from "./helpers";
 import { oddOneOutCategories } from "./items/odd-one-out";
 import { spellingCategories } from "./items/spelling";
+import { writingCategories } from "./items/writing";
 
 /**
  * Add a category here, then add items with its id.
@@ -51,6 +52,9 @@ export const categories: Category[] = [
   ...spellingCategories,
   // Filled by the parent on this device (see myWords.ts).
   { id: "my-words", title: "My words", modeId: "spelling" },
+
+  // Write it: Simple and Complex folders (see items/writing.ts)
+  ...writingCategories,
 
   // Actions
   { id: "actions", title: "Actions", modeId: "actions" },

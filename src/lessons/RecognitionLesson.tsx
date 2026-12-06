@@ -1,13 +1,13 @@
 import { useState } from "react";
 import { MediaView } from "../components/MediaView";
-import { LessonStage, PrimaryButton, SecondaryButton } from "../components/LessonStage";
+import { BackButton, InfoToggle, LessonStage, PrimaryButton } from "../components/LessonStage";
 import { usePrimaryKey } from "../engine/hooks";
 import type { RecognitionItem } from "../engine/types";
 import { useTeachingText, type EngineProps } from "./shared";
 
 /**
- * Picture only → parent asks the step's question aloud → Show → answer → Next … for every
- * learning step. Questions are never shown; the parent guide lists them.
+ * Picture only → parent asks the step's question aloud → i shows the answer (tap i again to
+ * hide it) → Next … for every learning step. Questions are never shown; the parent guide lists them.
  * Used for things, concepts, people, places, rooms and actions.
  */
 export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo }: EngineProps<RecognitionItem>) {
@@ -19,21 +19,12 @@ export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo 
   const step = steps[stepIndex];
   const isLastStep = stepIndex === steps.length - 1;
 
-  const primary = () => {
-    if (!revealed) setRevealed(true);
-    else if (!isLastStep) {
-      setStepIndex(stepIndex + 1);
-      setRevealed(false);
-    } else onFinish();
+  const goStep = (i: number) => {
+    setStepIndex(i);
+    setRevealed(false);
   };
-
-  const back = () => {
-    if (revealed) setRevealed(false);
-    else if (stepIndex > 0) {
-      setStepIndex(stepIndex - 1);
-      setRevealed(true);
-    } else onBack?.();
-  };
+  const primary = () => (isLastStep ? onFinish() : goStep(stepIndex + 1));
+  const back = () => (stepIndex > 0 ? goStep(stepIndex - 1) : onBack?.());
 
   usePrimaryKey(primary);
 
@@ -47,11 +38,10 @@ export function RecognitionLesson({ item, onFinish, onBack, finishLabel, skipTo 
       progress={{ count: steps.length, index: stepIndex }}
       actions={
         <>
-          <SecondaryButton onClick={back} disabled={!revealed && stepIndex === 0 && !onBack}>
-            Back
-          </SecondaryButton>
+          <BackButton onClick={back} disabled={stepIndex === 0 && !onBack} />
           {skipTo?.button}
-          <PrimaryButton onClick={primary}>{!revealed ? "Show" : isLastStep ? finishLabel : "Next"}</PrimaryButton>
+          <InfoToggle on={revealed} onToggle={() => setRevealed(!revealed)} />
+          <PrimaryButton onClick={primary}>{isLastStep ? finishLabel : "Next"}</PrimaryButton>
         </>
       }
     />
