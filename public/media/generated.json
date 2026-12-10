@@ -2949,5 +2949,174 @@
    "/media/occupations/nurse.webp"
   ],
   "date": "2026-12-04"
+ },
+ "/media/places/airport.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a modern airport terminal in India: a family with a trolley of suitcases stands at the big glass windows, and outside on the tarmac a white passenger aeroplane is parked at the gate, a covered walkway joined to its door. No airline name, logo or flag on the plane. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/atm.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a small, clean ATM room in Chennai: one ATM machine against the wall with a screen and a keypad, and a man in a light-blue shirt taking cash notes out of the machine's slot. The ATM machine is large and clear in the picture. The screen shows only a plain blue colour. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/bank.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a modern bank branch in Chennai: a long counter with glass windows, a cashier behind the glass counting cash notes, a woman in a saree standing at the counter handing over a cash note bundle. Customers sit on a row of chairs behind. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/bridge.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A concrete road bridge across a wide, calm river in Chennai, daytime, seen from the riverbank: the whole bridge spans the picture from one bank to the other, with a car, a bus and two scooters crossing it, and the water and trees below. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/cinema.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a modern Chennai cinema hall during a film, seen from the back rows: rows of red cushioned seats with families and children sitting and watching, the backs of their heads visible, and a big bright cinema screen in front showing a colourful, calm outdoor scene of green hills and blue sky. The hall is dim, lit mostly by the screen. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/dress-shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a bright, modern clothes shop (dress shop) in Chennai: racks and shelves of colourful children's dresses, shirts, kurtas and folded sarees. A saleswoman holds up a small pink frock to show a mother and her little girl. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/electrical-shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A modern electrical shop in Chennai: the wall behind the counter is full of LED bulbs, tube lights, ceiling fans in boxes and on display, switch boards and coils of coloured wire, and a ceiling fan hangs from the ceiling. The shopkeeper hands a box with an LED bulb to a man at the counter. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/hotel.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a clean, busy South Indian vegetarian restaurant (what people in Tamil Nadu call a \"hotel\") at lunchtime: steel tables and chairs, a family of four sitting at a table eating dosa and idli from steel plates, a waiter in a white shirt carrying a plate of dosa to them, a few other tables far behind. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/lift.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The lift in a Chennai apartment building: the steel lift doors are open, and inside the lift a mother in a cotton saree and her 6-year-old boy stand. Next to the doors, a small panel with an up and a down button, the up button lit. The lift lobby has a tiled floor and a plain wall. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/petrol-bunk.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A petrol bunk (fuel station) in Chennai, daytime: a canopy roof over two fuel pumps, a pump attendant in a uniform filling petrol from the nozzle into a red scooter while its rider waits, a car at the other pump. No company colours, logos or brand names anywhere, including on the scooter and the car (no badges, no model names). Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/print-shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A small, modern photocopy and print shop (a \"xerox shop\") in Chennai: a big grey photocopy machine and two office printers on a counter, stacks of white paper. The shopkeeper, a young man in a checked shirt, hands a stack of freshly printed sheets across the counter to a college student. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/shopping-mall.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a modern shopping mall in Chennai, daytime: a tall open atrium with three floors of shops with glass fronts, a pair of escalators in the middle, a shiny tiled floor, and a few families walking with shopping bags. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/stationery-shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A small, neat stationery shop in Chennai: a glass counter and shelves full of notebooks, pens, pencils, crayons, erasers, rulers and school bags. The shopkeeper hands a pencil box and two notebooks to a schoolgirl in uniform. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/supermarket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a large, modern supermarket in Chennai today: wide bright aisles, a long fresh fruit and vegetable section in front with neat piles of apples, bananas and tomatoes, tall shelves of packets behind, and a woman in a churidar pushing a steel shopping trolley with a boy walking beside her. Much bigger and more spacious than a neighbourhood shop. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/tower.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A tall red-and-white striped steel mobile phone tower standing high above the rooftops of a Chennai neighbourhood, seen from the street below, against a clear blue sky. The whole tower is in frame, from its base to the top with its antennas. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/toy-shop.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Inside a bright toy shop in Chennai: shelves full of teddy bears, toy cars, balls, dolls and building blocks in bright colours. A 6-year-old boy holds a red toy car and looks at it happily, his father standing beside him. It looks like a shop in Chennai today: modern, bright and tidy, not an old wooden stall. Product packets have no readable brand names. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/traffic-signal.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. a standard Indian traffic signal: a black metal pole beside the road with one black box of three round lights (red on top, amber, green at the bottom), large in the front of the picture at a Chennai road junction in the daytime, its RED light brightly lit and the other two lights dark. Just behind the signal, cars, an auto rickshaw and scooters wait, stopped behind the white stop line. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/traffic.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A traffic jam on a wide Chennai main road in the daytime, seen from the footpath: the road is full of cars, buses, auto rickshaws and scooters standing close together bumper to bumper in every lane, not moving. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/vegetable-market.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A morning vegetable market in Chennai: a row of open vegetable stalls under a tin roof, with heaps of tomatoes, onions, carrots, brinjals, green beans and bananas on jute sacks and wooden boards. A vegetable seller weighs tomatoes on a hand scale for a woman in a cotton saree holding a cloth bag; a few other shoppers far behind. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-10"
+ },
+ "/media/places/bus-stand.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A city bus stand in Chennai, daytime: a covered waiting shelter with steel benches where a few people sit and stand with bags, and two buses like the one in the reference (a modern 12-metre low-floor electric Chennai city bus (MTC): red-orange body, black tinted glass front with a dark, blank LED route display, a black window band and large side windows, no writing, logos or numbers anywhere on it) parked at the stand with passengers getting in. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/vehicles/bus.webp"
+  ],
+  "date": "2026-12-10"
+ },
+ "/media/places/no-traffic.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same wide Chennai main road as the reference, from the same place on the footpath, early on a quiet morning: the road is completely empty, no vehicles at all, the lanes, the median and the trees clearly visible. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/places/traffic.webp"
+  ],
+  "date": "2026-12-10"
+ },
+ "/media/places/railway-station.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. A railway station platform in Chennai, daytime: a long platform with a roof on pillars, the same kind of train as the reference standing at the platform with its doors open, and a few passengers with bags getting in. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/vehicles/train.webp"
+  ],
+  "date": "2026-12-10"
+ },
+ "/media/places/traffic-signal-green.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. The same traffic signal at the same Chennai road junction as the reference, from the same place, now with its GREEN light brightly lit and the red and amber lights dark. The cars, auto rickshaw and scooters are moving forward through the junction past the stop line, slight motion blur on the wheels. Number plates blank. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/places/traffic-signal.webp"
+  ],
+  "date": "2026-12-10"
  }
 }

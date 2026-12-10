@@ -25,6 +25,14 @@ const job = (id: string, name: string, where?: [place: string, alt: string, sent
       : []),
   ]);
 
+/** A place: "This is cinema" → "Cinema for watching movie" (the photo already shows it in use). */
+const PL = "/media/places";
+const place = (id: string, name: string, use?: string): RecognitionItem =>
+  r(id, "places", `${PL}/${id}.webp`, name, [
+    step("What is this?", `This is ${name === "ATM" ? name : name.toLowerCase()}`),
+    ...(use ? [step("What use?", use)] : []),
+  ]);
+
 export const peoplePlacesItems: RecognitionItem[] = [
   /* ---------- People ---------- */
   r("man", "people", "/media/people/portrait/man.webp", "Man", [step("Who is this?", "This is man")]),
@@ -63,6 +71,32 @@ export const peoplePlacesItems: RecognitionItem[] = [
   r("shop", "places", "/media/places/shop.webp", "Grocery shop", [
     step("What is this?", "This is grocery shop"),
     step("What use?", "Grocery shop for buying"),
+  ]),
+  place("cinema", "Cinema", "Cinema for watching movie"),
+  place("supermarket", "Supermarket", "Supermarket for buying things"),
+  place("shopping-mall", "Shopping mall", "Shopping mall for shopping"),
+  place("vegetable-market", "Vegetable market", "Vegetable market for buying vegetables"),
+  place("hotel", "Hotel", "Hotel for eating"),
+  place("print-shop", "Print shop", "Print shop for printing"),
+  place("dress-shop", "Dress shop", "Dress shop for buying dress"),
+  place("electrical-shop", "Electrical shop", "Electrical shop for buying bulb and fan"),
+  place("toy-shop", "Toy shop", "Toy shop for buying toys"),
+  place("stationery-shop", "Stationery shop", "Stationery shop for buying pen and pencil"),
+  place("petrol-bunk", "Petrol bunk", "Petrol bunk for filling petrol"),
+  place("bus-stand", "Bus stand", "Bus stand for taking bus"),
+  place("railway-station", "Railway station", "Railway station for taking train"),
+  place("airport", "Airport", "Airport for taking aeroplane"),
+  place("atm", "ATM", "ATM for taking money"),
+  place("bank", "Bank", "Bank for keeping money"),
+  place("bridge", "Bridge", "Bridge for crossing river"),
+  place("lift", "Lift", "Lift for going up and down"),
+  place("tower", "Tower"),
+  r("traffic", "places", `${PL}/traffic.webp`, "Traffic", [step("What is this?", "This is traffic")]),
+  r("no-traffic", "places", `${PL}/no-traffic.webp`, "No traffic", [step("What is this?", "No traffic")]),
+  r("traffic-signal", "places", `${PL}/traffic-signal.webp`, "Traffic signal, red light on", [
+    step("What is this?", "This is traffic signal"),
+    step("Red light?", "Red light, vehicles stop"),
+    step("Green light?", "Green light, vehicles moving", { media: img(`${PL}/traffic-signal-green.webp`, "Traffic signal, green light on") }),
   ]),
 
   /* ---------- Rooms ---------- */
