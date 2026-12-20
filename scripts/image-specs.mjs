@@ -15,6 +15,10 @@ export const STYLE =
 const HOME = "inside a tidy modern South Indian apartment with plain light-cream walls and a light tiled floor";
 const SOUTH = "in a South Indian town (Tamil Nadu, Kerala or Karnataka)";
 
+// Several pieces of one thing (beans, chillies, chalk) lie the way a hand really puts them
+// down, never lined up like a product shot. Keep it to a few pieces and nothing else around.
+const NATURAL = "They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up.";
+
 const OBJ = (what) => `Product-style photo of ${what}, centred, whole object in frame, on a plain light-grey background with a soft shadow.`;
 
 // Anchors -------------------------------------------------------------------
@@ -67,7 +71,6 @@ export const SPECS = [
     "food/bread": "a small stack of soft white sandwich-bread slices, the kind sold in packets at South Indian bakeries, no packet",
     "fruits/banana": "a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem",
     "fruits/mango": "one whole ripe yellow Banganapalli mango",
-    "fruits/fruits": "a few fruits together: a yellow banana, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange",
     "vegetables/vegetables": "a small heap of vegetables from a South Indian market: small purple brinjals, green ladies finger, red tomatoes, green chillies, two drumsticks and a carrot",
     "vegetables/brinjal": "three small round purple brinjals with green stalks, the kind sold in South Indian markets",
     "vegetables/pumpkin": "one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin",
@@ -422,8 +425,9 @@ SPECS.push(
     "vegetables/capsicum": "one whole fresh green capsicum (bell pepper)",
     "vegetables/radish": "one long white radish (mooli) with short green tops",
     "vegetables/corn": "one fresh yellow corn cob with the husk peeled back",
-    "vegetables/beans": "three fresh green beans side by side, photographed close up so they fill much of the frame",
-    "vegetables/ladies-finger": "three fresh green ladies finger (okra) pods side by side, photographed close up so they fill much of the frame",
+    "vegetables/beans": `a small handful of fresh green beans (about eight) in a loose little heap, photographed close up so they fill much of the frame. ${NATURAL}`,
+    "vegetables/ladies-finger": `a small handful of fresh green ladies finger (okra) pods (about five) in a loose little heap, photographed close up so they fill much of the frame. ${NATURAL}`,
+    "fruits/fruits": `a few fruits together in one loose little heap, touching each other: a small bunch of yellow bananas, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange. ${NATURAL}`,
   }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: ALONE(what) })),
 );
 
@@ -551,8 +555,8 @@ SPECS.push(
     "vegetables/beetroot": "one whole dark red beetroot with short leaf stalks",
     "vegetables/garlic": "one whole white garlic bulb, photographed close up",
     "vegetables/ginger": "one piece of fresh ginger root, photographed close up",
-    "vegetables/chilli": "three fresh green chillies side by side, photographed close up so they fill much of the frame",
-    "vegetables/drumstick": "three long green drumsticks (moringa pods) side by side",
+    "vegetables/chilli": `a small handful of fresh green chillies (about six) lying in a loose little heap, photographed close up so they fill much of the frame. ${NATURAL}`,
+    "vegetables/drumstick": `three long green drumsticks (moringa pods) lying loosely across each other, the whole length of them in frame. ${NATURAL}`,
     "vegetables/spinach": "one bunch of fresh green spinach leaves (keerai)",
   }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: ALONE(what) })),
 
@@ -645,7 +649,7 @@ SPECS.push(
     "pencil-box": "one closed plain blue metal pencil box (geometry box) for a child, no pictures or writing",
     "lunch-box": "one round stainless-steel lunch box (tiffin box) with its lid clipped on",
     glue: "one white glue bottle with an orange cap, no writing or label",
-    chalk: "four white chalk sticks side by side",
+    chalk: `three white chalk sticks lying loosely on the desk as a teacher left them, one a little shorter from use. ${NATURAL}`,
     scissors: "a pair of small child's safety scissors with blue handles",
     bell: "a brass school hand bell with a wooden handle, standing upright",
   }).map(([id, what]) => ({ src: `/media/school/${id}.webp`, tier: 0, prompt: TOP(what, "a plain wooden school desk top") })),
@@ -724,7 +728,7 @@ SPECS.push(
     dhoti: "a white cotton dhoti (veshti) with a thin gold border, neatly folded",
     socks: "one pair of plain black children's socks laid side by side, photographed close up",
     cap: "a plain blue cotton cap for a child with a front peak, no logo",
-    belt: "one brown leather belt for a child, coiled",
+    belt: "one brown leather belt for a child, lying loosely curled the way it is dropped after taking it off, not rolled into a neat spiral",
     skirt: "a plain blue cotton skirt for a girl, laid flat",
     pyjama: "a pair of light-blue cotton pyjama trousers for a child, laid flat",
     sweater: "a red knitted woollen sweater for a child, laid flat",
@@ -732,4 +736,110 @@ SPECS.push(
   }).map(([id, what]) => ({ src: `/media/clothes/${id}.webp`, tier: 0, prompt: TOP(what, SHEET) })),
   { src: "/media/clothes/slippers.webp", tier: 0, prompt: TOP("a pair of blue and white rubber slippers (hawai chappals)", FLOOR) },
   { src: "/media/clothes/sandals.webp", tier: 0, prompt: TOP("a pair of brown children's sandals", FLOOR) },
+);
+
+// Natural placement (2026-12-19). Nothing the child sees floats on a blank grey or white
+// backdrop: each object sits where it would really be, alone, the way a hand puts it down.
+// The plain-backdrop originals stay only as the picture cards of "Do this" lessons (their
+// demonstration frames were made from them); everything else uses these versions, made
+// from the original so it is the same object.
+const AH = "/media/household/at-home";
+const COUNT = (n) =>
+  `Exactly ${n} red ${n === 1 ? "apple" : "apples"} like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. ` +
+  (n === 1
+    ? "The apple is large and sharp in the middle of the frame."
+    : "Each apple is a little apart from the others so every one can be counted, loosely spread the way a hand puts them down: not in a straight line, not evenly spaced, none touching or hidden behind another.") +
+  ` Exactly ${n}, no more, no fewer. Nothing else on the table.`;
+SPECS.push(
+  { src: `${AH}/box.webp`, tier: 1, refs: ["/media/household/box.webp"], prompt: TOP("the same brown cardboard box as the reference, open, standing on the floor", FLOOR) },
+  { src: `${AH}/ball.webp`, tier: 1, refs: ["/media/household/ball.webp"], prompt: TOP("the same red ball as the reference, resting on the floor where a child left it", FLOOR) },
+  { src: `${AH}/towel.webp`, tier: 1, refs: ["/media/household/towel.webp"], prompt: TOP("the same blue bath towel as the reference, folded, lying on the bed", SHEET) },
+  { src: `${AH}/soap.webp`, tier: 1, refs: ["/media/household/soap.webp"], prompt: ON("the same green soap bar as the reference, lying on the edge of a white washbasin, nothing else on the basin", BATH) },
+  { src: `${AH}/fruit-basket.webp`, tier: 1, refs: ["/media/household/fruit-basket.webp"], prompt: TOP("the same empty woven basket as the reference, standing on the table") },
+  { src: "/media/clothes/at-home/shoes.webp", tier: 1, refs: ["/media/clothes/shoes.webp"], prompt: TOP("the same pair of black children's school shoes as the reference, left together on the floor the way a child takes them off, one a little ahead of the other", FLOOR) },
+
+  { src: "/media/concepts/yellow-banana.webp", tier: 1, refs: ["/media/fruits/banana.webp"], prompt: ALONE("one ripe yellow banana like the ones in the reference") },
+  { src: "/media/concepts/red-ball.webp", tier: 1, refs: ["/media/household/ball.webp"], prompt: TOP("the same red ball as the reference, resting on the floor", FLOOR) },
+  { src: "/media/concepts/blue-bottle.webp", tier: 1, refs: ["/media/household/bottle.webp"], prompt: ALONE("the same blue steel water bottle with the white cap as the reference, standing upright, seen from the front so its whole shape is clear") },
+  { src: "/media/concepts/circle-plate.webp", tier: 1, refs: ["/media/household/plate.webp"], prompt: TOP("the same round white plate as the reference, empty, seen from directly above so it reads as a perfect circle") },
+  { src: "/media/concepts/square-box.webp", tier: 1, prompt: TOP("one closed square brown cardboard box, seen from directly above so its top reads as a perfect square, no writing or tape marks", FLOOR) },
+  ...[1, 2, 3, 4, 5].map((n) => ({
+    src: `/media/concepts/${["one", "two", "three", "four", "five"][n - 1]}-${n === 1 ? "apple" : "apples"}.webp`,
+    tier: 1,
+    refs: ["/media/fruits/apple.webp"],
+    prompt: COUNT(n),
+  })),
+
+  { src: "/media/food/egg.webp", tier: 0, prompt: TOP(`three plain white chicken eggs lying loosely together. ${NATURAL}`) },
+  { src: "/media/food/biscuit.webp", tier: 0, prompt: TOP(`a few round plain biscuits lying loosely on a small steel plate, overlapping a little, no writing on them. ${NATURAL}`) },
+);
+
+// Fruits and vegetables as they really are at home (2026-12-19): in the place they belong
+// (vegetables on the kitchen counter, fruits on the dining table, big ones on the kitchen
+// floor), resting the way they settle when put down (a cabbage on its side, a brinjal on its
+// side, never balanced upright on a stalk or a point), and as many as a family really keeps
+// (three onions, three tomatoes; one cabbage, one watermelon). Still nothing else beside them.
+const SETTLED =
+  "Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge.";
+const PRODUCE = (what, where) =>
+  `${LIVED} Photo of ${what}, ${where}, seen from slightly above. ${SETTLED} It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. ${NO_SIGNS}`;
+const ON_COUNTER = "lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind";
+const ON_DINING = "lying on the wooden dining table of a South Indian home, the room softly out of focus behind";
+const ON_KITCHEN_FLOOR = "on the tiled kitchen floor of a South Indian home, against the base of the kitchen counter";
+const few = (what) => `${what}. ${NATURAL}`;
+SPECS.push(
+  ...Object.entries({
+    // Vegetables: kitchen counter.
+    potato: few("three whole brown potatoes"),
+    onion: few("three whole pink-skinned Indian onions"),
+    tomato: few("three ripe red tomatoes"),
+    carrot: few("three fresh orange carrots"),
+    brinjal: few("three small round purple brinjals with green stalks, the kind sold in South India, lying on their sides"),
+    beetroot: few("two whole dark red beetroots with short leaf stalks, lying on their sides"),
+    capsicum: few("two whole fresh green capsicums (bell peppers), one lying on its side"),
+    cucumber: few("two whole fresh green cucumbers lying on their sides"),
+    radish: few("two long white radishes (mooli) with short green tops, lying on their sides"),
+    garlic: few("two whole white garlic bulbs, one lying on its side"),
+    beans: few("a small handful of fresh green beans (about eight) in a loose little heap"),
+    "ladies-finger": few("a small handful of fresh green ladies finger (okra) pods (about five) in a loose little heap"),
+    chilli: few("a small handful of fresh green chillies (about six) in a loose little heap"),
+    drumstick: few("three long green drumsticks (moringa pods) lying loosely across each other, the whole length of them in frame"),
+    peas: few("a few fresh green pea pods in a loose little heap, one pod split open showing the round green peas"),
+    cabbage: "one whole fresh green cabbage head lying heavily on its rounded side, slightly tilted, the cut stalk end turned to one side",
+    cauliflower: "one whole fresh white cauliflower head resting on its green outer leaves, florets facing up",
+    corn: "one fresh yellow corn cob with the husk peeled back, lying on its side",
+    ginger: "one piece of fresh ginger root lying flat",
+    mint: "one small bunch of fresh green mint leaves (pudina) lying on its side",
+    spinach: "one bunch of fresh green spinach leaves (keerai) lying on its side, tied at the stems",
+  }).map(([id, what]) => ({ src: `/media/vegetables/${id}.webp`, tier: 0, prompt: PRODUCE(what, ON_COUNTER) })),
+  { src: "/media/vegetables/pumpkin.webp", tier: 0, prompt: PRODUCE("one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, sitting on its flat base", ON_KITCHEN_FLOOR) },
+
+  ...Object.entries({
+    // Fruits: dining table.
+    apple: few("three shiny red apples"),
+    orange: few("three whole ripe orange-coloured oranges"),
+    mango: few("two whole ripe yellow Banganapalli mangoes lying on their sides"),
+    guava: few("three whole fresh green guavas"),
+    lemon: few("three whole yellow lemons"),
+    pomegranate: few("two whole red pomegranates"),
+    sapota: few("three whole brown sapota (chikoo) fruits"),
+    amla: few("five whole pale green Indian gooseberries (amla, nellikai) in a small loose heap"),
+    strawberry: few("five fresh red strawberries with their green tops in a small loose heap"),
+    dates: few("a small loose heap of about eight dark brown dates"),
+    banana: "a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, lying on its side",
+    grapes: "one bunch of fresh green grapes lying on its side",
+    pineapple: "one whole ripe golden-yellow pineapple with its green crown, lying on its side",
+    papaya: "one whole ripe yellow papaya lying on its side",
+    muskmelon: "one whole muskmelon with netted beige-orange skin, resting on its side",
+    coconut: "one whole brown dry coconut with its hairy husk, resting on its side",
+  }).map(([id, what]) => ({ src: `/media/fruits/${id}.webp`, tier: 0, prompt: PRODUCE(what, ON_DINING) })),
+  { src: "/media/fruits/watermelon.webp", tier: 0, prompt: PRODUCE("one whole round green striped watermelon resting on its side", ON_KITCHEN_FLOOR) },
+  { src: "/media/fruits/jackfruit.webp", tier: 0, prompt: PRODUCE("one whole green spiky jackfruit lying on its side", ON_KITCHEN_FLOOR) },
+
+  // Other things moved to where they belong.
+  { src: "/media/food/egg.webp", tier: 0, prompt: PRODUCE(few("three plain white chicken eggs lying loosely together"), ON_COUNTER) },
+  { src: "/media/food/bread.webp", tier: 0, prompt: PRODUCE("a few slices of soft white sandwich bread lying loosely on top of each other, no packet", ON_COUNTER) },
+  { src: "/media/household/comb.webp", tier: 0, prompt: ON("one black plastic comb lying flat on a wooden dressing table, the dressing-table mirror softly out of focus behind, nothing else on the table", "in the bedroom of a South Indian home") },
+  { src: "/media/household/lamp.webp", tier: 0, prompt: ON("one traditional brass oil lamp (kuthuvilakku) standing on the wooden shelf of a small home pooja corner, its wick lit with a small flame, nothing else on the shelf", "in a South Indian home, the wall softly out of focus behind") },
+  { src: `${AH}/towel.webp`, tier: 1, refs: ["/media/household/towel.webp"], prompt: ON("the same blue bath towel as the reference, hanging over a steel towel rail on the bathroom wall, nothing else on the rail", BATH) },
 );

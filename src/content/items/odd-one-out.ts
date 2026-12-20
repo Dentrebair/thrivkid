@@ -23,10 +23,26 @@ export const oddOneOutCategories: Category[] = [
   { id: ODD_COMPLEX, title: "Complex", modeId: "odd-one-out" },
 ];
 
+/**
+ * These objects also have a plain-backdrop photo (the picture card of a "Do this" lesson);
+ * the child sees the one in its real place at home or school, as in Learn Things.
+ */
+const IN_PLACE: Record<string, string> = {
+  "household/bottle": "household/at-home/bottle",
+  "household/cup": "household/at-home/cup",
+  "household/plate": "household/at-home/plate",
+  "household/spoon": "household/at-home/spoon",
+  "household/pillow": "household/at-home/pillow",
+  "household/ball": "household/at-home/ball",
+  "school/book": "school/at-school/book",
+  "school/bag": "school/at-school/bag",
+  "clothes/shoes": "clothes/at-home/shoes",
+};
+
 /** "vehicles/auto-rickshaw" → the photo, named "Auto rickshaw". */
 function photo(path: string): Media {
   const name = path.split("/")[1].replace(/-/g, " ");
-  return img(`/media/${path}.webp`, name[0].toUpperCase() + name.slice(1));
+  return img(`/media/${IN_PLACE[path] ?? path}.webp`, name[0].toUpperCase() + name.slice(1));
 }
 
 function set(categoryId: string, same: string[], odd: string): OddOneOutItem {

@@ -412,7 +412,7 @@ export const thingItems: RecognitionItem[] = [
     step("What is this?", "This is slippers"),
     step("What color?", "Slippers is blue color"),
   ]),
-  thing("shoes", "clothes", M.shoes.src, "Shoes", [
+  thing("shoes", "clothes", "/media/clothes/at-home/shoes.webp", "Shoes", [
     step("What is this?", "This is shoes"),
     step("What color?", "Shoes is black color"),
   ]),

@@ -80,9 +80,9 @@
  "/media/food/egg.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two plain white chicken eggs, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three plain white chicken eggs lying loosely together. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/food/milk.webp": {
   "provider": "gemini",
@@ -389,56 +389,56 @@
  "/media/concepts/blue-bottle.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of the same blue bottle as the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Photo of the same blue steel water bottle with the white cap as the reference, standing upright, seen from the front so its whole shape is clear lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [
    "/media/household/bottle.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/circle-plate.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "The same round white plate as the reference, photographed from directly above on a plain light-grey background so it reads as a perfect circle.",
+  "prompt": "Photo of the same round white plate as the reference, empty, seen from directly above so it reads as a perfect circle, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [
    "/media/household/plate.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/five-apples.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Exactly 5 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 5, no more, no fewer, nothing else in frame.",
+  "prompt": "Exactly 5 red apples like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. Each apple is a little apart from the others so every one can be counted, loosely spread the way a hand puts them down: not in a straight line, not evenly spaced, none touching or hidden behind another. Exactly 5, no more, no fewer. Nothing else on the table.",
   "refs": [
    "/media/fruits/apple.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/four-apples.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Exactly 4 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 4, no more, no fewer, nothing else in frame.",
+  "prompt": "Exactly 4 red apples like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. Each apple is a little apart from the others so every one can be counted, loosely spread the way a hand puts them down: not in a straight line, not evenly spaced, none touching or hidden behind another. Exactly 4, no more, no fewer. Nothing else on the table.",
   "refs": [
    "/media/fruits/apple.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/one-apple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Exactly 1 red apple like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 1, no more, no fewer, nothing else in frame.",
+  "prompt": "Exactly 1 red apple like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. The apple is large and sharp in the middle of the frame. Exactly 1, no more, no fewer. Nothing else on the table.",
   "refs": [
    "/media/fruits/apple.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/red-ball.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of the same red ball as the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Photo of the same red ball as the reference, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [
    "/media/household/ball.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/small-ball.webp": {
   "provider": "gemini",
@@ -452,27 +452,27 @@
  "/media/concepts/square-box.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A closed square brown gift box with no ribbon, photographed from directly above on a plain light-grey background so it reads as a square.",
+  "prompt": "Photo of one closed square brown cardboard box, seen from directly above so its top reads as a perfect square, no writing or tape marks, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/three-apples.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Exactly 3 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 3, no more, no fewer, nothing else in frame.",
+  "prompt": "Exactly 3 red apples like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. Each apple is a little apart from the others so every one can be counted, loosely spread the way a hand puts them down: not in a straight line, not evenly spaced, none touching or hidden behind another. Exactly 3, no more, no fewer. Nothing else on the table.",
   "refs": [
    "/media/fruits/apple.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/concepts/two-apples.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Exactly 2 red apples like the reference, spaced apart in a single row on a plain white table top, seen from slightly above. Exactly 2, no more, no fewer, nothing else in frame.",
+  "prompt": "Exactly 2 red apples like the reference lying on a plain light wooden dining table at home, seen from slightly above, a plain light-cream wall behind softly out of focus. Each apple is a little apart from the others so every one can be counted, loosely spread the way a hand puts them down: not in a straight line, not evenly spaced, none touching or hidden behind another. Exactly 2, no more, no fewer. Nothing else on the table.",
   "refs": [
    "/media/fruits/apple.webp"
   ],
-  "date": "2026-11-27"
+  "date": "2026-12-19"
  },
  "/media/positions/behind/bottle-behind-box.webp": {
   "provider": "gemini",
@@ -1196,114 +1196,114 @@
  "/media/fruits/coconut.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole brown dry coconut with its hairy husk lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole brown dry coconut with its hairy husk, resting on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/guava.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole fresh green guava lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole fresh green guavas. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/lemon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole yellow lemon, photographed close up so it fills much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole yellow lemons. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/papaya.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole ripe yellow papaya lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe yellow papaya lying on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/pineapple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole ripe golden-yellow pineapple with its green crown lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole ripe golden-yellow pineapple with its green crown, lying on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/pomegranate.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole red pomegranate lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole red pomegranates. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/strawberry.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one fresh red strawberry with its green top, photographed close up so it fills much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of five fresh red strawberries with their green tops in a small loose heap. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/watermelon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole round green striped watermelon lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole round green striped watermelon resting on its side, on the tiled kitchen floor of a South Indian home, against the base of the kitchen counter, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/beans.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three fresh green beans side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small handful of fresh green beans (about eight) in a loose little heap. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/capsicum.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole fresh green capsicum (bell pepper) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green capsicums (bell peppers), one lying on its side. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/cauliflower.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole fresh white cauliflower head with a few green leaves around it lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh white cauliflower head resting on its green outer leaves, florets facing up, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/corn.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one fresh yellow corn cob with the husk peeled back lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one fresh yellow corn cob with the husk peeled back, lying on its side, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/cucumber.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole fresh green cucumber lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole fresh green cucumbers lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/ladies-finger.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three fresh green ladies finger (okra) pods side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small handful of fresh green ladies finger (okra) pods (about five) in a loose little heap. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/pumpkin.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole South Indian pumpkin (parangikai): broad, flattened and ribbed, with orange skin, sitting on its flat base, on the tiled kitchen floor of a South Indian home, against the base of the kitchen counter, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/radish.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one long white radish (mooli) with short green tops lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two long white radishes (mooli) with short green tops, lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/actions/woman-cooking.webp": {
   "provider": "gemini",
@@ -1374,9 +1374,9 @@
  "/media/food/bread.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small stack of soft white sandwich-bread slices, no packet, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few slices of soft white sandwich bread lying loosely on top of each other, no packet, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/food/rice.webp": {
   "provider": "gemini",
@@ -1388,23 +1388,23 @@
  "/media/fruits/banana.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one ripe yellow banana of the kind sold in South India lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small bunch of ripe yellow bananas of the kind sold in South India, still joined at the stem, lying on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/fruits.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of a few fruits together: a yellow banana, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Photo of a few fruits together in one loose little heap, touching each other: a small bunch of yellow bananas, a yellow Banganapalli mango, a green guava, a red pomegranate and an orange. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up. lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [],
-  "date": "2026-11-28"
+  "date": "2026-12-19"
  },
  "/media/fruits/mango.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole ripe yellow Banganapalli mango lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole ripe yellow Banganapalli mangoes lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/household/cup.webp": {
   "provider": "gemini",
@@ -1465,9 +1465,9 @@
  "/media/vegetables/brinjal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one small round purple brinjal with its green stalk, the kind sold in South India lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three small round purple brinjals with green stalks, the kind sold in South India, lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/vegetables.webp": {
   "provider": "gemini",
@@ -1507,11 +1507,11 @@
  "/media/concepts/yellow-banana.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Product-style photo of one ripe yellow banana like the ones in the reference, centred, whole object in frame, on a plain light-grey background with a soft shadow.",
+  "prompt": "Photo of one ripe yellow banana like the ones in the reference lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
   "refs": [
    "/media/fruits/banana.webp"
   ],
-  "date": "2026-11-28"
+  "date": "2026-12-19"
  },
  "/media/animals/cat.webp": {
   "provider": "gemini",
@@ -1530,9 +1530,9 @@
  "/media/vegetables/cabbage.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole fresh green cabbage head lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole fresh green cabbage head lying heavily on its rounded side, slightly tilted, the cut stalk end turned to one side, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vehicles/auto-rickshaw.webp": {
   "provider": "gemini",
@@ -1895,51 +1895,51 @@
  "/media/fruits/apple.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one shiny red apple lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three shiny red apples. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/grapes.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one bunch of fresh green grapes lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one bunch of fresh green grapes lying on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/orange.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole ripe orange-coloured orange lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole ripe orange-coloured oranges. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/carrot.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one fresh orange carrot lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three fresh orange carrots. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/onion.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole pink-skinned Indian onion lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole pink-skinned Indian onions. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/potato.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole brown potato lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole brown potatoes. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/tomato.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one ripe red tomato lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three ripe red tomatoes. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/household/milk-packet.webp": {
   "provider": "gemini",
@@ -2566,9 +2566,9 @@
  "/media/clothes/belt.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one brown leather belt for a child, coiled, placed on a plain light-grey bedsheet, laid flat and photographed from directly above, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "Photo of one brown leather belt for a child, lying loosely curled the way it is dropped after taking it off, not rolled into a neat spiral, placed on a plain light-grey bedsheet, laid flat and photographed from directly above, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/clothes/pyjama.webp": {
   "provider": "gemini",
@@ -2608,9 +2608,9 @@
  "/media/food/biscuit.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of four round plain biscuits on a small steel plate, no writing on them, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "Photo of a few round plain biscuits lying loosely on a small steel plate, overlapping a little, no writing on them. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/food/butter.webp": {
   "provider": "gemini",
@@ -2657,37 +2657,37 @@
  "/media/fruits/amla.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three whole pale green Indian gooseberries (amla, nellikai), photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of five whole pale green Indian gooseberries (amla, nellikai) in a small loose heap. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/dates.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of five dark brown dates in a small heap, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small loose heap of about eight dark brown dates. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/jackfruit.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole green spiky jackfruit lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole green spiky jackfruit lying on its side, on the tiled kitchen floor of a South Indian home, against the base of the kitchen counter, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/muskmelon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole muskmelon with netted beige-orange skin lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one whole muskmelon with netted beige-orange skin, resting on its side, lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/fruits/sapota.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole brown sapota (chikoo) fruit, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three whole brown sapota (chikoo) fruits. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/household/blanket.webp": {
   "provider": "gemini",
@@ -2727,9 +2727,9 @@
  "/media/household/comb.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one black plastic hair comb, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one black plastic comb lying flat on a wooden dressing table, the dressing-table mirror softly out of focus behind, nothing else on the table, in the bedroom of a South Indian home. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/household/fan.webp": {
   "provider": "gemini",
@@ -2748,9 +2748,9 @@
  "/media/household/lamp.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a brass oil lamp (kuthu vilakku) with one small lit flame, standing upright, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one traditional brass oil lamp (kuthuvilakku) standing on the wooden shelf of a small home pooja corner, its wick lit with a small flame, nothing else on the shelf, in a South Indian home, the wall softly out of focus behind. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/household/mat.webp": {
   "provider": "gemini",
@@ -2797,9 +2797,9 @@
  "/media/school/chalk.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of four white chalk sticks side by side, placed on a plain wooden school desk top, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "Photo of three white chalk sticks lying loosely on the desk as a teacher left them, one a little shorter from use. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., placed on a plain wooden school desk top, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-19"
  },
  "/media/school/desk.webp": {
   "provider": "gemini",
@@ -2832,58 +2832,58 @@
  "/media/vegetables/beetroot.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole dark red beetroot with short leaf stalks lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole dark red beetroots with short leaf stalks, lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/chilli.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three fresh green chillies side by side, photographed close up so they fill much of the frame lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small handful of fresh green chillies (about six) in a loose little heap. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/drumstick.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three long green drumsticks (moringa pods) side by side lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three long green drumsticks (moringa pods) lying loosely across each other, the whole length of them in frame. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/garlic.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one whole white garlic bulb, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two whole white garlic bulbs, one lying on its side. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/ginger.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one piece of fresh ginger root, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one piece of fresh ginger root lying flat, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/mint.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one small bunch of fresh green mint leaves (pudina) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one small bunch of fresh green mint leaves (pudina) lying on its side, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/peas.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a few fresh green pea pods, one pod split open showing the round green peas, photographed close up lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few fresh green pea pods in a loose little heap, one pod split open showing the round green peas. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vegetables/spinach.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one bunch of fresh green spinach leaves (keerai) lying on a plain light wooden table at home, seen from slightly above, large and sharp in the middle of the frame. A plain light-cream wall behind, softly out of focus. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame. Nothing else on the table: no plate, bowl, cloth, knife or other food.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one bunch of fresh green spinach leaves (keerai) lying on its side, tied at the stems, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-11-29"
+  "date": "2026-12-19"
  },
  "/media/vehicles/ambulance.webp": {
   "provider": "gemini",
@@ -3118,5 +3118,59 @@
    "/media/places/traffic-signal.webp"
   ],
   "date": "2026-12-10"
+ },
+ "/media/clothes/at-home/shoes.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same pair of black children's school shoes as the reference, left together on the floor the way a child takes them off, one a little ahead of the other, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/clothes/shoes.webp"
+  ],
+  "date": "2026-12-19"
+ },
+ "/media/household/at-home/ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same red ball as the reference, resting on the floor where a child left it, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/household/ball.webp"
+  ],
+  "date": "2026-12-19"
+ },
+ "/media/household/at-home/box.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same brown cardboard box as the reference, open, standing on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/household/box.webp"
+  ],
+  "date": "2026-12-19"
+ },
+ "/media/household/at-home/fruit-basket.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same empty woven basket as the reference, standing on the table, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/household/fruit-basket.webp"
+  ],
+  "date": "2026-12-19"
+ },
+ "/media/household/at-home/soap.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same green soap bar as the reference, lying on the edge of a white washbasin, nothing else on the basin, in a South Indian home bathroom: white tiles and a washbasin, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/soap.webp"
+  ],
+  "date": "2026-12-19"
+ },
+ "/media/household/at-home/towel.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same blue bath towel as the reference, hanging over a steel towel rail on the bathroom wall, nothing else on the rail, in a South Indian home bathroom: white tiles and a washbasin, softly out of focus. It is the clear main subject: large, near the centre, whole object in frame and in sharp focus, with nothing else on the surface right next to it. The place around it is real and lived-in but softly out of focus. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [
+   "/media/household/towel.webp"
+  ],
+  "date": "2026-12-19"
  }
 }
