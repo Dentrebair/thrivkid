@@ -6,6 +6,7 @@ import { MY_WORDS, cleanWord } from "./myWords";
 import { SPELL_COMPLEX, SPELL_SIMPLE } from "./items/spelling";
 import { ODD_BASIC, ODD_COMPLEX, ODD_MEDIUM } from "./items/odd-one-out";
 import { WRITE_COMPLEX, WRITE_SIMPLE } from "./items/writing";
+import { BREAKDOWNS, SOUNDS, parseBreakdown } from "./phonics";
 
 function allMedia(item: LessonItem): Media[] {
   switch (item.kind) {
@@ -166,5 +167,31 @@ describe("content", () => {
       if (item.categoryId === ODD_MEDIUM) expect(folder(item.odd), item.id).toBe(folder(item.same[0]));
       else expect(folder(item.odd), item.id).not.toBe(folder(item.same[0]));
     }
+  });
+});
+
+describe("phonics breakdowns (Write it)", () => {
+  const words = [...new Set(items.filter((i) => i.kind === "writing").map((i) => (i as { word: string }).word))];
+
+  it("covers every Write it word", () => {
+    expect(words.filter((w) => !BREAKDOWNS[w])).toEqual([]);
+  });
+
+  it.each(Object.keys(BREAKDOWNS))("%s: letters spell the word, sounds are known", (word) => {
+    const syllables = parseBreakdown(BREAKDOWNS[word]);
+    expect(syllables.map((s) => s.text).join("")).toBe(word);
+    for (const s of syllables) {
+      expect(s.graphemes.length).toBeGreaterThan(0);
+      for (const g of s.graphemes) {
+        expect(g.letters).toMatch(/^[a-z]+$/);
+        if (g.sound !== null) expect(SOUNDS, `${word}: ${g.letters}=${g.sound}`).toHaveProperty(g.sound);
+      }
+      expect(s.graphemes.some((g) => g.sound !== null), `${word}: "${s.text}" has no sound`).toBe(true);
+    }
+  });
+
+  it("uses every sound at least once", () => {
+    const used = new Set(Object.values(BREAKDOWNS).flatMap((b) => parseBreakdown(b).flatMap((s) => s.graphemes.map((g) => g.sound))));
+    expect(Object.keys(SOUNDS).filter((id) => !used.has(id))).toEqual([]);
   });
 });

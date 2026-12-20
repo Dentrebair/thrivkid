@@ -113,10 +113,12 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
       const w = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
       return {
         picture: item.image,
-        tip: "For you, the parent: the child writes the word on paper. Next stays greyed out for the first 7 seconds, so there is time to write. If the child needs help, i shows the word; tap i again to hide it. The speaker says the word slowly.",
+        tip: "For you, the parent: the child writes the word on paper. Next stays greyed out for the first 7 seconds, so there is time to write. If the child needs help, i shows the word; tap i again to hide it. The speaker says the word slowly. The three-block button splits the word into syllables and says each one. Tap a syllable to hear its sounds one at a time. Let the child listen first, praise any try that is close, and keep it to 3 to 5 minutes.",
         rows: [
           { action: "Show the picture. The child writes the word" },
           { action: "Needs help? Tap i to show the word, i again to hide it", words: w },
+          { action: "Tap the three blocks: the child hears the word, then each syllable. Then the child says it" },
+          { action: "Tap a syllable to hear its sounds one at a time" },
           { action: "When it is written, tap Next" },
         ],
       };

@@ -19,6 +19,9 @@
   /* The key word in a position sentence is marked in mint, Dose's "this one" colour: calm, not a warning. */
   --color-concept: var(--color-accent-soft);
   --color-hover-ground: var(--color-paper-2);
+  /* Write it: the first letter of the word and of each syllable, in red, at the user's request
+     (2026-12-20). The only red in the app; it marks where a syllable starts, never "wrong". */
+  --color-first-letter: oklch(50% 0.19 27);
   --tap: 56px;
   --tap-sm: 48px;
   --radius-photo: 12px;
@@ -967,6 +970,16 @@ section:first-of-type .group-title {
     max-width: 9rem;
     padding: 0 var(--space-md);
   }
+  /* Six buttons (Write it with Skip to): icons drop to the smaller tap size so Next still fits. */
+  .stage-actions:has(> :nth-child(6)) {
+    gap: var(--space-2xs);
+  }
+  .stage-actions:has(> :nth-child(6)) .btn-icon {
+    width: var(--tap-sm);
+  }
+  .stage-actions:has(> :nth-child(6)) .btn-secondary:not(.btn-icon) {
+    padding: 0 var(--space-xs);
+  }
   .skip-photo {
     width: 80px;
   }
@@ -1649,4 +1662,71 @@ section:first-of-type .group-title {
 .btn-icon.on:hover:not(:disabled) {
   background: var(--color-accent-soft);
   color: var(--color-accent-deep);
+}
+
+/* ---------- Write it: the word split into syllables and sounds ---------- */
+
+/* Syllables sit side by side as flat blocks; the one being said turns mint ("this one"). */
+.phonics {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.18em;
+}
+
+.syllable {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.07em;
+  min-height: var(--tap);
+  padding: 0.04em 0.16em 0.1em;
+  border: 0;
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-rule);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.syllable:hover {
+  background: var(--color-hover-ground);
+}
+
+.syllable:active {
+  transform: translateY(1px);
+}
+
+.syllable:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.syllable.lit,
+.syllable.lit:hover {
+  background: var(--color-accent-soft);
+  box-shadow: 0 0 0 var(--rule-hair) var(--color-accent);
+}
+
+/* Letters that make one sound stay together; the sound being said is underlined in green. */
+.grapheme {
+  border-bottom: 0.08em solid transparent;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.grapheme.lit {
+  border-bottom-color: var(--color-accent);
+  color: var(--color-accent-deep);
+}
+
+/* The first letter of the word and of each syllable: red, even while its sound is lit. */
+.first-letter {
+  color: var(--color-first-letter);
+}
+
+/* A silent letter is written but not said. */
+.grapheme.silent {
+  color: var(--color-muted);
+  font-weight: 400;
 }

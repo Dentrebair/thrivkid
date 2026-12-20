@@ -1,0 +1,205 @@
+{
+  "sound:k": {
+    "heard": "/k/",
+    "tries": 1,
+    "seconds": 0.15
+  },
+  "sound:sh": {
+    "heard": "/ʃ/",
+    "tries": 1,
+    "seconds": 1.12
+  },
+  "sound:a": {
+    "heard": "/æ/",
+    "tries": 2,
+    "seconds": 0.37
+  },
+  "word:eraser": {
+    "heard": [
+      "eraser",
+      "e",
+      "ra",
+      "ser",
+      "eraser"
+    ],
+    "tries": 1
+  },
+  "word:orange": {
+    "heard": [
+      "orange",
+      "or",
+      "ange",
+      "orange"
+    ],
+    "tries": 1
+  },
+  "word:potato": {
+    "heard": [
+      "potato",
+      "po",
+      "ta",
+      "to",
+      "potato"
+    ],
+    "tries": 1
+  },
+  "word:cabbage": {
+    "heard": [
+      "cabbage",
+      "cab",
+      "bage",
+      "cabbage"
+    ],
+    "tries": 1
+  },
+  "sound:b": {
+    "heard": "/b/",
+    "tries": 1,
+    "seconds": 0.41
+  },
+  "sound:d": {
+    "heard": "/d/",
+    "tries": 1,
+    "seconds": 0.36
+  },
+  "sound:f": {
+    "heard": "/f/",
+    "tries": 1,
+    "seconds": 0.87
+  },
+  "sound:g": {
+    "heard": "/ɡ/",
+    "tries": 1,
+    "seconds": 0.82
+  },
+  "sound:h": {
+    "heard": "/h/",
+    "tries": 1,
+    "seconds": 0.41
+  },
+  "sound:j": {
+    "heard": "/dʒ/",
+    "tries": 1,
+    "seconds": 0.37
+  },
+  "sound:l": {
+    "heard": "/l/",
+    "tries": 2,
+    "seconds": 1.29
+  },
+  "sound:m": {
+    "heard": "/m/",
+    "tries": 1,
+    "seconds": 1.09
+  },
+  "sound:n": {
+    "heard": "/n/",
+    "tries": 1,
+    "seconds": 0.65
+  },
+  "sound:p": {
+    "heard": "/p/",
+    "tries": 1,
+    "seconds": 0.41
+  },
+  "sound:s": {
+    "heard": "/s/",
+    "tries": 1,
+    "seconds": 1
+  },
+  "sound:t": {
+    "heard": "/t/",
+    "tries": 2,
+    "seconds": 0.34
+  },
+  "sound:v": {
+    "heard": "/v/",
+    "tries": 1,
+    "seconds": 0.39
+  },
+  "sound:y": {
+    "heard": "/j/",
+    "tries": 1,
+    "seconds": 0.56
+  },
+  "sound:ch": {
+    "heard": "/tʃ/",
+    "tries": 3,
+    "seconds": 0.22
+  },
+  "sound:ks": {
+    "heard": "/ks/",
+    "tries": 1,
+    "seconds": 1.25
+  },
+  "sound:e": {
+    "heard": "/ɛ/",
+    "tries": 1,
+    "seconds": 0.27
+  },
+  "sound:i": {
+    "heard": "/ɪ/",
+    "tries": 2,
+    "seconds": 0.23
+  },
+  "sound:o": {
+    "heard": "/ɒ/",
+    "tries": 1,
+    "seconds": 0.62
+  },
+  "sound:u": {
+    "heard": "/ʌ/",
+    "tries": 1,
+    "seconds": 0.22
+  },
+  "sound:ai": {
+    "heard": "/eɪ/",
+    "tries": 1,
+    "seconds": 0.55
+  },
+  "sound:ee": {
+    "heard": "/iː/",
+    "tries": 1,
+    "seconds": 0.68
+  },
+  "sound:ie": {
+    "heard": "/aɪ/",
+    "tries": 1,
+    "seconds": 0.98
+  },
+  "sound:oo": {
+    "heard": "/uː/",
+    "tries": 1,
+    "seconds": 0.68
+  },
+  "sound:yoo": {
+    "heard": "/juː/",
+    "tries": 1,
+    "seconds": 0.72
+  },
+  "sound:ar": {
+    "heard": "/ɑːr/",
+    "tries": 1,
+    "seconds": 0.79
+  },
+  "sound:or": {
+    "heard": "/ɔː/",
+    "tries": 1,
+    "seconds": 0.89
+  },
+  "sound:er": {
+    "heard": "/ɜːr/",
+    "tries": 1,
+    "seconds": 0.42
+  },
+  "sound:ow": {
+    "heard": "/aʊ/",
+    "tries": 1,
+    "seconds": 0.66
+  },
+  "sound:oi": {
+    "heard": "/ɔɪ/",
+    "tries": 2,
+    "seconds": 0.97
+  }
+}

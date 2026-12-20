@@ -14,6 +14,7 @@ npm run dev          # http://localhost:5173
 npm test             # content checks + text rules
 npm run media:check  # which photos are still missing
 npm run images       # generate the missing AI photos (needs an API key, see "Media")
+npm run audio        # record the missing Write It voice clips (same key, see "Voice clips")
 npm run build        # production build in dist/
 ```
 
@@ -55,7 +56,7 @@ The parent picks the level in **Parent settings**. If an item has no sentence at
 | Learn Things | `RecognitionLesson` | potato → *This is potato* → *Potato is brown color* → *Potato is vegetable*. Birds: crow, parrot, duck (*Crow is bird*). **Food** opens like a folder: Everyday food, Breakfast, Lunch, Dinner, Snacks, Juices |
 | Positions | `SpatialLesson`, `InstructionLesson`, `SequenceLesson` | **Where is it?** picture → i → *Bottle under table* (position word highlighted) · **Put it** *Keep bottle on table* · **Do this** *Keep cup in kitchen*, *Keep towel in bathroom*, *Take clothes and keep in cupboard* |
 | People & Places | `RecognitionLesson` | *This is doctor* → *Doctor works hospital* → *Who is giving medicine?* → *Doctor is giving medicine* |
-| Write It | `WritingLesson` | apple photo → the child writes *apple* on paper → the parent taps **Next** (greyed out for the first 7 seconds). **i** shows the word and hides it again; the speaker says it slowly. Same words, photos and **Simple** / **Complex** folders as Spelling |
+| Write It | `WritingLesson` | apple photo → the child writes *apple* on paper → the parent taps **Next** (greyed out for the first 7 seconds). **i** shows the word and hides it again; the speaker says it slowly. The **three-block** button splits the word into syllables (*car · rot*) and says the word, each syllable with a half-second gap, then the word again; tapping a syllable says its sounds one at a time (/k/ /ar/), then the syllable. Silent letters are drawn faint. Same words, photos and **Simple** / **Complex** folders as Spelling |
 | Spelling | `SpellingLesson` | apple photo → build *apple* from mixed letter tiles → type it with no clues. **Simple** (3–5 letters) and **Complex** (6 or more) open like folders, each with Fruits, Vegetables, Animals & birds, Vehicles, Home things, School, Clothes and Food; plus **My words** (the parent's own, kept on the device) |
 | Actions | `RecognitionLesson` | GIF → *What doing?* → *Boy running* |
 | Odd One Out | `OddOneOutLesson` | four photos → *Which one is different?* → the child taps one → *Ball is different*. **Basic**: the same photo three times and one from a far-off group (banana ×3, ball). **Medium**: the same photo three times and one from the same group (apple ×3, mango). **Complex**: three different things of one group and one from another (apple, banana, grapes, bus) |
@@ -147,6 +148,20 @@ npm run images -- --force --only bottle-on-table   # redo one you don't like
 
 The script needs `cwebp` (`brew install webp`). Raw PNGs are kept in `.media-raw/` (git-ignored) so you can re-compress without paying again.
 
+### Voice clips (Write It)
+
+Every Write It word is split by hand in [`src/content/phonics.ts`](src/content/phonics.ts): syllables, and inside each one the letters that make one sound (`"c=k ar | r o t"`). The tests check that the letters spell the word and that every sound is known. Words are said the Indian English way, as at home (the s in *eraser* is /s/), and unstressed vowels use the letter's own sound so the child can spell them (*lem-on*).
+
+`npm run audio` records the clips with Gemini's voice model (voice *Leda*, light Indian English) into `public/media/audio/`: `words/`, `syllables/` (per word, so *na* in banana sounds as it does in banana) and `sounds/` (one per phonics sound). A word and its syllables are recorded in one take and cut at the pauses. Each take is checked by a second Gemini model that listens and must hear exactly what was asked, with nothing extra; a take that fails is recorded again, and what the checker heard goes to `scripts/audio-checks.json`. Clips are slowed to 0.9 speed and evened in loudness. A clip that is missing falls back to the phone's own voice (sounds stay silent, since the phone's voice can only say letter names).
+
+```bash
+npm run audio -- --dry-run            # list what will be made
+npm run audio                         # make every missing clip (stops at the daily quota; run again later)
+npm run audio -- --force --only carrot   # redo one word you don't like (or a sound id: --only th)
+```
+
+The script needs `ffmpeg` (`brew install ffmpeg`). Listen to the clips before relying on them: the checker is a model, not a person.
+
 ### Realism rules
 
 **Everything must look South Indian** (Tamil Nadu, Kerala, Karnataka): people and clothes, homes, food (rice on a banana leaf, milk in a steel tumbler), vehicles (Indian Railways coaches, a black roadster cycle), shops, schools and streets. The child should recognise what they see at home and outside. Stock photos of foreign scenes (chopsticks, Western loaves, foreign buses, signs in other scripts) do not belong. The shared `STYLE` in `scripts/image-specs.mjs` asks for this on every generated photo.
@@ -178,6 +193,7 @@ scripts/
   media-manifest.mjs   every media file the content uses (loaded through Vite)
   image-specs.mjs      prompts for AI photos
   generate-images.mjs  generate + compress missing AI photos
+  generate-audio.mjs   record + check the Write It voice clips
 ```
 
 Settings are saved in `localStorage` on the device.

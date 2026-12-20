@@ -26,15 +26,27 @@ function voice(): SpeechSynthesisVoice | null {
 const WORD_RATE = 0.6;
 const LETTER_RATE = 0.7;
 
-export function speak(text: string, rate = WORD_RATE): void {
-  if (!synth) return;
+/**
+ * Says the text. The promise settles when the voice has finished (or was cut off by the next
+ * call or stopSpeaking), so a caller can wait before saying the next thing.
+ */
+export function speak(text: string, rate = WORD_RATE): Promise<void> {
+  if (!synth) return Promise.resolve();
   synth.cancel();
   const u = new SpeechSynthesisUtterance(text);
   const v = voice();
   if (v) u.voice = v;
   u.lang = v?.lang ?? "en-IN";
   u.rate = rate;
-  synth.speak(u);
+  return new Promise((resolve) => {
+    // Some phones never fire "end": give up after a generous time for this much text.
+    const timer = window.setTimeout(resolve, 1500 + text.length * 400);
+    u.onend = u.onerror = () => {
+      window.clearTimeout(timer);
+      resolve();
+    };
+    synth.speak(u);
+  });
 }
 
 /*

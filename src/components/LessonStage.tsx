@@ -92,8 +92,8 @@ export function SecondaryButton({
   );
 }
 
-/** The three icons a lesson uses instead of words on its small buttons. Drawn, never emoji. */
-function Icon({ name }: { name: "back" | "info" | "speaker" }) {
+/** The icons a lesson uses instead of words on its small buttons. Drawn, never emoji. */
+function Icon({ name }: { name: "back" | "info" | "speaker" | "syllables" }) {
   return (
     <svg className="btn-icon-svg" viewBox="0 0 24 24" aria-hidden="true">
       {name === "back" && <path d="M19 12H5M11 6l-6 6 6 6" />}
@@ -108,6 +108,13 @@ function Icon({ name }: { name: "back" | "info" | "speaker" }) {
         <>
           <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" className="fill" />
           <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+        </>
+      )}
+      {name === "syllables" && (
+        <>
+          <rect x="2.5" y="8" width="5.5" height="8" rx="1.5" />
+          <rect x="9.25" y="8" width="5.5" height="8" rx="1.5" />
+          <rect x="16" y="8" width="5.5" height="8" rx="1.5" />
         </>
       )}
     </svg>
@@ -134,6 +141,21 @@ export function InfoToggle({ on, onToggle }: { on: boolean; onToggle: () => void
       aria-label={on ? "Hide the answer" : "Show the answer"}
     >
       <Icon name="info" />
+    </button>
+  );
+}
+
+/** Three blocks: splits the word into syllables and sounds and says them, until tapped again. */
+export function SyllablesToggle({ on, onToggle }: { on: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      className={`btn btn-secondary btn-icon${on ? " on" : ""}`}
+      onClick={onToggle}
+      aria-pressed={on}
+      aria-label={on ? "Hide the syllables" : "Syllables and sounds"}
+    >
+      <Icon name="syllables" />
     </button>
   );
 }

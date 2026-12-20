@@ -10,7 +10,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "media:check": "node scripts/check-media.mjs",
-    "images": "node scripts/generate-images.mjs"
+    "images": "node scripts/generate-images.mjs",
+    "audio": "node scripts/generate-audio.mjs"
   },
   "dependencies": {
     "@fontsource/andika": "^5.3.0",
