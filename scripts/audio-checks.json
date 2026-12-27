@@ -201,5 +201,317 @@
     "heard": "/ɔɪ/",
     "tries": 2,
     "seconds": 0.97
+  },
+  "sound:w": {
+    "heard": "/wə/",
+    "tries": 1,
+    "seconds": 0.5
+  },
+  "sound:kw": {
+    "heard": "/kwə/",
+    "tries": 1,
+    "seconds": 0.41
+  },
+  "sound:oa": {
+    "heard": "/oʊ/",
+    "tries": 1,
+    "seconds": 0.53
+  },
+  "sound:air": {
+    "heard": "/eər/",
+    "tries": 3,
+    "seconds": 0.64
+  },
+  "word:apple": {
+    "heard": [
+      "apple",
+      "ap",
+      "ple",
+      "apple"
+    ],
+    "tries": 1
+  },
+  "word:mango": {
+    "heard": [
+      "mango",
+      "man",
+      "go",
+      "mango"
+    ],
+    "tries": 1
+  },
+  "word:lemon": {
+    "heard": [
+      "lemon",
+      "lem",
+      "on",
+      "lemon"
+    ],
+    "tries": 2
+  },
+  "word:guava": {
+    "heard": [
+      "guava",
+      "gua",
+      "va",
+      "guava"
+    ],
+    "tries": 3
+  },
+  "word:amla": {
+    "heard": [
+      "amla",
+      "am",
+      "la",
+      "amla"
+    ],
+    "tries": 1
+  },
+  "word:banana": {
+    "heard": [
+      "banana",
+      "ba",
+      "na",
+      "na",
+      "banana"
+    ],
+    "tries": 1
+  },
+  "word:grapes": {
+    "heard": [
+      "grapes",
+      "grapes",
+      "grapes"
+    ],
+    "tries": 3
+  },
+  "word:papaya": {
+    "heard": [
+      "papaya",
+      "pa",
+      "pa",
+      "ya",
+      "papaya"
+    ],
+    "tries": 2
+  },
+  "word:coconut": {
+    "heard": [
+      "coconut",
+      "co",
+      "co",
+      "nut",
+      "coconut"
+    ],
+    "tries": 1
+  },
+  "word:pineapple": {
+    "heard": [
+      "pineapple",
+      "pine",
+      "ap",
+      "ple",
+      "pineapple"
+    ],
+    "tries": 1
+  },
+  "word:watermelon": {
+    "heard": [
+      "watermelon",
+      "wa",
+      "ter",
+      "mel",
+      "on",
+      "watermelon"
+    ],
+    "tries": 1
+  },
+  "word:strawberry": {
+    "heard": [
+      "strawberry",
+      "straw",
+      "ber",
+      "ry",
+      "strawberry"
+    ],
+    "tries": 3
+  },
+  "word:pomegranate": {
+    "heard": [
+      "pomegranate",
+      "pome",
+      "gran",
+      "ate",
+      "pomegranate"
+    ],
+    "tries": 1
+  },
+  "word:sapota": {
+    "heard": [
+      "sapota",
+      "sa",
+      "po",
+      "ta",
+      "sapota"
+    ],
+    "tries": 1
+  },
+  "word:jackfruit": {
+    "heard": [
+      "jackfruit",
+      "jack",
+      "fruit",
+      "jackfruit"
+    ],
+    "tries": 1
+  },
+  "word:muskmelon": {
+    "heard": [
+      "muskmelon",
+      "musk",
+      "mel",
+      "on",
+      "muskmelon"
+    ],
+    "tries": 3
+  },
+  "word:peas": {
+    "heard": [
+      "peas",
+      "peas",
+      "peas"
+    ],
+    "tries": 1
+  },
+  "word:tomato": {
+    "heard": [
+      "tomato",
+      "to",
+      "mar",
+      "to",
+      "tomato"
+    ],
+    "tries": 1
+  },
+  "word:carrot": {
+    "heard": [
+      "carrot",
+      "car",
+      "rot",
+      "carrot"
+    ],
+    "tries": 1
+  },
+  "word:radish": {
+    "heard": [
+      "radish",
+      "rad",
+      "ish",
+      "radish"
+    ],
+    "tries": 1
+  },
+  "word:pumpkin": {
+    "heard": [
+      "pumpkin",
+      "pump",
+      "kin",
+      "pumpkin"
+    ],
+    "tries": 1
+  },
+  "word:brinjal": {
+    "heard": [
+      "brinjal",
+      "brin",
+      "jal",
+      "brinjal"
+    ],
+    "tries": 1
+  },
+  "word:cucumber": {
+    "heard": [
+      "cucumber",
+      "cu",
+      "cum",
+      "ber",
+      "cucumber"
+    ],
+    "tries": 2
+  },
+  "word:capsicum": {
+    "heard": [
+      "capsicum",
+      "cap",
+      "si",
+      "cum",
+      "capsicum"
+    ],
+    "tries": 1
+  },
+  "word:cauliflower": {
+    "heard": [
+      "cauliflower",
+      "cau",
+      "li",
+      "flow",
+      "er",
+      "cauliflower"
+    ],
+    "tries": 1
+  },
+  "word:beetroot": {
+    "heard": [
+      "beetroot",
+      "beet",
+      "root",
+      "beetroot"
+    ],
+    "tries": 1
+  },
+  "word:garlic": {
+    "heard": [
+      "garlic",
+      "gar",
+      "lic",
+      "garlic"
+    ],
+    "tries": 1
+  },
+  "word:ginger": {
+    "heard": [
+      "ginger",
+      "gin",
+      "ger",
+      "ginger"
+    ],
+    "tries": 1
+  },
+  "word:chilli": {
+    "heard": [
+      "chilli",
+      "chil",
+      "li",
+      "chilli"
+    ],
+    "tries": 1
+  },
+  "word:drumstick": {
+    "heard": [
+      "drumstick",
+      "drum",
+      "stick",
+      "drumstick"
+    ],
+    "tries": 1
+  },
+  "word:spinach": {
+    "heard": [
+      "spinach",
+      "spin",
+      "itch",
+      "spinach"
+    ],
+    "tries": 1
   }
 }

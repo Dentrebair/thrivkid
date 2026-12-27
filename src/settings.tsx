@@ -20,6 +20,10 @@ export interface Settings {
   spellingSayFirst: boolean;
   /** The microphone button on the type step: listening now, or not (the parent is talking, or the child spells alone). */
   spellingListen: boolean;
+  /** Write it: syllables and sounds on for every word (the three-block button in the lesson). */
+  phonicsWrite: boolean;
+  /** Spelling: the boxes grouped into syllables, with their sounds (the three-block button). */
+  phonicsSpell: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -33,6 +37,8 @@ export const DEFAULT_SETTINGS: Settings = {
   spellingSteps: "both",
   spellingSayFirst: false,
   spellingListen: true,
+  phonicsWrite: false,
+  phonicsSpell: false,
 };
 
 const STORAGE_KEY = "visual-learning.settings.v1";

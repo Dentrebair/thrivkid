@@ -101,6 +101,14 @@ ${SOUND_HINTS[id]?.voice ?? ""}
 }
 
 function wordPrompt(word, syllables) {
+  // A one-syllable word is said once; that take is also its syllable clip. Asking the voice
+  // for "dog / dɒg / dog" made it spell the middle line out sound by sound.
+  if (syllables.length === 1) {
+    return `${NOTES}
+Say the word "${word}" once, as one clear spoken word, the way it is said in India.
+#### TRANSCRIPT
+${word}.`;
+  }
   const lines = [word, ...syllables.map((s) => `/${ipaOf(s)}/`), word];
   return `${NOTES}
 Leave a long silent pause (about two seconds) after every line.
@@ -238,7 +246,8 @@ Reply as JSON: {"heard": "<what you hear, in IPA between slashes>", "ok": <true 
 
 async function doWord(job) {
   const { word, syllables } = job;
-  const expected = [word, ...syllables.map((s) => s.text), word];
+  const single = syllables.length === 1;
+  const expected = single ? [word] : [word, ...syllables.map((s) => s.text), word];
   for (let t = 1; t <= TRIES; t++) {
     const wav = join(tmp, `${word}-${t}.wav`);
     await record(wordPrompt(word, syllables), wav);
@@ -250,13 +259,13 @@ async function doWord(job) {
     const verdict = await check(
       wav,
       `This recording should contain exactly these ${expected.length} items, in order, separated by pauses, and nothing else:
-${expected.map((e, i) => `${i + 1}. ${i === 0 || i === expected.length - 1 ? `the word "${word}"` : `the syllable "${e}" of "${word}", pronounced /${ipaOf(syllables[i - 1])}/`}`).join("\n")}
+${expected.map((e, i) => `${i + 1}. ${single || i === 0 || i === expected.length - 1 ? `the word "${word}", pronounced /${ipaOf(syllables[0])}/` : `the syllable "${e}" of "${word}", pronounced /${ipaOf(syllables[i - 1])}/`}`).join("\n")}
 An Indian English accent is expected, and natural Indian English sounds count as correct (for example /s/ where British English has /z/, retroflex t and d, a clear r, /ʋ/ for v or w). Fail it if any item is wrong, missing, cut off or unclear, or if anything else is spoken.
 Reply as JSON: {"heard": ["<item 1 as heard>", "..."], "ok": <true or false>, "why": "<short reason>"}`,
     );
     if (verdict.ok) {
       saveMp3(wav, spans[0], out(ph.wordClip(word)));
-      syllables.forEach((_, i) => saveMp3(wav, spans[i + 1], out(ph.syllableClip(word, i))));
+      syllables.forEach((_, i) => saveMp3(wav, spans[single ? 0 : i + 1], out(ph.syllableClip(word, i))));
       checks[`word:${word}`] = { heard: verdict.heard, tries: t };
       return;
     }

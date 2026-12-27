@@ -1,5 +1,8 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { BackButton, LessonStage, PrimaryButton, SpeakerButton } from "../components/LessonStage";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { BackButton, LessonStage, PrimaryButton, SpeakerButton, SyllablesToggle } from "../components/LessonStage";
+import type { PhonicsMark } from "../components/PhonicsWord";
+import { breakdownFor } from "../content/phonics";
+import { playSteps, stopClips } from "../engine/clips";
 import { MediaView } from "../components/MediaView";
 import { usePrimaryKey } from "../engine/hooks";
 import { shuffle } from "../engine/shuffle";
@@ -7,6 +10,7 @@ import { heardLetter, listeningSupported, useLetterListener } from "../engine/li
 import { speak, speakLetter, speechSupported, stopSpeaking } from "../engine/speech";
 import type { SpellingItem } from "../engine/types";
 import { useSettings } from "../settings";
+import { syllableSteps, wholeWordSteps } from "./phonicsSteps";
 import type { EngineProps } from "./shared";
 
 /**
@@ -18,6 +22,15 @@ import type { EngineProps } from "./shared";
  * Only the right next letter stays. A wrong one gives a small nudge and nothing else: no
  * cross, no buzzer, no timer. The main button stays a greyed-out Show until the child has
  * spelled the whole word, then turns straight into Next (no answer is ever given away).
+ *
+ * Syllables and sounds (the three-block button) is one switch for the whole Spelling section,
+ * saved in settings. While it is on, the empty boxes are grouped by syllable (□□□ □□□ for
+ * carrot); tapping a group says its sounds one at a time, then the syllable, and the speaker
+ * says the word, each syllable, the word again. As each sound or syllable is said, its letters
+ * appear faintly in their boxes (the child then puts them in himself), and Next works at once,
+ * so the parent leads the pace. This is the one place Spelling shows letters before the child
+ * places them: the user asked for it (2026-12-27). With the switch off, nothing is shown and
+ * Next waits until the word is spelled.
  */
 type Step = "build" | "type";
 
@@ -45,6 +58,11 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   const voice = settings.spellingVoice && speechSupported;
   // The hidden text box over the letter boxes: focusing it opens the phone's own keyboard.
   const typeRef = useRef<HTMLInputElement>(null);
+  const syllables = useMemo(() => breakdownFor(word), [word]);
+  const phonics = settings.phonicsSpell && !!syllables;
+  const [mark, setMark] = useState<PhonicsMark | undefined>();
+  /** Boxes whose letter has been said aloud (syllables on): shown faintly until placed. */
+  const [said, setSaid] = useState<ReadonlySet<number>>(() => new Set());
 
   // Everything that belongs to one step, rebuilt when the step changes.
   // heardAt: the box whose letter the child has just said (Say first), -1 for none yet.
@@ -61,6 +79,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     if (voice && noPhoto) speak(word);
   }, [step, noPhoto, voice, word]);
   useEffect(() => stopSpeaking, []);
+  useEffect(() => stopClips, []);
 
   // Type step on a computer: focus the box so typing goes straight in. (A phone needs the
   // focus to come from a tap, which goStep and the boxes themselves provide.)
@@ -147,6 +166,9 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
 
   const goStep = (i: number) => {
     stopSpeaking();
+    stopClips();
+    setMark(undefined);
+    setSaid(new Set());
     setStepIndex(i);
     commit(fresh());
     // Still inside the tap, so the phone agrees to open its keyboard.
@@ -156,10 +178,10 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
 
   // Nothing happens until the word is spelled; then Next works at once.
   const primary = () => {
-    if (!complete) return;
+    if (!complete && !phonics) return;
     if (!isLastStep) goStep(stepIndex + 1);
     else {
-      if (wrong > 0) onMissed?.();
+      if (wrong > 0 || !complete) onMissed?.();
       onFinish();
     }
   };
@@ -173,20 +195,76 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
 
   const slots = useMemo(() => word.split(""), [word]);
 
+  /** Which syllable and letter group each box belongs to (for grouping and lighting). */
+  const groups = useMemo(() => {
+    if (!syllables) return [];
+    let at = 0;
+    return syllables.map((syl) =>
+      syl.graphemes.flatMap((g, j) => g.letters.split("").map(() => ({ box: at++, grapheme: j }))),
+    );
+  }, [syllables]);
+
+  /** Lights what is being said, and lets its letters appear in their boxes. */
+  const onMark = (m: PhonicsMark | undefined) => {
+    setMark(m);
+    if (m?.syllable === undefined) return;
+    const boxes = groups[m.syllable]?.filter((b) => m.grapheme === undefined || b.grapheme === m.grapheme) ?? [];
+    if (boxes.length) setSaid((prev) => new Set([...prev, ...boxes.map((b) => b.box)]));
+  };
+
+  const sayAll = () => {
+    stopSpeaking();
+    stopClips();
+    setMark(undefined);
+    if (phonics && syllables) void playSteps(wholeWordSteps(word, syllables), onMark);
+    else speak(word);
+  };
+
+  const togglePhonics = () => {
+    stopSpeaking();
+    stopClips();
+    setMark(undefined);
+    update({ phonicsSpell: !phonics });
+    if (!phonics && syllables) void playSteps(wholeWordSteps(word, syllables), onMark);
+  };
+
+  const box = (ch: string, i: number, syllable?: number, grapheme?: number) => (
+    <span
+      key={`${i}-${i === next ? wrong : 0}`}
+      className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}${
+        i === next && !complete && mustSay ? (heardAt === next ? " heard" : " say") : ""
+      }${syllable !== undefined && mark?.syllable === syllable && mark.grapheme === grapheme ? " lit" : ""}`}
+      aria-hidden="true"
+    >
+      {filled[i] ? show(ch) : phonics && said.has(i) ? <span className="slot-said">{show(ch)}</span> : ""}
+    </span>
+  );
+
   const board = (
     <div className="spell">
-      <div className={`spell-slots${complete ? " done" : ""}${step === "type" ? " typing" : ""}`}>
-        {slots.map((ch, i) => (
-          <span
-            key={`${i}-${i === next ? wrong : 0}`}
-            className={`slot${filled[i] ? " filled" : ""}${i === next && !complete ? " next" : ""}${i === next && nudge ? " nudge" : ""}${
-              i === next && !complete && mustSay ? (heardAt === next ? " heard" : " say") : ""
-            }`}
-            aria-hidden="true"
-          >
-            {filled[i] ? show(ch) : ""}
-          </span>
-        ))}
+      <div className={`spell-slots${complete ? " done" : ""}${step === "type" ? " typing" : ""}${phonics ? " grouped" : ""}`}>
+        {phonics
+          ? groups.map((boxes, s) => (
+              <button
+                key={s}
+                type="button"
+                className={`spell-syllable${mark?.syllable === s ? " lit" : ""}`}
+                style={{ "--n": boxes.length } as CSSProperties}
+                aria-label={`Sounds in syllable ${s + 1}`}
+                // Keep the phone keyboard open on the type step: the tap must not take focus away.
+                onPointerDown={(e) => e.preventDefault()}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => {
+                  stopSpeaking();
+                  stopClips();
+                  void playSteps(syllableSteps(word, syllables![s], s), onMark);
+                  if (step === "type" && !complete) typeRef.current?.focus();
+                }}
+              >
+                {boxes.map(({ box: i, grapheme }) => box(slots[i], i, s, grapheme))}
+              </button>
+            ))
+          : slots.map((ch, i) => box(ch, i))}
         {/* Type step: an invisible text box over the boxes. Tapping the boxes opens the phone's
             keyboard; each letter typed is checked like a tile, then the box is emptied again. */}
         <input
@@ -274,10 +352,11 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
       actions={
         <>
           <BackButton onClick={back} disabled={stepIndex === 0 && !onBack} />
-          {voice && <SpeakerButton onClick={() => speak(word)} />}
+          {(voice || phonics) && <SpeakerButton onClick={sayAll} />}
           {skipTo?.button}
-          {/* Greyed out until the word is spelled: the app never gives the answer. */}
-          <PrimaryButton onClick={primary} disabled={!complete}>
+          {syllables && <SyllablesToggle on={phonics} onToggle={togglePhonics} />}
+          {/* Greyed out until the word is spelled, unless syllables are on (the parent leads). */}
+          <PrimaryButton onClick={primary} disabled={!complete && !phonics}>
             {isLastStep ? finishLabel : "Next"}
           </PrimaryButton>
         </>

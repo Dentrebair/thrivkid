@@ -2,51 +2,16 @@ import { useEffect, useState } from "react";
 import { MediaView } from "../components/MediaView";
 import { BackButton, InfoToggle, LessonStage, PrimaryButton, SpeakerButton, SyllablesToggle } from "../components/LessonStage";
 import { FirstLetter, PhonicsWord, type PhonicsMark } from "../components/PhonicsWord";
-import { breakdownFor, soundClip, syllableClip, wordClip, type Syllable } from "../content/phonics";
-import { playClip, playSteps, stopClips, type Step } from "../engine/clips";
+import { breakdownFor, wordClip } from "../content/phonics";
+import { playClip, playSteps, stopClips } from "../engine/clips";
 import { usePrimaryKey } from "../engine/hooks";
 import type { WritingItem } from "../engine/types";
 import { useSettings } from "../settings";
+import { syllableSteps, wholeWordSteps } from "./phonicsSteps";
 import type { EngineProps } from "./shared";
 
 /** Next stays greyed out this long, so the child has time to write before anyone moves on. */
 export const WRITE_WAIT_MS = 7000;
-/*
- * Gaps between clips. Each clip already starts and ends with about 0.45 s of silence in all
- * (0.18 s before, 0.27 s after), so 100 ms here makes about half a second of quiet between
- * syllables and between single sounds, as the user asked (2026-12-20).
- */
-export const REPEAT_MS = 100;
-const SOUND_GAP_MS = 100;
-
-/** The word, each syllable with a short gap after it, then the word again. */
-function wholeWordSteps(word: string, syllables: Syllable[]): Step<PhonicsMark>[] {
-  return [
-    { clip: wordClip(word), fallback: word, mark: {} },
-    { pause: 700, mark: {} },
-    ...syllables.flatMap((s, i): Step<PhonicsMark>[] => [
-      { clip: syllableClip(word, i), fallback: s.text, mark: { syllable: i } },
-      { pause: REPEAT_MS, mark: { syllable: i } },
-    ]),
-    { clip: wordClip(word), fallback: word, mark: {} },
-  ];
-}
-
-/** One syllable: its sounds one at a time, then the syllable. */
-function syllableSteps(word: string, syllable: Syllable, i: number): Step<PhonicsMark>[] {
-  return [
-    ...syllable.graphemes.flatMap((g, j): Step<PhonicsMark>[] =>
-      g.sound === null
-        ? []
-        : [
-            { clip: soundClip(g.sound), mark: { syllable: i, grapheme: j } },
-            { pause: SOUND_GAP_MS, mark: { syllable: i } },
-          ],
-    ),
-    { clip: syllableClip(word, i), fallback: syllable.text, mark: { syllable: i } },
-    { pause: REPEAT_MS, mark: { syllable: i } },
-  ];
-}
 
 /**
  * Write it: the photo only. The child writes the word on paper; the parent taps Next once it
@@ -54,43 +19,44 @@ function syllableSteps(word: string, syllable: Syllable, i: number): Step<Phonic
  * not while the parent guide covers it). i shows the word while the child needs it and hides it
  * when tapped again; the speaker says the word, slowly, in the recorded voice.
  *
- * The syllables button splits the word (car · rot) and says it: the word, each syllable with a
- * half-second gap, the word again. Tapping a syllable says its sounds one at a time
- * (/k/ /ar/), then the syllable. Tapping the button again hides the split and stops the voice.
+ * The syllables button is one switch for the whole Write it section (saved in settings), so it
+ * stays on from word to word until tapped off. While it is on, the word is split (car · rot),
+ * the speaker says the word, each syllable with a half-second gap, then the word again, and
+ * tapping a syllable says its sounds one at a time (/k/ /ar/), then the syllable. Next works at
+ * once while it is on: the parent leads the pace (user request, 2026-12-27).
  */
 export function WritingLesson({ item, onFinish, onBack, finishLabel, skipTo, hidden }: EngineProps<WritingItem>) {
-  const { settings } = useSettings();
+  const { settings, update } = useSettings();
   const [shown, setShown] = useState(false);
-  const [split, setSplit] = useState(false);
   const [mark, setMark] = useState<PhonicsMark | undefined>();
-  const [ready, setReady] = useState(false);
+  const [waited, setWaited] = useState(false);
   const syllables = breakdownFor(item.word);
+  const split = settings.phonicsWrite && !!syllables;
+  const ready = waited || split;
   const word = settings.spellingCapitals ? item.word.toUpperCase() : item.word;
 
   useEffect(() => {
-    if (hidden || ready) return;
-    const id = window.setTimeout(() => setReady(true), WRITE_WAIT_MS);
+    if (hidden || waited) return;
+    const id = window.setTimeout(() => setWaited(true), WRITE_WAIT_MS);
     return () => window.clearTimeout(id);
-  }, [hidden, ready]);
+  }, [hidden, waited]);
   useEffect(() => stopClips, []);
   useEffect(() => {
     if (hidden) stopClips();
   }, [hidden]);
 
   const toggleSplit = () => {
-    if (split || !syllables) {
-      stopClips();
-      setMark(undefined);
-      setSplit(false);
-      return;
-    }
-    setSplit(true);
-    void playSteps(wholeWordSteps(item.word, syllables), setMark);
+    stopClips();
+    setMark(undefined);
+    update({ phonicsWrite: !split });
+    if (!split && syllables) void playSteps(wholeWordSteps(item.word, syllables), setMark);
   };
 
   const sayWord = () => {
+    stopClips();
     setMark(undefined);
-    void playClip(wordClip(item.word), item.word);
+    if (split && syllables) void playSteps(wholeWordSteps(item.word, syllables), setMark);
+    else void playClip(wordClip(item.word), item.word);
   };
 
   const primary = () => {
