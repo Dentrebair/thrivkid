@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { getCategory } from "../content";
 import { useFullscreen } from "../engine/hooks";
 import type { LessonItem } from "../engine/types";
@@ -23,7 +23,9 @@ const SKIP_PANEL_ID = "skip-to-panel";
 
 /** Runs a list of items of any kind, one after another. Parent controls every step. */
 export function LessonPlayer({ title, items: allItems, onClose, onRestart, guideFirst }: Props) {
-  const { settings } = useSettings();
+  const { settings, update } = useSettings();
+  // The syllables button starts off in every folder; tapping it turns it on for the folder.
+  useEffect(() => update({ phonicsWrite: false, phonicsSpell: false }), [update]);
   // "Practise missed" narrows the run to the items the child needed help with.
   const [items, setItems] = useState(allItems);
   const [missed, setMissed] = useState<string[]>([]);

@@ -6,7 +6,7 @@ import { MY_WORDS, cleanWord } from "./myWords";
 import { SPELL_COMPLEX, SPELL_SIMPLE } from "./items/spelling";
 import { ODD_BASIC, ODD_COMPLEX, ODD_MEDIUM } from "./items/odd-one-out";
 import { WRITE_COMPLEX, WRITE_SIMPLE } from "./items/writing";
-import { BREAKDOWNS, SOUNDS, parseBreakdown } from "./phonics";
+import { BREAKDOWNS, SOUNDS, breakdownFor, parseBreakdown, spokenSyllable } from "./phonics";
 
 function allMedia(item: LessonItem): Media[] {
   switch (item.kind) {
@@ -193,5 +193,17 @@ describe("phonics breakdowns (Write it)", () => {
   it("uses every sound at least once", () => {
     const used = new Set(Object.values(BREAKDOWNS).flatMap((b) => parseBreakdown(b).flatMap((s) => s.graphemes.map((g) => g.sound))));
     expect(Object.keys(SOUNDS).filter((id) => !used.has(id))).toEqual([]);
+  });
+});
+
+describe("what the phone says for a syllable not recorded yet", () => {
+  const say = (word: string) => breakdownFor(word)!.map(spokenSyllable);
+  it("says it from its sounds, not its spelling", () => {
+    expect(say("cycle")).toEqual(["sy", "kuhl"]); // not "clay"
+    expect(say("triangle")).toEqual(["try", "an", "guhl"]);
+    expect(say("potato")).toEqual(["poe", "tay", "toe"]);
+  });
+  it("keeps the spelling when a silent letter makes it read right", () => {
+    expect(say("pineapple")[0]).toBe("pine");
   });
 });

@@ -4,7 +4,8 @@ import type { LanguageLevel } from "./engine/types";
 export interface Settings {
   /** 1 Minimal (default) · 2 Simple · 3 Natural */
   languageLevel: LanguageLevel;
-  shuffle: boolean;
+  /** A new random order in every folder each time the app is opened (kept while it stays open). */
+  shuffleOnOpen: boolean;
   practiceLength: number;
   /** Show the parent guide (one worked example) before each category's lesson. */
   showGuide: boolean;
@@ -20,15 +21,18 @@ export interface Settings {
   spellingSayFirst: boolean;
   /** The microphone button on the type step: listening now, or not (the parent is talking, or the child spells alone). */
   spellingListen: boolean;
-  /** Write it: syllables and sounds on for every word (the three-block button in the lesson). */
+  /**
+   * Write it: syllables and sounds on for every word in the folder (the three-block button).
+   * Never saved: it starts off each time a folder is opened (user request, 2026-12-27).
+   */
   phonicsWrite: boolean;
-  /** Spelling: the boxes grouped into syllables, with their sounds (the three-block button). */
+  /** Spelling: the boxes grouped into syllables, with their sounds. Never saved, like phonicsWrite. */
   phonicsSpell: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
   languageLevel: 1,
-  shuffle: false,
+  shuffleOnOpen: true,
   practiceLength: 10,
   showGuide: true,
   spellingExtras: 2,
@@ -47,7 +51,9 @@ function load(): Settings {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_SETTINGS;
-    const saved = { ...DEFAULT_SETTINGS, ...JSON.parse(raw) };
+    const saved = { ...DEFAULT_SETTINGS, ...JSON.parse(raw), phonicsWrite: false, phonicsSpell: false };
+    // Earlier versions had "shuffle" (off by default, reshuffled on every folder open).
+    delete (saved as { shuffle?: boolean }).shuffle;
     // Earlier versions saved "all" / "picture".
     if (saved.spellingSteps !== "both" && saved.spellingSteps !== "type") saved.spellingSteps = saved.spellingSteps === "picture" ? "type" : "both";
     return saved;
@@ -69,7 +75,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
+      const { phonicsWrite: _w, phonicsSpell: _s, ...kept } = settings;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(kept));
     } catch {
       /* private mode: settings last for this session only */
     }

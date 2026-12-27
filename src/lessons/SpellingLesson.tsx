@@ -48,7 +48,7 @@ function makeTiles(word: string, extras: number): Tile[] {
   return shuffle([...word.split(""), ...spare]).map((letter, id) => ({ id, letter, used: false }));
 }
 
-export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, onMissed }: EngineProps<SpellingItem>) {
+export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, onMissed, hidden }: EngineProps<SpellingItem>) {
   const { settings, update } = useSettings();
   const steps: Step[] = settings.spellingSteps === "type" ? ["type"] : ["build", "type"];
   const [stepIndex, setStepIndex] = useState(0);
@@ -80,6 +80,13 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   }, [step, noPhoto, voice, word]);
   useEffect(() => stopSpeaking, []);
   useEffect(() => stopClips, []);
+  // While syllables are on, each new word is said straight away, so its letters fill in.
+  const [autoSaid, setAutoSaid] = useState(false);
+  useEffect(() => {
+    if (autoSaid || hidden || !phonics || !syllables) return;
+    setAutoSaid(true);
+    void playSteps(wholeWordSteps(word, syllables), onMarkRef.current);
+  }, [autoSaid, hidden, phonics, syllables, word]);
 
   // Type step on a computer: focus the box so typing goes straight in. (A phone needs the
   // focus to come from a tap, which goStep and the boxes themselves provide.)
@@ -171,6 +178,8 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     setSaid(new Set());
     setStepIndex(i);
     commit(fresh());
+    // Syllables on: the next step starts by saying the word again, so its letters fill in.
+    if (phonics && syllables) void playSteps(wholeWordSteps(word, syllables), onMark);
     // Still inside the tap, so the phone agrees to open its keyboard.
     if (steps[i] === "type") typeRef.current?.focus();
     else typeRef.current?.blur();
@@ -212,6 +221,9 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     if (boxes.length) setSaid((prev) => new Set([...prev, ...boxes.map((b) => b.box)]));
   };
 
+  const onMarkRef = useRef(onMark);
+  onMarkRef.current = onMark;
+
   const sayAll = () => {
     stopSpeaking();
     stopClips();
@@ -224,6 +236,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     stopSpeaking();
     stopClips();
     setMark(undefined);
+    setAutoSaid(true);
     update({ phonicsSpell: !phonics });
     if (!phonics && syllables) void playSteps(wholeWordSteps(word, syllables), onMark);
   };
@@ -257,7 +270,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
                 onClick={() => {
                   stopSpeaking();
                   stopClips();
-                  void playSteps(syllableSteps(word, syllables![s], s), onMark);
+                  void playSteps(syllableSteps(word, syllables!, s), onMark);
                   if (step === "type" && !complete) typeRef.current?.focus();
                 }}
               >

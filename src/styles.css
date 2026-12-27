@@ -19,9 +19,6 @@
   /* The key word in a position sentence is marked in mint, Dose's "this one" colour: calm, not a warning. */
   --color-concept: var(--color-accent-soft);
   --color-hover-ground: var(--color-paper-2);
-  /* Write it: the first letter of the word and of each syllable, in red, at the user's request
-     (2026-12-20). The only red in the app; it marks where a syllable starts, never "wrong". */
-  --color-first-letter: oklch(50% 0.19 27);
   --tap: 56px;
   --tap-sm: 48px;
   --radius-photo: 12px;
@@ -1720,11 +1717,6 @@ section:first-of-type .group-title {
   color: var(--color-accent-deep);
 }
 
-/* The first letter of the word and of each syllable: red, even while its sound is lit. */
-.first-letter {
-  color: var(--color-first-letter);
-}
-
 /* A silent letter is written but not said. */
 .grapheme.silent {
   color: var(--color-muted);
@@ -1780,9 +1772,8 @@ section:first-of-type .group-title {
   box-shadow: inset 0 0 0 var(--rule-hair) var(--color-accent), inset 0 -5px 0 var(--color-accent);
 }
 
-/* Spelling, syllables on: a letter that has been said shows faintly in its box until the child
-   puts it in, when it turns solid like any placed letter. */
+/* Spelling, syllables on: a letter that has been said shows in its box, in the same black as
+   every letter (user request, 2026-12-27). */
 .slot-said {
-  color: var(--color-muted);
-  opacity: 0.55;
+  color: var(--color-ink);
 }

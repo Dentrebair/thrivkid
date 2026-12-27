@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { MediaView } from "../components/MediaView";
 import { BackButton, InfoToggle, LessonStage, PrimaryButton, SpeakerButton, SyllablesToggle } from "../components/LessonStage";
-import { FirstLetter, PhonicsWord, type PhonicsMark } from "../components/PhonicsWord";
+import { PhonicsWord, type PhonicsMark } from "../components/PhonicsWord";
 import { breakdownFor, wordClip } from "../content/phonics";
 import { playClip, playSteps, stopClips } from "../engine/clips";
 import { usePrimaryKey } from "../engine/hooks";
@@ -41,6 +41,13 @@ export function WritingLesson({ item, onFinish, onBack, finishLabel, skipTo, hid
     return () => window.clearTimeout(id);
   }, [hidden, waited]);
   useEffect(() => stopClips, []);
+  // While syllables are on, each new word is said straight away (once, when it is in view).
+  const [autoSaid, setAutoSaid] = useState(false);
+  useEffect(() => {
+    if (autoSaid || hidden || !split || !syllables) return;
+    setAutoSaid(true);
+    void playSteps(wholeWordSteps(item.word, syllables), setMark);
+  }, [autoSaid, hidden, split, syllables, item.word]);
   useEffect(() => {
     if (hidden) stopClips();
   }, [hidden]);
@@ -48,6 +55,7 @@ export function WritingLesson({ item, onFinish, onBack, finishLabel, skipTo, hid
   const toggleSplit = () => {
     stopClips();
     setMark(undefined);
+    setAutoSaid(true);
     update({ phonicsWrite: !split });
     if (!split && syllables) void playSteps(wholeWordSteps(item.word, syllables), setMark);
   };
@@ -70,10 +78,10 @@ export function WritingLesson({ item, onFinish, onBack, finishLabel, skipTo, hid
         syllables={syllables}
         capitals={settings.spellingCapitals}
         mark={mark}
-        onSyllable={(i) => void playSteps(syllableSteps(item.word, syllables[i], i), setMark)}
+        onSyllable={(i) => void playSteps(syllableSteps(item.word, syllables, i), setMark)}
       />
     ) : (
-      <FirstLetter text={word} />
+      word
     );
 
   return (

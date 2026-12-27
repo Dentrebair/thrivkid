@@ -843,3 +843,21 @@ SPECS.push(
   { src: "/media/household/lamp.webp", tier: 0, prompt: ON("one traditional brass oil lamp (kuthuvilakku) standing on the wooden shelf of a small home pooja corner, its wick lit with a small flame, nothing else on the shelf", "in a South Indian home, the wall softly out of focus behind") },
   { src: `${AH}/towel.webp`, tier: 1, refs: ["/media/household/towel.webp"], prompt: ON("the same blue bath towel as the reference, hanging over a steel towel rail on the bathroom wall, nothing else on the rail", BATH) },
 );
+
+// Write It and Spelling: Shapes and Colours (2026-12-27). Each shape is a real thing at home
+// seen from above so its outline reads clearly; each colour is the same ball as the red one.
+const CO = "/media/concepts";
+SPECS.push(
+  { src: `${CO}/triangle-sandwich.webp`, tier: 1, refs: [`${CO}/triangle-sandwich.webp`], prompt: TOP("the same triangle-cut white-bread sandwich on the same round stainless-steel plate as the reference, seen from directly above so the triangle shape is clear", "the wooden dining table of a South Indian home") },
+  { src: `${CO}/star.webp`, tier: 0, prompt: TOP("one flat yellow paper star with five even points, the kind children cut out at school, lying flat") },
+  { src: `${CO}/heart.webp`, tier: 0, prompt: TOP("one flat red paper heart, the kind children cut out at school, lying flat") },
+  { src: `${CO}/oval-plate.webp`, tier: 0, prompt: TOP("one empty oval stainless-steel serving plate, seen from directly above so it reads as a clear oval", "the wooden dining table of a South Indian home") },
+  { src: `${CO}/rectangle-board.webp`, tier: 0, prompt: TOP("one plain rectangular wooden chopping board, empty, seen from directly above so it reads as a clear rectangle", "the grey granite kitchen counter of a South Indian home") },
+  { src: `${CO}/diamond-kite.webp`, tier: 0, prompt: TOP("one plain paper kite (patang) in a single colour, lying flat, seen from directly above with one corner pointing up so it reads as a clear diamond, its string loosely coiled beside it", FLOOR) },
+  ...Object.entries({ pink: "pink", white: "white", black: "black", brown: "brown", orange: "orange", purple: "purple" }).map(([id, colour]) => ({
+    src: `${CO}/${id}-ball.webp`,
+    tier: 1,
+    refs: [`${CO}/red-ball.webp`],
+    prompt: TOP(`the same ball as the reference, but plain ${colour} all over, resting on the floor`, FLOOR),
+  })),
+);

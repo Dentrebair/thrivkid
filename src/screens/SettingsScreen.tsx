@@ -56,9 +56,9 @@ export function SettingsScreen() {
 
       <fieldset className="setting">
         <legend>Lesson order</legend>
-        <label className={`option${settings.shuffle ? " on" : ""}`}>
-          <input type="checkbox" checked={settings.shuffle} onChange={(e) => update({ shuffle: e.target.checked })} />
-          <span className="option-name">Shuffle items in a category</span>
+        <label className={`option${settings.shuffleOnOpen ? " on" : ""}`}>
+          <input type="checkbox" checked={settings.shuffleOnOpen} onChange={(e) => update({ shuffleOnOpen: e.target.checked })} />
+          <span className="option-name">New order each time the app opens</span>
         </label>
       </fieldset>
 

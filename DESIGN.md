@@ -9,7 +9,7 @@ Read this before changing how the app looks. Every visual choice below has a one
 ## Low sensory load (why parts of Dose are left out)
 
 - **No paper grain, no drifting window light, no tinted plastic bands.** Texture and moving light are things to look at instead of the photo.
-- **One colour does every signal:** the green. No second brand colour, no amber. **One exception, asked for by the user (2026-12-20):** in Write it, the first letter of the word and of each syllable is red (`--color-first-letter`), so the child sees where each part starts. It is never used to mean "wrong".
+- **One colour does every signal:** the green. No second brand colour, no amber. Write it once had red first letters (2026-12-20); the user asked for all letters in black on 2026-12-27, so there is no exception.
 - **Motion is the lesson or nothing:** the demonstration photos fade in one by one, and buttons press down 3px. All of it stops under `prefers-reduced-motion`.
 - **Same layout on every lesson screen:** the sentence, the photo under it, the buttons at the bottom. A child learns faster when nothing moves around between items.
 

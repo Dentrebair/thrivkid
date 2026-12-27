@@ -43,12 +43,29 @@ export function App() {
   }
 }
 
+/*
+ * Each time the app is opened, every folder gets a new random order (user request,
+ * 2026-12-27). The order is kept while the app stays open, so leaving a folder and coming
+ * back finds the words where they were.
+ */
+const sessionOrder = new Map<string, string[]>();
+
+function orderedForSession<T extends { id: string }>(categoryId: string, list: T[]): T[] {
+  let ids = sessionOrder.get(categoryId);
+  if (!ids || ids.length !== list.length) {
+    ids = shuffle(list.map((item) => item.id));
+    sessionOrder.set(categoryId, ids);
+  }
+  const byId = new Map(list.map((item) => [item.id, item]));
+  return ids.map((id) => byId.get(id)).filter((item): item is T => item !== undefined);
+}
+
 function CategoryRun({ categoryId }: { categoryId: string }) {
   const { settings } = useSettings();
   const category = getCategory(categoryId);
   const build = () => {
     const list = itemsForCategory(categoryId);
-    return settings.shuffle ? shuffle(list) : list;
+    return settings.shuffleOnOpen ? orderedForSession(categoryId, list) : list;
   };
   const [run, setRun] = useState(() => ({ key: 0, items: build() }));
 

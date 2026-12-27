@@ -243,6 +243,38 @@ export const BREAKDOWNS: Record<string, string> = {
   butter: "b u t | t er",
   biscuit: "b i s | c=k ui=i t",
   chutney: "ch u t | n ey=ee",
+  // Shapes
+  star: "s t ar",
+  heart: "h ear=ar t",
+  oval: "o=oa | v a=u l",
+  circle: "c=s ir=er | c=k le",
+  square: "s qu=kw are=air",
+  triangle: "t r i=ie | a n | g le",
+  rectangle: "r e c=k | t a n | g le",
+  diamond: "d i=ie | a=u | m o=u n d",
+  // Colours
+  red: "r e d",
+  blue: "b l ue=oo",
+  green: "g r ee n",
+  pink: "p i n k",
+  white: "wh=w i=ie t e=",
+  black: "b l a ck=k",
+  brown: "b r ow n",
+  yellow: "y e l | l ow=oa",
+  purple: "p ur=er | p le",
+  // Places
+  park: "p ar k",
+  shop: "sh o p",
+  hotel: "h o=oa | t e l",
+  bank: "b a n k",
+  lift: "l i f t",
+  tower: "t ow | er",
+  cinema: "c=s i n | e | m a=u",
+  hospital: "h o s | p i | t a=u l",
+  school: "s ch=k oo l",
+  bridge: "b r i dge=j",
+  airport: "air | p or t",
+  supermarket: "s u=oo | p er | m ar | k e t",
 };
 
 /** One letter group: the letters as written, and its sound (null when silent). */
@@ -282,3 +314,30 @@ export const wordClip = (word: string) => `${AUDIO}/words/${word}.mp3`;
 /** Syllables are recorded per word, so "na" in banana sounds the way it does in banana. */
 export const syllableClip = (word: string, index: number) => `${AUDIO}/syllables/${word}-${index + 1}.mp3`;
 export const soundClip = (id: string) => `${AUDIO}/sounds/${id}.mp3`;
+
+/* ---------- what the phone's voice says when a clip is not recorded yet ---------- */
+
+/*
+ * The phone's voice reads letters as English spelling, so a bare syllable often comes out wrong
+ * ("cle" in cycle is read "clay"). Until a syllable is recorded, it is said from its sounds
+ * instead, spelled the way the phone reads them: c·le → "kul", cy → "sigh", po → "poh".
+ * Checked by playing them in the Indian English voice and having Gemini say what it heard.
+ */
+const SAY: Record<string, string> = {
+  ks: "ks", kw: "kw", j: "j", y: "y", ch: "ch", sh: "sh", th: "th",
+  a: "a", e: "e", i: "i", o: "o", u: "u", oob: "oo",
+  ai: "ay", ee: "ee", ie: "igh", oa: "oa", oo: "oo", yoo: "you",
+  ar: "ar", or: "or", er: "ur", ow: "ow", oi: "oy", air: "air", le: "uhl",
+};
+/** The last sound of a syllable, where the plain letter would be read another way. */
+const SAY_END: Record<string, string> = { a: "uh", e: "eh", i: "ih", u: "uh", ie: "y", oa: "oe" };
+/** A syllable that is one vowel on its own (the e in el·e·phant). */
+const SAY_ALONE: Record<string, string> = { a: "uh", e: "eh", i: "ih", u: "uh", ie: "eye", oa: "oh" };
+
+export function spokenSyllable(syllable: Syllable): string {
+  // A silent letter (magic e: pine, note, plate) makes the phone read the spelling right.
+  if (syllable.graphemes.some((g) => g.sound === null)) return syllable.text;
+  const sounds = syllable.graphemes.map((g) => g.sound as string);
+  if (sounds.length === 1) return SAY_ALONE[sounds[0]] ?? SAY[sounds[0]] ?? sounds[0];
+  return sounds.map((s, k) => (k === sounds.length - 1 ? SAY_END[s] : undefined) ?? SAY[s] ?? s).join("");
+}

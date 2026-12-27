@@ -1,5 +1,5 @@
 import type { PhonicsMark } from "../components/PhonicsWord";
-import { soundClip, syllableClip, wordClip, type Syllable } from "../content/phonics";
+import { soundClip, spokenSyllable, syllableClip, wordClip, type Syllable } from "../content/phonics";
 import type { Step } from "../engine/clips";
 
 /*
@@ -11,13 +11,16 @@ import type { Step } from "../engine/clips";
 export const REPEAT_MS = 100;
 const SOUND_GAP_MS = 100;
 
+/** What the phone's voice says for a syllable that is not recorded yet (see spokenSyllable). */
+const fallbackFor = (word: string, syllables: Syllable[], s: Syllable) => (syllables.length === 1 ? word : spokenSyllable(s));
+
 /** The word, each syllable with a short gap after it, then the word again. */
 export function wholeWordSteps(word: string, syllables: Syllable[]): Step<PhonicsMark>[] {
   return [
     { clip: wordClip(word), fallback: word, mark: {} },
     { pause: 700, mark: {} },
     ...syllables.flatMap((s, i): Step<PhonicsMark>[] => [
-      { clip: syllableClip(word, i), fallback: s.text, mark: { syllable: i } },
+      { clip: syllableClip(word, i), fallback: fallbackFor(word, syllables, s), mark: { syllable: i } },
       { pause: REPEAT_MS, mark: { syllable: i } },
     ]),
     { clip: wordClip(word), fallback: word, mark: {} },
@@ -25,7 +28,8 @@ export function wholeWordSteps(word: string, syllables: Syllable[]): Step<Phonic
 }
 
 /** One syllable: its sounds one at a time, then the syllable. */
-export function syllableSteps(word: string, syllable: Syllable, i: number): Step<PhonicsMark>[] {
+export function syllableSteps(word: string, syllables: Syllable[], i: number): Step<PhonicsMark>[] {
+  const syllable = syllables[i];
   return [
     ...syllable.graphemes.flatMap((g, j): Step<PhonicsMark>[] =>
       g.sound === null
@@ -35,7 +39,7 @@ export function syllableSteps(word: string, syllable: Syllable, i: number): Step
             { pause: SOUND_GAP_MS, mark: { syllable: i } },
           ],
     ),
-    { clip: syllableClip(word, i), fallback: syllable.text, mark: { syllable: i } },
+    { clip: syllableClip(word, i), fallback: fallbackFor(word, syllables, syllable), mark: { syllable: i } },
     { pause: REPEAT_MS, mark: { syllable: i } },
   ];
 }

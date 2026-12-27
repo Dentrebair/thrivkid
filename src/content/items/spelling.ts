@@ -21,6 +21,8 @@ const S = "/media/school";
 const C = "/media/clothes";
 const FO = "/media/food";
 const M = "/media/meals";
+const CO = "/media/concepts";
+const PL = "/media/places";
 
 export type Words = [word: string, src: string][];
 
@@ -256,6 +258,60 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["butter", `${FO}/butter.webp`],
       ["biscuit", `${FO}/biscuit.webp`],
       ["chutney", `${FO}/chutney.webp`],
+    ],
+  },
+  {
+    id: "shapes",
+    title: "Shapes",
+    simple: [
+      ["star", `${CO}/star.webp`],
+      ["heart", `${CO}/heart.webp`],
+      ["oval", `${CO}/oval-plate.webp`],
+    ],
+    complex: [
+      ["circle", `${CO}/circle-plate.webp`],
+      ["square", `${CO}/square-box.webp`],
+      ["triangle", `${CO}/triangle-sandwich.webp`],
+      ["rectangle", `${CO}/rectangle-board.webp`],
+      ["diamond", `${CO}/diamond-kite.webp`],
+    ],
+  },
+  {
+    id: "colours",
+    title: "Colours",
+    simple: [
+      ["red", `${CO}/red-ball.webp`],
+      ["blue", `${CO}/blue-bottle.webp`],
+      ["green", `${CO}/green-leaf.webp`],
+      ["pink", `${CO}/pink-ball.webp`],
+      ["white", `${CO}/white-ball.webp`],
+      ["black", `${CO}/black-ball.webp`],
+      ["brown", `${CO}/brown-ball.webp`],
+    ],
+    complex: [
+      ["yellow", `${CO}/yellow-banana.webp`],
+      ["orange", `${CO}/orange-ball.webp`],
+      ["purple", `${CO}/purple-ball.webp`],
+    ],
+  },
+  {
+    id: "places",
+    title: "Places",
+    simple: [
+      ["park", `${PL}/park.webp`],
+      ["shop", `${PL}/shop.webp`],
+      ["hotel", `${PL}/hotel.webp`],
+      ["bank", `${PL}/bank.webp`],
+      ["lift", `${PL}/lift.webp`],
+      ["tower", `${PL}/tower.webp`],
+    ],
+    complex: [
+      ["cinema", `${PL}/cinema.webp`],
+      ["hospital", `${PL}/hospital.webp`],
+      ["school", `${PL}/school.webp`],
+      ["bridge", `${PL}/bridge.webp`],
+      ["airport", `${PL}/airport.webp`],
+      ["supermarket", `${PL}/supermarket.webp`],
     ],
   },
 ];

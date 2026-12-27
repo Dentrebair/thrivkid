@@ -38,21 +38,11 @@ export function PhonicsWord({
               key={j}
               className={`grapheme${g.sound === null ? " silent" : ""}${mark?.syllable === i && mark.grapheme === j ? " lit" : ""}`}
             >
-              {j === 0 ? <FirstLetter text={shown(g.letters)} /> : shown(g.letters)}
+              {shown(g.letters)}
             </span>
           ))}
         </button>
       ))}
     </span>
-  );
-}
-
-/** The text with its first letter in red (Write it: the start of the word and of each syllable). */
-export function FirstLetter({ text }: { text: string }) {
-  return (
-    <>
-      <span className="first-letter">{text.slice(0, 1)}</span>
-      {text.slice(1)}
-    </>
   );
 }

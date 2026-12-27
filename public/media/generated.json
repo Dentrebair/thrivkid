@@ -1367,9 +1367,11 @@
  "/media/concepts/triangle-sandwich.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "One triangle-cut white-bread sandwich lying flat on a round stainless-steel plate, photographed from directly above so the triangle shape is clear, on a plain light-grey surface. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
-  "refs": [],
-  "date": "2026-11-28"
+  "prompt": "Photo of the same triangle-cut white-bread sandwich on the same round stainless-steel plate as the reference, seen from directly above so the triangle shape is clear, placed on the wooden dining table of a South Indian home, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/triangle-sandwich.webp"
+  ],
+  "date": "2026-12-27"
  },
  "/media/food/bread.webp": {
   "provider": "gemini",
@@ -3172,5 +3174,94 @@
    "/media/household/towel.webp"
   ],
   "date": "2026-12-19"
+ },
+ "/media/concepts/diamond-kite.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one plain paper kite (patang) in a single colour, lying flat, seen from directly above with one corner pointing up so it reads as a clear diamond, its string loosely coiled beside it, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/heart.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one flat red paper heart, the kind children cut out at school, lying flat, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/oval-plate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one empty oval stainless-steel serving plate, seen from directly above so it reads as a clear oval, placed on the wooden dining table of a South Indian home, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/rectangle-board.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one plain rectangular wooden chopping board, empty, seen from directly above so it reads as a clear rectangle, placed on the grey granite kitchen counter of a South Indian home, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/star.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of one flat yellow paper star with five even points, the kind children cut out at school, lying flat, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/black-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain black all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/brown-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain brown all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/orange-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain orange all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/pink-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain pink all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/purple-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain purple all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
+ },
+ "/media/concepts/white-ball.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "Photo of the same ball as the reference, but plain white all over, resting on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "refs": [
+   "/media/concepts/red-ball.webp"
+  ],
+  "date": "2026-12-27"
  }
 }
