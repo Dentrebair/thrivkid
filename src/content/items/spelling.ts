@@ -23,6 +23,7 @@ const FO = "/media/food";
 const M = "/media/meals";
 const CO = "/media/concepts";
 const PL = "/media/places";
+const OC = "/media/occupations";
 
 export type Words = [word: string, src: string][];
 
@@ -38,6 +39,12 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["guava", `${F}/guava.webp`],
       ["dates", `${F}/dates.webp`],
       ["amla", `${F}/amla.webp`],
+      ["fig", `${F}/fig.webp`],
+      ["pear", `${F}/pear.webp`],
+      ["plum", `${F}/plum.webp`],
+      ["kiwi", `${F}/kiwi.webp`],
+      ["peach", `${F}/peach.webp`],
+      ["jamun", `${F}/jamun.webp`],
     ],
     complex: [
       ["banana", `${F}/banana.webp`],
@@ -63,6 +70,9 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["beans", `${V}/beans.webp`],
       ["peas", `${V}/peas.webp`],
       ["mint", `${V}/mint.webp`],
+      ["okra", `${V}/ladies-finger.webp`],
+      ["yam", `${V}/yam.webp`],
+      ["gourd", `${V}/gourd.webp`],
     ],
     complex: [
       ["potato", `${V}/potato.webp`],
@@ -81,6 +91,9 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["chilli", `${V}/chilli.webp`],
       ["drumstick", `${V}/drumstick.webp`],
       ["spinach", `${V}/spinach.webp`],
+      ["mushroom", `${V}/mushroom.webp`],
+      ["coriander", `${V}/coriander.webp`],
+      ["tapioca", `${V}/tapioca.webp`],
     ],
   },
   {
@@ -194,6 +207,11 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["bell", `${S}/bell.webp`],
       ["glue", `${S}/glue.webp`],
       ["chalk", `${S}/chalk.webp`],
+      ["map", `${S}/map.webp`],
+      ["globe", `${S}/globe.webp`],
+      ["slate", `${S}/slate.webp`],
+      ["swing", `${S}/swing.webp`],
+      ["slide", `${S}/slide.webp`],
     ],
     complex: [
       ["pencil", `${S}/pencil.webp`],
@@ -205,6 +223,13 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["blackboard", `${S}/blackboard.webp`],
       ["scissors", `${S}/scissors.webp`],
       ["uniform", `${S}/uniform.webp`],
+      ["classroom", `${S}/classroom.webp`],
+      ["playground", `${S}/playground.webp`],
+      ["students", `${S}/students.webp`],
+      ["teacher", `${OC}/teacher.webp`],
+      ["library", `${S}/library.webp`],
+      ["duster", `${S}/duster.webp`],
+      ["computer", `${S}/computer.webp`],
     ],
   },
   {
@@ -247,6 +272,11 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["poori", `${M}/poori.webp`],
       ["appam", `${M}/appam.webp`],
       ["rasam", `${FO}/rasam.webp`],
+      ["vada", `${FO}/vada.webp`],
+      ["ghee", `${FO}/ghee.webp`],
+      ["juice", `${FO}/juice.webp`],
+      ["laddu", `${FO}/laddu.webp`],
+      ["honey", `${FO}/honey.webp`],
     ],
     complex: [
       ["pongal", `${M}/pongal.webp`],
@@ -258,6 +288,10 @@ export const GROUPS: { id: string; title: string; simple: Words; complex: Words 
       ["butter", `${FO}/butter.webp`],
       ["biscuit", `${FO}/biscuit.webp`],
       ["chutney", `${FO}/chutney.webp`],
+      ["biryani", `${FO}/biryani.webp`],
+      ["payasam", `${FO}/payasam.webp`],
+      ["pickle", `${FO}/pickle.webp`],
+      ["peanuts", `${FO}/peanuts.webp`],
     ],
   },
   {

@@ -861,3 +861,107 @@ SPECS.push(
     prompt: TOP(`the same ball as the reference, but plain ${colour} all over, resting on the floor`, FLOOR),
   })),
 );
+
+// Where it belongs, seen the way a person sees it (2026-12-30). The user found the top-down
+// shots hard to read ("for tea it is taken from the top, the kid might not understand"; a bowl
+// from above looks like a ball) and wants every thing in the place it is normally found, so
+// the child knows it in the real world: a cup on the dining table, a bucket under the bathroom
+// tap, food served at the table and seen from a chair. The camera is at the height of a person
+// sitting or standing nearby, at a gentle angle from the side, never straight down. The room
+// is real but softly out of focus and quiet, and nothing else sits next to the object (the aim
+// of the 2026-12-01 top-down shots, kept without hiding the place). These replace the earlier
+// specs for the same files.
+const SIDE_VIEW =
+  "The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above.";
+const SEATED_VIEW =
+  "The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above.";
+const QUIET =
+  "It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it.";
+const IN_PLACE = (what, where, view = SIDE_VIEW) => `${LIVED} Photo of ${what}, ${where}. ${view} ${QUIET} ${NO_SIGNS}`;
+const AT_TABLE = (what) =>
+  IN_PLACE(what, "served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table", SEATED_VIEW);
+const ON_TABLE = "on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table";
+const CLASSROOM = "in a bright South Indian primary-school classroom, the classroom softly out of focus behind";
+const SCHOOL_GROUND = "in the playground of a South Indian primary school on a sunny day, the school building softly out of focus behind";
+SPECS.push(
+  // Home things.
+  { src: `${AH}/cup.webp`, tier: 1, refs: ["/media/household/cup.webp"], prompt: IN_PLACE("the same white tea cup as the reference, empty, standing upright with its handle to the side", ON_TABLE) },
+  { src: `${AH}/plate.webp`, tier: 1, refs: ["/media/household/plate.webp"], prompt: IN_PLACE("the same round white plate as the reference, empty, lying flat", ON_TABLE, SEATED_VIEW) },
+  { src: `${AH}/spoon.webp`, tier: 1, refs: ["/media/household/spoon.webp"], prompt: IN_PLACE("the same stainless-steel spoon as the reference, lying flat", ON_TABLE, SEATED_VIEW) },
+  { src: `${AH}/bottle.webp`, tier: 1, refs: ["/media/household/bottle.webp"], prompt: IN_PLACE("the same blue steel water bottle with the white screw cap as the reference, standing upright", ON_TABLE) },
+  { src: `${AH}/box.webp`, tier: 1, refs: ["/media/household/box.webp"], prompt: IN_PLACE("the same brown cardboard box as the reference, open, standing on the floor against the wall", "in the corner of the living room of a South Indian home, plain light-cream wall and light tiled floor, softly out of focus") },
+  { src: `${AH}/ball.webp`, tier: 1, refs: ["/media/household/ball.webp"], prompt: IN_PLACE("the same red ball as the reference, resting on the floor where a child left it", "on the light tiled floor of the living room of a South Indian home, the sofa softly out of focus behind", "The camera is low, at a small child's eye height, looking at the ball from the side so it is clearly a round ball sitting on the floor. Never straight down from above.") },
+  { src: `${AH}/pillow.webp`, tier: 1, refs: ["/media/household/pillow.webp"], prompt: IN_PLACE("the same white pillow as the reference, lying at the head of a made bed with a plain blue bedsheet", "in the bedroom of a South Indian home, seen from beside the bed, the bedroom softly out of focus behind") },
+  { src: `${AH}/fruit-basket.webp`, tier: 1, refs: ["/media/household/fruit-basket.webp"], prompt: IN_PLACE("the same empty woven basket as the reference, standing on its base", ON_TABLE) },
+  { src: "/media/household/bowl.webp", tier: 0, prompt: IN_PLACE("one empty stainless-steel bowl standing on its base", ON_TABLE, SEATED_VIEW) },
+  { src: "/media/household/glass.webp", tier: 0, prompt: IN_PLACE("one clear drinking glass of water, standing upright", ON_TABLE, SEATED_VIEW) },
+  { src: "/media/household/tumbler.webp", tier: 0, prompt: IN_PLACE("one empty stainless-steel drinking tumbler, standing upright", ON_TABLE, SEATED_VIEW) },
+  { src: "/media/household/mat.webp", tier: 0, prompt: IN_PLACE("a woven straw floor mat (korai paai) rolled out flat on the floor, the whole mat in view", "in the living room of a South Indian home, seen from a person standing at one end of it, the floor and wall of the room softly out of focus behind it") },
+  { src: "/media/household/bucket.webp", tier: 0, prompt: IN_PLACE("one blue plastic bucket with its handle up, standing on the floor under a steel tap", "in a South Indian home bathroom with white tiles, softly out of focus") },
+  { src: "/media/household/blanket.webp", tier: 0, prompt: IN_PLACE("a checked cotton blanket, neatly folded, lying at the foot of a made bed", "in the bedroom of a South Indian home, seen from beside the bed, the bedroom softly out of focus behind") },
+  { src: "/media/household/toothbrush.webp", tier: 0, prompt: IN_PLACE("one toothbrush with a blue handle standing in a small steel holder cup on the edge of a white washbasin, nothing else on the basin", "in a South Indian home bathroom, the mirror and tiles softly out of focus behind") },
+
+  // Food, served at the table and seen from a chair. The bread is on a plate, never loose.
+  ...Object.entries({
+    "food/tea": "a small clear glass of hot milky tea (chai), light brown, with a little froth on top",
+    "food/milk": "a stainless-steel tumbler filled with white milk, the milk showing at the top",
+    "food/curd": "a small stainless-steel bowl of thick white curd, a steel spoon resting in it",
+    "food/rice": "a heap of plain cooked white rice served on a fresh green banana leaf",
+    "food/bread": "a few slices of soft white sandwich bread on a round stainless-steel plate, no packet",
+    "food/rasam": "a small stainless-steel bowl of hot tomato rasam",
+    "food/sambar": "a stainless-steel bowl of sambar with pieces of vegetables",
+    "food/butter": "a block of yellow butter on a small steel plate",
+    "food/biscuit": "a few round plain biscuits on a small steel plate, overlapping a little, no writing on them",
+    "food/chutney": "a small stainless-steel bowl of white coconut chutney",
+    "meals/idli": "three soft white idlis on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table",
+    "meals/dosa": "one golden crispy dosa, folded, on a round stainless-steel plate",
+    "meals/pongal": "a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table",
+    "meals/upma": "a serving of rava upma on a round stainless-steel plate",
+    "meals/poori": "three puffed golden pooris on a round stainless-steel plate",
+    "meals/appam": "two appams (lacy hoppers with a soft centre) on a round stainless-steel plate",
+    "meals/chapati": "two chapatis, one folded, on a round stainless-steel plate",
+    "meals/idiyappam": "a few white idiyappam (string hoppers) on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table",
+    "meals/uthappam": "one thick uthappam topped with onion and tomato on a round stainless-steel plate",
+    "meals/sundal": "a small steel bowl of chickpea sundal with grated coconut",
+    // New words.
+    "food/vada": "two crispy golden medu vadas, each with a hole in the middle, on a small steel plate",
+    "food/ghee": "a small round stainless-steel ghee pot with its lid off and a tiny steel spoon in it, the soft golden ghee showing inside (not a glass jar, so it is not mistaken for juice or honey)",
+    "food/juice": "a tall clear glass of fresh orange juice, no straw, no fruit beside it",
+    "food/laddu": "three round yellow boondi laddus on a small steel plate",
+    "food/honey": "a small open glass jar of golden honey",
+    "food/biryani": "a serving of vegetable biryani with long rice grains, on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table",
+    "food/payasam": "a small steel bowl of semiya payasam (sweet milk pudding with thin vermicelli and a few cashews)",
+    "food/pickle": "a small open glass jar of red mango pickle",
+    "food/peanuts": "a small heap of roasted peanuts in their shells on a small steel plate",
+  }).map(([path, what]) => ({ src: `/media/${path}.webp`, tier: 0, prompt: AT_TABLE(what) })),
+
+  // New fruits (dining table) and vegetables (kitchen counter).
+  ...Object.entries({
+    fig: few("four fresh purple figs, one cut in half showing the pink inside"),
+    pear: few("three green pears lying on their sides"),
+    plum: few("four ripe dark red plums"),
+    kiwi: few("three brown kiwi fruits, one cut in half showing the green inside"),
+    peach: few("three ripe peaches, yellow with a red blush"),
+    jamun: few("a small loose heap of about ten dark purple jamun fruits (naval pazham)"),
+  }).map(([id, what]) => ({ src: `/media/fruits/${id}.webp`, tier: 0, prompt: PRODUCE(what, ON_DINING) })),
+  ...Object.entries({
+    yam: "one large piece of elephant foot yam (senai kizhangu), rough brown skin, lying on its side",
+    gourd: "one long light-green bottle gourd (sorakkai) lying on its side",
+    mushroom: few("a small loose heap of about six fresh white button mushrooms"),
+    coriander: "one bunch of fresh green coriander leaves (kothamalli) lying on its side, tied at the stems",
+    tapioca: few("two long brown tapioca roots (maravalli kizhangu) lying across each other"),
+  }).map(([id, what]) => ({ src: `/media/vegetables/${id}.webp`, tier: 0, prompt: PRODUCE(what, ON_COUNTER) })),
+
+  // New school words, each where a child meets it at school.
+  { src: "/media/school/map.webp", tier: 0, prompt: IN_PLACE("a large colourful world map with only coloured land and blue sea, no names or writing, hanging on the classroom wall", CLASSROOM) },
+  { src: "/media/school/globe.webp", tier: 0, prompt: IN_PLACE("a world globe on its stand, standing on the teacher's wooden table, no names or writing on it", CLASSROOM) },
+  { src: "/media/school/slate.webp", tier: 0, prompt: IN_PLACE("a child's black writing slate with a wooden frame, completely blank, lying on a wooden school desk", CLASSROOM, "The camera is at the eye height of a child sitting at the desk, looking at the slate at a gentle angle. Never straight down from above.") },
+  { src: "/media/school/duster.webp", tier: 0, prompt: IN_PLACE("a wooden blackboard duster with a grey felt pad, resting on the ledge under a blank blackboard", CLASSROOM) },
+  { src: "/media/school/computer.webp", tier: 0, prompt: IN_PLACE("one modern desktop computer with a slim flat screen, keyboard and mouse on a desk, the screen showing a plain blue picture with no writing (not an old boxy monitor)", "in a South Indian school computer room, softly out of focus behind") },
+  { src: "/media/school/swing.webp", tier: 0, prompt: IN_PLACE("a children's swing with a red seat hanging from a metal frame, empty", SCHOOL_GROUND) },
+  { src: "/media/school/slide.webp", tier: 0, prompt: IN_PLACE("a children's slide with steps on one side, empty", SCHOOL_GROUND) },
+  { src: "/media/school/classroom.webp", tier: 0, prompt: `${LIVED} Photo of an empty South Indian primary-school classroom: rows of wooden desks with benches facing a blank blackboard at the front, bright daylight from the windows, seen from the back of the room at a standing person's eye height. Tidy and calm, no children. ${NO_SIGNS}` },
+  { src: "/media/school/playground.webp", tier: 0, prompt: `${LIVED} Photo of a South Indian primary-school playground on a sunny day: open sandy ground with a swing and a slide, the school building behind, a few children in uniform playing far away and small in the picture. Seen at a standing person's eye height. ${NO_SIGNS}` },
+  { src: "/media/school/students.webp", tier: 0, prompt: `${LIVED} Photo of four South Indian primary-school students, two boys and two girls of about seven, in matching white-and-navy school uniforms with school bags on their backs, walking together across the school yard and smiling, the school building softly out of focus behind. Their whole bodies are in frame. ${NO_SIGNS}` },
+  { src: "/media/school/library.webp", tier: 0, prompt: `${LIVED} Photo of a small South Indian school library: wooden shelves full of colourful books along the wall and a low reading table with a few chairs, empty of people, bright and tidy, seen at a standing person's eye height. Book spines have no readable writing. ${NO_SIGNS}` },
+);

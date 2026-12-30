@@ -87,9 +87,9 @@
  "/media/food/milk.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a stainless-steel tumbler filled to the top with white milk, the milk clearly visible, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a stainless-steel tumbler filled with white milk, the milk showing at the top, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/furniture/bed.webp": {
   "provider": "gemini",
@@ -1376,16 +1376,16 @@
  "/media/food/bread.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few slices of soft white sandwich bread lying loosely on top of each other, no packet, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few slices of soft white sandwich bread on a round stainless-steel plate, no packet, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-19"
+  "date": "2026-12-30"
  },
  "/media/food/rice.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a heap of plain cooked white rice served on a fresh green banana leaf, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a heap of plain cooked white rice served on a fresh green banana leaf, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/fruits/banana.webp": {
   "provider": "gemini",
@@ -1638,9 +1638,9 @@
  "/media/meals/appam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two appams (lacy hoppers with a soft centre) on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two appams (lacy hoppers with a soft centre) on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/boiled-peanuts.webp": {
   "provider": "gemini",
@@ -1652,9 +1652,9 @@
  "/media/meals/chapati.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of two chapatis, one folded, on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two chapatis, one folded, on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/curd-rice.webp": {
   "provider": "gemini",
@@ -1666,9 +1666,9 @@
  "/media/meals/dosa.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one golden crispy dosa, folded, on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one golden crispy dosa, folded, on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/grape-juice.webp": {
   "provider": "gemini",
@@ -1680,16 +1680,16 @@
  "/media/meals/idiyappam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a few white idiyappam (string hoppers) on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few white idiyappam (string hoppers) on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/idli.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three soft white idlis on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three soft white idlis on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/lemon-rice.webp": {
   "provider": "gemini",
@@ -1722,16 +1722,16 @@
  "/media/meals/pongal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of ven pongal (rice and moong dal, with pepper and ghee) on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/poori.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of three puffed golden pooris on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three puffed golden pooris on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/ragi-mudde.webp": {
   "provider": "gemini",
@@ -1764,23 +1764,23 @@
  "/media/meals/sundal.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small steel bowl of chickpea sundal with grated coconut, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small steel bowl of chickpea sundal with grated coconut, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/upma.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a serving of rava upma on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of rava upma on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/uthappam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one thick uthappam topped with onion and tomato on a round stainless-steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one thick uthappam topped with onion and tomato on a round stainless-steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/meals/watermelon-juice.webp": {
   "provider": "gemini",
@@ -2095,47 +2095,47 @@
  "/media/household/at-home/bottle.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same blue steel water bottle with the white screw cap as the reference, standing upright, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same blue steel water bottle with the white screw cap as the reference, standing upright, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/bottle.webp"
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/cup.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same white tea cup as the reference, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same white tea cup as the reference, empty, standing upright with its handle to the side, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/cup.webp"
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/pillow.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same white pillow as the reference, placed on a plain blue bedsheet on a bed, photographed from directly above, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same white pillow as the reference, lying at the head of a made bed with a plain blue bedsheet, in the bedroom of a South Indian home, seen from beside the bed, the bedroom softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/pillow.webp"
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/plate.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same round white plate as the reference, empty, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same round white plate as the reference, empty, lying flat, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/plate.webp"
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/spoon.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same stainless-steel spoon as the reference, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same stainless-steel spoon as the reference, lying flat, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/spoon.webp"
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/kitchen-shelf.webp": {
   "provider": "gemini",
@@ -2610,51 +2610,51 @@
  "/media/food/biscuit.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a few round plain biscuits lying loosely on a small steel plate, overlapping a little, no writing on them. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a few round plain biscuits on a small steel plate, overlapping a little, no writing on them, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-19"
+  "date": "2026-12-30"
  },
  "/media/food/butter.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a block of yellow butter on a small steel plate, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a block of yellow butter on a small steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/food/chutney.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small stainless-steel bowl of white coconut chutney, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of white coconut chutney, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/food/curd.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small stainless-steel bowl of thick white curd, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of thick white curd, a steel spoon resting in it, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/food/rasam.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small stainless-steel bowl of hot tomato rasam, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small stainless-steel bowl of hot tomato rasam, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/food/sambar.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a stainless-steel bowl of sambar with pieces of vegetables, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a stainless-steel bowl of sambar with pieces of vegetables, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/food/tea.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a small clear glass of milky tea (chai), placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small clear glass of hot milky tea (chai), light brown, with a little froth on top, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/fruits/amla.webp": {
   "provider": "gemini",
@@ -2694,16 +2694,16 @@
  "/media/household/blanket.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a neatly folded checked cotton blanket, placed on a plain light-grey bedsheet, laid flat and photographed from directly above, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a checked cotton blanket, neatly folded, lying at the foot of a made bed, in the bedroom of a South Indian home, seen from beside the bed, the bedroom softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/bowl.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one empty stainless-steel bowl, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one empty stainless-steel bowl standing on its base, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/broom.webp": {
   "provider": "gemini",
@@ -2715,9 +2715,9 @@
  "/media/household/bucket.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one empty blue plastic bucket with its handle up, seen from above at a slant so its round side and handle clearly show it is a bucket, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one blue plastic bucket with its handle up, standing on the floor under a steel tap, in a South Indian home bathroom with white tiles, softly out of focus. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/clock.webp": {
   "provider": "gemini",
@@ -2743,9 +2743,9 @@
  "/media/household/glass.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one clear drinking glass filled with water, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one clear drinking glass of water, standing upright, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/lamp.webp": {
   "provider": "gemini",
@@ -2757,9 +2757,9 @@
  "/media/household/mat.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of a woven straw floor mat (korai paai) rolled out flat, the whole mat in frame, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a woven straw floor mat (korai paai) rolled out flat on the floor, the whole mat in view, in the living room of a South Indian home, seen from a person standing at one end of it, the floor and wall of the room softly out of focus behind it. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/mirror.webp": {
   "provider": "gemini",
@@ -2771,16 +2771,16 @@
  "/media/household/toothbrush.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one toothbrush with a blue handle, placed on a plain white bathroom shelf, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one toothbrush with a blue handle standing in a small steel holder cup on the edge of a white washbasin, nothing else on the basin, in a South Indian home bathroom, the mirror and tiles softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/tumbler.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of one stainless-steel drinking tumbler, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one empty stainless-steel drinking tumbler, standing upright, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [],
-  "date": "2026-12-01"
+  "date": "2026-12-30"
  },
  "/media/household/window.webp": {
   "provider": "gemini",
@@ -3133,29 +3133,29 @@
  "/media/household/at-home/ball.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same red ball as the reference, resting on the floor where a child left it, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same red ball as the reference, resting on the floor where a child left it, on the light tiled floor of the living room of a South Indian home, the sofa softly out of focus behind. The camera is low, at a small child's eye height, looking at the ball from the side so it is clearly a round ball sitting on the floor. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/ball.webp"
   ],
-  "date": "2026-12-19"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/box.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same brown cardboard box as the reference, open, standing on the floor, placed on a plain light tiled floor, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same brown cardboard box as the reference, open, standing on the floor against the wall, in the corner of the living room of a South Indian home, plain light-cream wall and light tiled floor, softly out of focus. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/box.webp"
   ],
-  "date": "2026-12-19"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/fruit-basket.webp": {
   "provider": "gemini",
   "model": "gemini-3.1-flash-image",
-  "prompt": "Photo of the same empty woven basket as the reference, standing on the table, placed on a large plain light wooden table, taken from above with the camera looking down on it at a steep angle, so the only thing behind and around it is that plain surface: no wall, window, room, furniture, people or other things anywhere in the picture. The object is large, sharp and in the middle of the frame, filling most of it. It is the only thing in the picture: no other objects, animals, people or vehicles anywhere in the frame.",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of the same empty woven basket as the reference, standing on its base, on the wooden dining table of a South Indian home, the dining room softly out of focus behind, nothing else on the table. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
   "refs": [
    "/media/household/fruit-basket.webp"
   ],
-  "date": "2026-12-19"
+  "date": "2026-12-30"
  },
  "/media/household/at-home/soap.webp": {
   "provider": "gemini",
@@ -3263,5 +3263,222 @@
    "/media/concepts/red-ball.webp"
   ],
   "date": "2026-12-27"
+ },
+ "/media/food/biryani.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a serving of vegetable biryani with long rice grains, on a round stainless-steel plate. Served alone: no chutney, sambar, curry, raita, cup, tumbler or glass beside it, and nothing else anywhere on the table, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/ghee.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small round stainless-steel ghee pot with its lid off and a tiny steel spoon in it, the soft golden ghee showing inside (not a glass jar, so it is not mistaken for juice or honey), served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/honey.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small open glass jar of golden honey, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/juice.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a tall clear glass of fresh orange juice, no straw, no fruit beside it, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/laddu.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three round yellow boondi laddus on a small steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/payasam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small steel bowl of semiya payasam (sweet milk pudding with thin vermicelli and a few cashews), served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/peanuts.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small heap of roasted peanuts in their shells on a small steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/pickle.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small open glass jar of red mango pickle, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/food/vada.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two crispy golden medu vadas, each with a hole in the middle, on a small steel plate, served on the wooden dining table of a South Indian home, the dining room softly out of focus behind, no other dishes, cutlery, cloth or packets on the table. The camera is at the eye height of a person sitting at the table, looking at it at a gentle angle from the side (about 30 degrees down), so you see the side of the plate, bowl or glass and what is in it, the way you see food served in front of you. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/fig.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of four fresh purple figs, one cut in half showing the pink inside. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/jamun.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small loose heap of about ten dark purple jamun fruits (naval pazham). They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/kiwi.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three brown kiwi fruits, one cut in half showing the green inside. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/peach.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three ripe peaches, yellow with a red blush. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/pear.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of three green pears lying on their sides. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/fruits/plum.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of four ripe dark red plums. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the wooden dining table of a South Indian home, the room softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/classroom.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of an empty South Indian primary-school classroom: rows of wooden desks with benches facing a blank blackboard at the front, bright daylight from the windows, seen from the back of the room at a standing person's eye height. Tidy and calm, no children. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/computer.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one modern desktop computer with a slim flat screen, keyboard and mouse on a desk, the screen showing a plain blue picture with no writing (not an old boxy monitor), in a South Indian school computer room, softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/duster.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a wooden blackboard duster with a grey felt pad, resting on the ledge under a blank blackboard, in a bright South Indian primary-school classroom, the classroom softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/globe.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a world globe on its stand, standing on the teacher's wooden table, no names or writing on it, in a bright South Indian primary-school classroom, the classroom softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/library.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small South Indian school library: wooden shelves full of colourful books along the wall and a low reading table with a few chairs, empty of people, bright and tidy, seen at a standing person's eye height. Book spines have no readable writing. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/map.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a large colourful world map with only coloured land and blue sea, no names or writing, hanging on the classroom wall, in a bright South Indian primary-school classroom, the classroom softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/playground.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a South Indian primary-school playground on a sunny day: open sandy ground with a swing and a slide, the school building behind, a few children in uniform playing far away and small in the picture. Seen at a standing person's eye height. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/slate.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a child's black writing slate with a wooden frame, completely blank, lying on a wooden school desk, in a bright South Indian primary-school classroom, the classroom softly out of focus behind. The camera is at the eye height of a child sitting at the desk, looking at the slate at a gentle angle. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/slide.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a children's slide with steps on one side, empty, in the playground of a South Indian primary school on a sunny day, the school building softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/students.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of four South Indian primary-school students, two boys and two girls of about seven, in matching white-and-navy school uniforms with school bags on their backs, walking together across the school yard and smiling, the school building softly out of focus behind. Their whole bodies are in frame. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/school/swing.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a children's swing with a red seat hanging from a metal frame, empty, in the playground of a South Indian primary school on a sunny day, the school building softly out of focus behind. The camera is at the eye height of a person standing nearby, looking at it at a gentle angle from the side (about 30 degrees down), so its real shape shows: its sides, handle or rim, the way you see it in real life. Never straight down from above. It is the clear main subject: large, sharp and near the middle of the frame, the whole object in view. The room around it is real and lived-in but softly out of focus and quiet: no people, hands, pictures or posters. Nothing else right next to it. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/vegetables/coriander.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one bunch of fresh green coriander leaves (kothamalli) lying on its side, tied at the stems, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/vegetables/gourd.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one long light-green bottle gourd (sorakkai) lying on its side, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/vegetables/mushroom.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of a small loose heap of about six fresh white button mushrooms. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/vegetables/tapioca.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of two long brown tapioca roots (maravalli kizhangu) lying across each other. They lie the way they would really be put down by hand, not arranged: loosely together in a small pile, touching and overlapping a little, at slightly different angles. Never in a neat row, never evenly spaced, never standing up., lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
+ },
+ "/media/vegetables/yam.webp": {
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-image",
+  "prompt": "A natural, candid everyday photo, like a real snapshot, not staged. Calm, not crowded. Photo of one large piece of elephant foot yam (senai kizhangu), rough brown skin, lying on its side, lying on the grey granite kitchen counter of a South Indian home, the kitchen (white cabinets, a steel sink) softly out of focus behind, seen from slightly above. Everything rests the way it really settles when put down by hand: lying on its side or its broad flat base, slightly tilted, never balanced upright on a stalk, a tip or an edge. It is the clear main subject: large, sharp and in the middle of the frame. The room around it is real and lived-in but softly out of focus, and quiet: no people, hands, pictures or posters anywhere in the frame. Nothing else on the surface next to it: no plate, bowl, cloth, knife, packets or other food. No signboards, banners, posters or readable writing anywhere.",
+  "refs": [],
+  "date": "2026-12-30"
  }
 }

@@ -513,5 +513,372 @@
       "spinach"
     ],
     "tries": 1
+  },
+  "sound:oob": {
+    "heard": "/ʊ/",
+    "tries": 3,
+    "seconds": 0.27
+  },
+  "word:dates": {
+    "heard": [
+      "dates"
+    ],
+    "tries": 1
+  },
+  "word:onion": {
+    "heard": [
+      "onion",
+      "on",
+      "ion",
+      "onion"
+    ],
+    "tries": 2
+  },
+  "word:corn": {
+    "heard": [
+      "corn"
+    ],
+    "tries": 2
+  },
+  "word:beans": {
+    "heard": [
+      "beans"
+    ],
+    "tries": 1
+  },
+  "word:mint": {
+    "heard": [
+      "mint"
+    ],
+    "tries": 1
+  },
+  "word:dog": {
+    "heard": [
+      "dog"
+    ],
+    "tries": 2
+  },
+  "word:cat": {
+    "heard": [
+      "cat"
+    ],
+    "tries": 3
+  },
+  "word:cow": {
+    "heard": [
+      "cow"
+    ],
+    "tries": 1
+  },
+  "word:hen": {
+    "heard": [
+      "hen"
+    ],
+    "tries": 1
+  },
+  "word:goat": {
+    "heard": [
+      "goat"
+    ],
+    "tries": 1
+  },
+  "word:duck": {
+    "heard": [
+      "duck"
+    ],
+    "tries": 2
+  },
+  "word:crow": {
+    "heard": [
+      "crow"
+    ],
+    "tries": 1
+  },
+  "word:frog": {
+    "heard": [
+      "frog"
+    ],
+    "tries": 1
+  },
+  "word:sheep": {
+    "heard": [
+      "sheep"
+    ],
+    "tries": 1
+  },
+  "word:horse": {
+    "heard": [
+      "horse"
+    ],
+    "tries": 1
+  },
+  "word:lion": {
+    "heard": [
+      "lion",
+      "li",
+      "on",
+      "lion"
+    ],
+    "tries": 2
+  },
+  "word:tiger": {
+    "heard": [
+      "tiger",
+      "ti",
+      "ger",
+      "tiger"
+    ],
+    "tries": 1
+  },
+  "word:elephant": {
+    "heard": [
+      "elephant",
+      "el",
+      "e",
+      "phant",
+      "elephant"
+    ],
+    "tries": 1
+  },
+  "word:monkey": {
+    "heard": [
+      "monkey",
+      "mon",
+      "key",
+      "monkey"
+    ],
+    "tries": 1
+  },
+  "word:parrot": {
+    "heard": [
+      "parrot",
+      "par",
+      "rot",
+      "parrot"
+    ],
+    "tries": 1
+  },
+  "word:rabbit": {
+    "heard": [
+      "rabbit",
+      "rab",
+      "bit",
+      "rabbit"
+    ],
+    "tries": 1
+  },
+  "word:donkey": {
+    "heard": [
+      "donkey",
+      "don",
+      "key",
+      "donkey"
+    ],
+    "tries": 1
+  },
+  "word:peacock": {
+    "heard": [
+      "peacock",
+      "pea",
+      "cock",
+      "peacock"
+    ],
+    "tries": 1
+  },
+  "word:buffalo": {
+    "heard": [
+      "buffalo",
+      "buf",
+      "fa",
+      "lo",
+      "buffalo"
+    ],
+    "tries": 2
+  },
+  "word:squirrel": {
+    "heard": [
+      "squirrel",
+      "squir",
+      "rel",
+      "squirrel"
+    ],
+    "tries": 1
+  },
+  "word:tortoise": {
+    "heard": [
+      "tortoise",
+      "tor",
+      "toise",
+      "tortoise"
+    ],
+    "tries": 2
+  },
+  "word:butterfly": {
+    "heard": [
+      "butterfly",
+      "but",
+      "ter",
+      "fly",
+      "butterfly"
+    ],
+    "tries": 2
+  },
+  "word:bus": {
+    "heard": [
+      "bus"
+    ],
+    "tries": 1
+  },
+  "word:car": {
+    "heard": [
+      "car"
+    ],
+    "tries": 1
+  },
+  "word:auto": {
+    "heard": [
+      "auto",
+      "au",
+      "to",
+      "auto"
+    ],
+    "tries": 4
+  },
+  "word:taxi": {
+    "heard": [
+      "taxi",
+      "tax",
+      "ee",
+      "taxi"
+    ],
+    "tries": 1
+  },
+  "word:cycle": {
+    "heard": [
+      "cycle",
+      "cy",
+      "cle",
+      "cycle"
+    ],
+    "tries": 1
+  },
+  "word:lorry": {
+    "heard": [
+      "lorry",
+      "lor",
+      "ry",
+      "lorry"
+    ],
+    "tries": 1
+  },
+  "word:truck": {
+    "heard": [
+      "truck"
+    ],
+    "tries": 1
+  },
+  "word:train": {
+    "heard": [
+      "train"
+    ],
+    "tries": 1
+  },
+  "word:van": {
+    "heard": [
+      "van"
+    ],
+    "tries": 1
+  },
+  "word:jeep": {
+    "heard": [
+      "jeep"
+    ],
+    "tries": 1
+  },
+  "word:boat": {
+    "heard": [
+      "boat"
+    ],
+    "tries": 1
+  },
+  "word:ship": {
+    "heard": [
+      "ship"
+    ],
+    "tries": 1
+  },
+  "word:metro": {
+    "heard": [
+      "metro",
+      "me",
+      "tro",
+      "metro"
+    ],
+    "tries": 1
+  },
+  "word:scooter": {
+    "heard": [
+      "scooter",
+      "scoo",
+      "ter",
+      "scooter"
+    ],
+    "tries": 1
+  },
+  "word:tricycle": {
+    "heard": [
+      "tricycle",
+      "tri",
+      "cy",
+      "cle",
+      "tricycle"
+    ],
+    "tries": 2
+  },
+  "word:aeroplane": {
+    "heard": [
+      "aeroplane",
+      "aer",
+      "o",
+      "plane",
+      "aeroplane"
+    ],
+    "tries": 3
+  },
+  "word:tractor": {
+    "heard": [
+      "tractor",
+      "trac",
+      "tor",
+      "tractor"
+    ],
+    "tries": 1
+  },
+  "word:ambulance": {
+    "heard": [
+      "ambulance",
+      "am",
+      "bu",
+      "lance",
+      "ambulance"
+    ],
+    "tries": 1
+  },
+  "word:helicopter": {
+    "heard": [
+      "helicopter",
+      "hel",
+      "i",
+      "cop",
+      "ter",
+      "helicopter"
+    ],
+    "tries": 2
+  },
+  "word:cup": {
+    "heard": [
+      "cup"
+    ],
+    "tries": 1
   }
 }
