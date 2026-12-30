@@ -139,6 +139,7 @@ function describe(item: LessonItem, t: ReturnType<typeof useTeachingText>, setti
           ...(settings.spellingSayFirst && listeningSupported
             ? [{ action: "Say first: with the microphone on Listening, each box opens after the child says the letter. Tap it to Not listening while you talk" }]
             : []),
+          { action: "Three blocks: the word fills in as each syllable is said. The letter tiles and keyboard step away while the child listens. Tap Next any time" },
           { action: "When the word is spelled, tap Next", words: w },
         ],
       };

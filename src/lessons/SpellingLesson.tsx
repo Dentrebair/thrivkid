@@ -27,12 +27,14 @@ import type { EngineProps } from "./shared";
  * saved in settings. While it is on, the empty boxes are grouped by syllable (□□□ □□□ for
  * carrot); tapping a group says its sounds one at a time, then the syllable, and the speaker
  * says the word, each syllable, the word again. As each sound or syllable is said, its letters
- * appear faintly in their boxes (the child then puts them in himself), and Next works at once,
- * so the parent leads the pace. This is the one place Spelling shows letters before the child
- * places them: the user asked for it (2026-12-27). With the switch off, nothing is shown and
- * Next waits until the word is spelled.
+ * appear in their boxes, and Next works at once, so the parent leads the pace. This is the one
+ * place Spelling shows letters before the child places them: the user asked for it (2026-12-27).
+ * The letter tiles and the phone's keyboard are hidden while it is on, and the word is one step
+ * (build and type would look the same): the child is listening to the syllables, not spelling,
+ * and the keys only got in the way (user, 2026-12-30). With the switch off, nothing is shown,
+ * both steps come back, and Next waits until the word is spelled.
  */
-type Step = "build" | "type";
+type Step = "build" | "type" | "listen";
 
 const ALPHABET = "abcdefghijklmnopqrstuvwxyz";
 
@@ -50,16 +52,17 @@ function makeTiles(word: string, extras: number): Tile[] {
 
 export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, onMissed, hidden }: EngineProps<SpellingItem>) {
   const { settings, update } = useSettings();
-  const steps: Step[] = settings.spellingSteps === "type" ? ["type"] : ["build", "type"];
-  const [stepIndex, setStepIndex] = useState(0);
-  const step = steps[stepIndex];
   const word = item.word;
+  const syllables = useMemo(() => breakdownFor(word), [word]);
+  const phonics = settings.phonicsSpell && !!syllables;
+  // Syllables on: one listening step, no tiles and no keyboard.
+  const steps: Step[] = phonics ? ["listen"] : settings.spellingSteps === "type" ? ["type"] : ["build", "type"];
+  const [stepIndex, setStepIndex] = useState(0);
+  const step = steps[Math.min(stepIndex, steps.length - 1)];
   const show = (s: string) => (settings.spellingCapitals ? s.toUpperCase() : s);
   const voice = settings.spellingVoice && speechSupported;
   // The hidden text box over the letter boxes: focusing it opens the phone's own keyboard.
   const typeRef = useRef<HTMLInputElement>(null);
-  const syllables = useMemo(() => breakdownFor(word), [word]);
-  const phonics = settings.phonicsSpell && !!syllables;
   const [mark, setMark] = useState<PhonicsMark | undefined>();
   /** Boxes whose letter has been said aloud (syllables on): shown faintly until placed. */
   const [said, setSaid] = useState<ReadonlySet<number>>(() => new Set());
@@ -71,7 +74,7 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
   const { filled, tiles, wrong, nudge, heardAt } = state;
   const complete = filled.every(Boolean);
   const next = filled.indexOf(false);
-  const isLastStep = stepIndex === steps.length - 1;
+  const isLastStep = stepIndex >= steps.length - 1;
   const noPhoto = !item.image;
 
   // With no photo, each step is spelled from the sound.
@@ -237,6 +240,11 @@ export function SpellingLesson({ item, onFinish, onBack, finishLabel, skipTo, on
     stopClips();
     setMark(undefined);
     setAutoSaid(true);
+    // The steps change (one listening step, or build and type), so the word starts again.
+    setSaid(new Set());
+    setStepIndex(0);
+    commit(fresh());
+    typeRef.current?.blur();
     update({ phonicsSpell: !phonics });
     if (!phonics && syllables) void playSteps(wholeWordSteps(word, syllables), onMark);
   };
